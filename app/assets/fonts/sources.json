@@ -1,0 +1,90 @@
+[
+  {
+    "file": "noto-sans-ofl.txt",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosans/OFL.txt",
+    "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+    "bytes": 4396,
+    "accessedAt": "2026-12-05T21:34:13.386168+00:00",
+    "route": "configured_proxy"
+  },
+  {
+    "file": "noto-symbols-ofl.txt",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssymbols2/OFL.txt",
+    "sha256": "b118dd41337806a5d4797052c77caf3bd096aed783e5eb21b4d11154351e1ac0",
+    "bytes": 4383,
+    "accessedAt": "2026-12-05T21:34:13.607634+00:00",
+    "route": "configured_proxy"
+  },
+  {
+    "file": "noto-emoji-ofl.txt",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoemoji/OFL.txt",
+    "sha256": "500bb1ccf43df7bbb522112f9133a52b16e1c35e809632f5d8609b179152de5b",
+    "bytes": 4330,
+    "accessedAt": "2026-12-05T21:34:13.584114+00:00",
+    "route": "configured_proxy"
+  },
+  {
+    "file": "roboto-apache.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358,
+    "accessedAt": "2026-12-05T21:34:14.481097+00:00",
+    "route": "configured_proxy"
+  },
+  {
+    "file": "NotoSans.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosans/NotoSans%5Bwdth,wght%5D.ttf",
+    "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
+    "bytes": 2049096,
+    "accessedAt": "2026-12-05T21:34:17.578116+00:00",
+    "route": "configured_proxy"
+  },
+  {
+    "file": "NotoSansSymbols2-Regular.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssymbols2/NotoSansSymbols2-Regular.ttf",
+    "sha256": "7d5fb73b7ca67a6798101741f5d280a3d016a56a197afcd4199dbb57b4b82a21",
+    "bytes": 1233128,
+    "accessedAt": "2026-12-05T21:34:17.669293+00:00",
+    "route": "configured_proxy"
+  },
+  {
+    "file": "NotoEmoji.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoemoji/NotoEmoji%5Bwght%5D.ttf",
+    "sha256": "de6c18832938afc99caf132b39d6a30a19bac7f2e812e28db2535b4608d27551",
+    "bytes": 1982596,
+    "accessedAt": "2026-12-05T21:34:19.400013+00:00",
+    "route": "configured_proxy"
+  },
+  {
+    "file": "noto-symbols1-ofl.txt",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssymbols/OFL.txt",
+    "sha256": "b118dd41337806a5d4797052c77caf3bd096aed783e5eb21b4d11154351e1ac0",
+    "bytes": 4383,
+    "accessedAt": "2026-12-05T21:45:21.635793+00:00",
+    "route": "configured_proxy"
+  },
+  {
+    "file": "noto-jp-ofl.txt",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjp/OFL.txt",
+    "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "bytes": 4388,
+    "accessedAt": "2026-12-05T21:45:21.588878+00:00",
+    "route": "configured_proxy"
+  },
+  {
+    "file": "NotoSansSymbols.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssymbols/NotoSansSymbols%5Bwght%5D.ttf",
+    "sha256": "f7e7e04b4a24b6c78893d50cbfd2b2f6cae49617ab047bfef668d252adb128f7",
+    "bytes": 372684,
+    "accessedAt": "2026-12-05T21:45:22.137400+00:00",
+    "route": "configured_proxy"
+  },
+  {
+    "file": "NotoSansJP.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjp/NotoSansJP%5Bwght%5D.ttf",
+    "sha256": "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f",
+    "bytes": 9589900,
+    "accessedAt": "2026-12-05T21:45:27.557891+00:00",
+    "route": "configured_proxy"
+  }
+]

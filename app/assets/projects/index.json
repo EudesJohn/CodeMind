@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "id": "cours-20261209-core",
+      "title": "Python — récupération et import de stock",
+      "asset": "assets/projects/cours-20261209-core.zip",
+      "sha256": "3d66ebce87b9920915d2491ac76c2e2558a3cb91538812d60b9b66bdbb4d477c",
+      "byteLength": 14316,
+      "lessonIds": [
+        "python-recovery-utf8-bytes",
+        "python-recovery-json-untrusted",
+        "python-recovery-sqlite-integer-range",
+        "python-recovery-sqlite-migrate",
+        "python-recovery-sqlite-backup",
+        "python-recovery-stock-project"
+      ]
+    },
+    {
+      "id": "cours-20261209-web-browser",
+      "title": "HTML, CSS et React — diagnostics navigateur",
+      "asset": "assets/projects/cours-20261209-web-browser.zip",
+      "sha256": "b98d87fec0a35e3467a51e02707b79efad29b3ec0c41167398c4d965acceaca1",
+      "byteLength": 339972,
+      "lessonIds": [
+        "html-deep-accel-responsive-selection",
+        "html-deep-accel-defer-module-order",
+        "css-deep-accel-grid-minimum-content",
+        "css-deep-accel-scope-boundary-inheritance",
+        "react-deep-accel-identity-reorder",
+        "react-deep-accel-boundary-recovery"
+      ]
+    },
+    {
+      "id": "cours-20261209-web-backend",
+      "title": "Web — services de référence",
+      "asset": "assets/projects/cours-20261209-web-backend.zip",
+      "sha256": "3aa3151fa85066c6a60164076e1218cd26b91c143a718fc914286dbab11e87a1",
+      "byteLength": 98079,
+      "lessonIds": [
+        "php-accel-orders-owner-transaction",
+        "nodejs-accel-private-stream-revision",
+        "django-accel-owner-cancel-outbox",
+        "aspnet-core-accel-resource-owner-revision",
+        "php-pro-6-1",
+        "nodejs-pro-3-1",
+        "django-pro-7-1",
+        "aspnet-core-pro-7-1"
+      ]
+    },
+    {
+      "id": "cours-20261209-web-frameworks",
+      "title": "Frameworks Web — projets catalogue",
+      "asset": "assets/projects/cours-20261209-web-frameworks.zip",
+      "sha256": "96a20a1e39566003590f06b4645115d6b7d4fc3dbb3358a4cbd87b2181f97f8e",
+      "byteLength": 226401,
+      "lessonIds": [
+        "angular-deep-v4-json-unknown-contract",
+        "angular-project-v4-http-catalogue-states",
+        "vue-local-v4-http-promises",
+        "vue-project-v4-http-catalogue",
+        "nextjs-deep-v4-query-parameters-repeat",
+        "nextjs-project-v4-routed-catalogue-contract",
+        "tailwindcss-project-v4-stateful-catalogue-gallery",
+        "tailwindcss-deep-v2-theme-source"
+      ]
+    },
+    {
+      "id": "cours-20261209-languages",
+      "title": "Langages — projets et contrats de publication",
+      "asset": "assets/projects/cours-20261209-languages.zip",
+      "sha256": "ccd75e18fe2af25c7257fd0cc5b14863449babed0b30a7a3b5f4215995810396",
+      "byteLength": 124639,
+      "lessonIds": [
+        "kotlin-project-catalogue-publication",
+        "java-project-invoice-boundary",
+        "go-project-boundary-units",
+        "ruby-project-encoding-contract",
+        "csharp-project-inventory-publication",
+        "lua-project-bounded-rules",
+        "cobol-project-indexed-replay",
+        "go-pro-5-1",
+        "go-pro-9-1",
+        "ruby-pro-8-1",
+        "ruby-pro-10-1"
+      ]
+    },
+    {
+      "id": "cours-20261209-systems-native",
+      "title": "C, C++, Rust et Assembly — sources des laboratoires",
+      "asset": "assets/projects/cours-20261209-systems-native.zip",
+      "sha256": "16b29f98b7a8c5c4c3a17ff2b7cc4373a12d4f3a1bbf3343817d147e10f46117",
+      "byteLength": 150832,
+      "lessonIds": [
+        "c-native-reserve-rollback",
+        "c-native-decimal-contract",
+        "c-native-index-project",
+        "cpp-native-from-chars",
+        "cpp-native-owned-index-project",
+        "rust-native-owned-index-project",
+        "rust-native-future-poll",
+        "assembly-native-bounded-search",
+        "assembly-native-abi-project"
+      ]
+    },
+    {
+      "id": "cours-20261209-systems-hardware",
+      "title": "Verilog, Solidity, Arduino et PLC — sources des projets",
+      "asset": "assets/projects/cours-20261209-systems-hardware.zip",
+      "sha256": "30c0f0d7043f05ecd490957ee2c260b74c796ba6c393d3d34fbd2d26ac08c4b5",
+      "byteLength": 61597,
+      "lessonIds": [
+        "verilog-hw-fifo-contract",
+        "solidity-hw-reservation-rollback",
+        "arduino-hw-quality-rollover",
+        "plc-hw-conveyor-scan-trace"
+      ]
+    },
+    {
+      "id": "cours-20261209-mobile",
+      "title": "Mobile — carnet et migration, conservation exacte des octets",
+      "asset": "assets/projects/cours-20261209-mobile.zip",
+      "sha256": "c8a3c72901c95f12b8e01aeea896b5b8ca8c3c9f04f1c443495489fc77f6fe52",
+      "byteLength": 95393,
+      "lessonIds": [
+        "swift-accel-codable-candidate-migration",
+        "swiftui-accel-commit-cancellation",
+        "dart-accel-uri-query-values",
+        "dart-accel-utc-calendar-boundary",
+        "dart-accel-schema-migration-strict",
+        "dart-accel-write-acknowledgement",
+        "flutter-accel-reconcile-after-write"
+      ]
+    },
+    {
+      "id": "cours-20261209-data-ai",
+      "title": "SQLite — contrats et diagnostic",
+      "asset": "assets/projects/cours-20261209-data-ai.zip",
+      "sha256": "f5c274bd1694aa620ba5b0afbfd941cb4bc7c9f71f6998aac30d6d946d4e205a",
+      "byteLength": 255779,
+      "lessonIds": [
+        "sqlite-v5-affinity-storage",
+        "sqlite-v5-collations",
+        "sqlite-v5-compound-select",
+        "sqlite-v5-deferred-fk",
+        "sqlite-v5-fk-actions",
+        "sqlite-v5-python-driver",
+        "sqlite-v5-fts5-contract",
+        "sqlite-v5-progress-trace",
+        "sqlite-v5-wal-checkpoint",
+        "machine-learning-v3-linear-combination",
+        "machine-learning-v3-training-scale",
+        "machine-learning-v3-gradient-step",
+        "excel-finish-powerquery-m-contract"
+      ]
+    },
+    {
+      "id": "cours-20261209-sciences",
+      "title": "Sciences — modèles et laboratoire HTTP local",
+      "asset": "assets/projects/cours-20261209-sciences.zip",
+      "sha256": "de497379dc1b0862dcead3e93658abafcd26a268b588ee32784e2c84f3e1f7c8",
+      "byteLength": 161882,
+      "lessonIds": [
+        "physics-deep-first-law-signs",
+        "physics-accel-entropy",
+        "physics-accel-kirchhoff",
+        "physics-accel-power",
+        "physics-accel-waves",
+        "physics-accel-cart-dossier",
+        "cybersecurity-deep-restore-integrity",
+        "cybersecurity-accel-http-oracles",
+        "cybersecurity-accel-browser-csrf",
+        "chemistry-deep-reaction-quotient",
+        "physics-pro-2-1"
+      ]
+    },
+    {
+      "id": "cours-20261209-games",
+      "title": "Jeux — projets et sauvegardes",
+      "asset": "assets/projects/cours-20261209-games.zip",
+      "sha256": "6c52c70e25084f7a037aecd74a30b0b3f3ab45a1d94b6a6333d96d705cea6cc1",
+      "byteLength": 86554,
+      "lessonIds": [
+        "unity-acceleration-restore-inventory",
+        "godot-acceleration-bounded-save-reader",
+        "gdscript-acceleration-resource-copy-policy",
+        "pygame-acceleration-confirmed-record-controller",
+        "roblox-acceleration-confirmation-boundary",
+        "luau-acceleration-raw-replacement",
+        "unity-pro-8-1"
+      ]
+    },
+    {
+      "id": "cours-20261209-operations",
+      "title": "Opérations — laboratoires et commandes",
+      "asset": "assets/projects/cours-20261209-operations.zip",
+      "sha256": "c7d7b0139ac7a02e3e8295a222b18048fab1d0cf7dc3bb1d0be282e617bfd21e",
+      "byteLength": 85573,
+      "lessonIds": [
+        "git-accel-origin-chemins",
+        "terminal-accel-pipestatus",
+        "terminal-pro-5-1",
+        "terminal-pro-9-1",
+        "git-pro-2-1",
+        "powershell-pro-9-1"
+      ]
+    },
+    {
+      "id": "maison-ateliers-rw005-20261209",
+      "title": "Maison des ateliers — référence corrigée",
+      "asset": "assets/projects/maison-ateliers-rw005-20261209.zip",
+      "sha256": "32339e008ad732568163bab5adac585dfd1136678dd46431254b30def8e1fe7d",
+      "byteLength": 288984,
+      "lessonIds": [
+        "html-deep-v3-server-feedback",
+        "html-project-v3-editorial-site",
+        "css-deep-v3-text-spacing",
+        "css-project-v3-readable-catalogue",
+        "react-deep-v3-revision-conflict",
+        "react-project-v3-reservation-service"
+      ]
+    },
+    {
+      "id": "cours-20261210-systems-native-continuation",
+      "title": "C, C++, Rust et Assembly — bornes, concurrence et appels système",
+      "asset": "assets/projects/cours-20261210-systems-native-continuation.zip",
+      "sha256": "664db20f7d04976a2ee125bd42a13e1724d3c55d8d168d3e12f02284cbf5dfef",
+      "byteLength": 31635,
+      "lessonIds": [
+        "c-pro-3-1",
+        "c-pro-8-1",
+        "cpp-pro-6-1",
+        "cpp-pro-9-1",
+        "rust-pro-8-1",
+        "rust-native-poison-repair",
+        "assembly-pro-2-1",
+        "assembly-pro-7-1"
+      ]
+    },
+    {
+      "id": "cours-20261211-node-shutdown",
+      "title": "Node — arrêt HTTP et dépendances",
+      "asset": "assets/projects/cours-20261211-node-shutdown.zip",
+      "sha256": "f307954fc1c9f0072fb44962d5cbb73f1aed5fb4febda57a18c93b29f5dea653",
+      "byteLength": 3868,
+      "lessonIds": [
+        "nodejs-pro-10-1"
+      ]
+    },
+    {
+      "id": "cours-20261211-languages-systems",
+      "title": "Langages et systèmes — laboratoires, reprise et tests",
+      "asset": "assets/projects/cours-20261211-languages-systems.zip",
+      "sha256": "e6b681e0c4543faa9c13b243869e26c4d8122010f8c39cab2add99e86e3c55c8",
+      "byteLength": 292900,
+      "lessonIds": [
+        "verilog-hw-datapath-pipeline",
+        "verilog-hw-cdc-timing-evidence",
+        "solidity-hw-bounded-abi",
+        "solidity-hw-migration-roles",
+        "arduino-hw-bounded-serial-pwm",
+        "arduino-hw-atomic-config",
+        "plc-hw-scaled-regulator",
+        "plc-hw-register-freshness-restart",
+        "arduino-research-eeprom-completion-order",
+        "plc-research-retain-restart-policy",
+        "c-research-durable-index-publication",
+        "c-pro-9-1",
+        "cpp-pro-7-1",
+        "rust-pro-5-1",
+        "verilog-pro-9-1",
+        "solidity-pro-9-1",
+        "java-pro-9-1",
+        "csharp-pro-9-1",
+        "csharp-pro-10-1",
+        "go-pro-5-1",
+        "go-pro-9-1",
+        "ruby-pro-8-1",
+        "ruby-pro-10-1",
+        "kotlin-zero-suspension-scope-cancellation",
+        "kotlin-library-supervision-failures",
+        "kotlin-library-virtual-test-time"
+      ]
+    }
+  ]
+}

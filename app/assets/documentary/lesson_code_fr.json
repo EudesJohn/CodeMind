@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "blocks": [
+    {
+      "sourceBlockId": "python-introduction-2d33b159c3113b8e:5",
+      "sourceSha256": "e1cba8ad7d1bc37b9532f3aaf30139c58f3e816defe81a969881099b451b21b8",
+      "text": "# Voici le premier commentaire\nnombre = 1  # Voici le deuxième commentaire\n            # Et maintenant un troisième !\ntexte = \"# Ceci n'est pas un commentaire : ce texte est entre guillemets.\""
+    },
+    {
+      "sourceBlockId": "python-introduction-2d33b159c3113b8e:17",
+      "sourceSha256": "567ba64df98c16f29f1098c00ae8208bed4d7091d2ebe34884cb07907a95ac1e",
+      "text": ">>> largeur = 20\n>>> hauteur = 5 * 9\n>>> largeur * hauteur\n900"
+    },
+    {
+      "sourceBlockId": "python-introduction-2d33b159c3113b8e:19",
+      "sourceSha256": "adff2d7baa58206a40f2bc43cad87ceccaea3e874bbe5e71f5cdf4d48937900c",
+      "text": ">>> n  # Essayer de lire une variable qui n'a pas été définie\nTraceback (most recent call last):\n  File \"<stdin>\", line 1, in <module>\nNameError: name 'n' is not defined",
+      "explanation": "NameError indique ici que le nom n n'a pas été défini. Le message d'erreur produit par Python est conservé tel qu'il apparaît dans l'interpréteur."
+    },
+    {
+      "sourceBlockId": "python-introduction-2d33b159c3113b8e:86",
+      "sourceSha256": "ee09198fea950ec9b84db9cfee60f66a5ab4cfb47c0bf31e1e95ab0c9111fefd",
+      "text": ">>> carres = [1, 4, 9, 16, 25]\n>>> carres\n[1, 4, 9, 16, 25]"
+    },
+    {
+      "sourceBlockId": "python-introduction-2d33b159c3113b8e:88",
+      "sourceSha256": "337ace515f3fe7ff76081114c4f2b753cd0d51617d0b3e6e0600a191769391c1",
+      "text": ">>> carres[0]  # L'accès par indice renvoie l'élément\n1\n>>> carres[-1]\n25\n>>> carres[-3:]  # Une tranche renvoie une nouvelle liste\n[9, 16, 25]"
+    },
+    {
+      "sourceBlockId": "python-introduction-2d33b159c3113b8e:92",
+      "sourceSha256": "3577ed93b6e2cebd9c74ba66cdb5a27b9569284d411149e70ca27a9652120e51",
+      "text": ">>> cubes = [1, 8, 27, 65, 125]  # Une valeur est incorrecte\n>>> 4 ** 3  # Le cube de 4 vaut 64, et non 65 !\n64\n>>> cubes[3] = 64  # Remplacer la valeur incorrecte\n>>> cubes\n[1, 8, 27, 64, 125]"
+    },
+    {
+      "sourceBlockId": "python-introduction-2d33b159c3113b8e:107",
+      "sourceSha256": "21f971e5baa871241f0c309346beda63bb4f6ffb2433f98435aa26e8c19d8c30",
+      "text": ">>> # Suite de Fibonacci :\n>>> # La somme de deux termes donne le suivant\n>>> a, b = 0, 1\n>>> while a < 10:\n...     print(a)\n...     a, b = b, a+b\n...\n0\n1\n1\n2\n3\n5\n8"
+    },
+    {
+      "sourceBlockId": "python-introduction-2d33b159c3113b8e:113",
+      "sourceSha256": "0b02b4b7ee0684df9c0c63a6b056dbfcd994ceaaaa150464e4cd17873b81de3e",
+      "text": ">>> i = 256*256\n>>> print('La valeur de i est', i)\nLa valeur de i est 65536"
+    },
+    {
+      "sourceBlockId": "python-introduction-fr-35f7410fd26f3ffd:10",
+      "sourceSha256": "23a7070d99b4349ff660c9a9f2a7f61b5a8aefa61562ea0056e91391c56ff9e4",
+      "text": ">>> 2 + 2\n4\n>>> 50 - 5*6\n20\n>>> (50 - 5*6) / 4\n5.0\n>>> 8 / 5  # La division / renvoie toujours un nombre à virgule flottante\n1.6"
+    },
+    {
+      "sourceBlockId": "python-introduction-fr-35f7410fd26f3ffd:13",
+      "sourceSha256": "65c2517c79ae08dedef2f0acd3de8e2853d5898c6f3cebad860514c9fe97ea12",
+      "text": ">>> 17 / 3  # La division classique renvoie un nombre à virgule flottante\n5.666666666666667\n>>>\n>>> 17 // 3  # La division entière arrondit le quotient vers le bas\n5\n>>> 17 % 3  # L'opérateur % donne le reste de la division\n2\n>>> 5 * 3 + 2  # Quotient entier × diviseur + reste\n17"
+    },
+    {
+      "sourceBlockId": "python-introduction-fr-35f7410fd26f3ffd:28",
+      "sourceSha256": "216aff6b9053343bbe53bf7bed542f4adb6f23391651a414237218f1e0a8577d",
+      "text": ">>> 'pain beurre'  # Guillemets simples\n'pain beurre'\n>>> 'l\\'arbre'  # Protéger l'apostrophe avec une barre oblique inverse\n\"l'arbre\"\n>>> \"l'arbre\"  # Ou utiliser des guillemets doubles\n\"l'arbre\"\n>>> '\"Oui,\" dit-il.'\n'\"Oui,\" dit-il.'\n>>> \"\\\"Oui,\\\" dit-il.\"\n'\"Oui,\" dit-il.'\n>>> '\"L\\'arbre,\" dit-il.'\n'\"L\\'arbre,\" dit-il.'"
+    },
+    {
+      "sourceBlockId": "python-introduction-fr-35f7410fd26f3ffd:30",
+      "sourceSha256": "83ac5d6ca97ea41a4fb07bec48227f5646ebf4fe75e605d932ab3ac27994f8b8",
+      "text": ">>> '\"L\\'arbre,\" dit-il.'\n'\"L\\'arbre,\" dit-il.'\n>>> print('\"L\\'arbre,\" dit-il.')\n\"L'arbre,\" dit-il.\n>>> texte = 'Première ligne.\\nDeuxième ligne.'  # \\n marque un retour à la ligne\n>>> texte  # Sans print(), \\n reste visible dans la représentation\n'Première ligne.\\nDeuxième ligne.'\n>>> print(texte)  # Avec print(), \\n produit un retour à la ligne\nPremière ligne.\nDeuxième ligne."
+    },
+    {
+      "sourceBlockId": "python-introduction-fr-35f7410fd26f3ffd:39",
+      "sourceSha256": "b0986272f47041a8647778ecfee3e054a84108ddf6eae37821b09997396678bb",
+      "text": ">>> # Trois fois 'un', puis 'ium'\n>>> 3 * 'un' + 'ium'\n'unununium'"
+    },
+    {
+      "sourceBlockId": "python-introduction-fr-35f7410fd26f3ffd:96",
+      "sourceSha256": "1bf4b28c1617123e5f606c99efaa22cfa41f824b52ae2260771c90289d72f55a",
+      "text": ">>> cubes.append(216)  # Ajouter le cube de 6\n>>> cubes.append(7 ** 3)  # Puis le cube de 7\n>>> cubes\n[1, 8, 27, 64, 125, 216, 343]"
+    },
+    {
+      "sourceBlockId": "python-controlflow-26b535094ab423c8:81",
+      "sourceSha256": "8eed4a2dd3806b24f97d3ba66dae3078986b9d98600fd1cf8b498419c030ea5c",
+      "text": ">>> def fib(n):    # Afficher les termes de Fibonacci inférieurs à n\n...     \"\"\"Affiche les termes de Fibonacci inférieurs à n.\"\"\"\n...     a, b = 0, 1\n...     while a < n:\n...         print(a, end=' ')\n...         a, b = b, a+b\n...     print()\n...\n>>> # Appeler la fonction qui vient d'être définie :\n>>> fib(2000)\n0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597"
+    },
+    {
+      "sourceBlockId": "python-controlflow-26b535094ab423c8:91",
+      "sourceSha256": "2f506241a6039c6eb94728527b9bc601095b9b7e032ff0cafaf46a4c44e291ef",
+      "text": ">>> def fib2(n):  # Renvoyer les termes de Fibonacci inférieurs à n\n...     \"\"\"Renvoie la liste des termes de Fibonacci inférieurs à n.\"\"\"\n...     resultat = []\n...     a, b = 0, 1\n...     while a < n:\n...         resultat.append(a)    # Ajouter le terme à la liste\n...         a, b = b, a+b\n...     return resultat\n...\n>>> f100 = fib2(100)    # Appeler la fonction\n>>> f100                # Afficher le résultat\n[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89]"
+    }
+  ]
+}

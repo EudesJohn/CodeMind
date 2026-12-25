@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "html-milestone-1",
+    "courseId": "html",
+    "title": "Prototype · Site éditorial et inscription à des ateliers",
+    "brief": "Site éditorial et inscription à des ateliers. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "html-milestone-2",
+    "courseId": "html",
+    "title": "Intégration · Site éditorial et inscription à des ateliers",
+    "brief": "Site éditorial et inscription à des ateliers. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "html-milestone-3",
+    "courseId": "html",
+    "title": "Livraison et soutenance · Site éditorial et inscription à des ateliers",
+    "brief": "Site éditorial et inscription à des ateliers. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "css-milestone-1",
+    "courseId": "css",
+    "title": "Prototype · Interface responsive d’un catalogue de services",
+    "brief": "Interface responsive d’un catalogue de services. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "css-milestone-2",
+    "courseId": "css",
+    "title": "Intégration · Interface responsive d’un catalogue de services",
+    "brief": "Interface responsive d’un catalogue de services. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "css-milestone-3",
+    "courseId": "css",
+    "title": "Livraison et soutenance · Interface responsive d’un catalogue de services",
+    "brief": "Interface responsive d’un catalogue de services. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "react-milestone-1",
+    "courseId": "react",
+    "title": "Prototype · Application de réservation et tableau de suivi",
+    "brief": "Application de réservation et tableau de suivi. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "react-milestone-2",
+    "courseId": "react",
+    "title": "Intégration · Application de réservation et tableau de suivi",
+    "brief": "Application de réservation et tableau de suivi. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "react-milestone-3",
+    "courseId": "react",
+    "title": "Livraison et soutenance · Application de réservation et tableau de suivi",
+    "brief": "Application de réservation et tableau de suivi. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "nextjs-milestone-1",
+    "courseId": "nextjs",
+    "title": "Prototype · Portail de réservation avec espace privé",
+    "brief": "Portail de réservation avec espace privé. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "nextjs-milestone-2",
+    "courseId": "nextjs",
+    "title": "Intégration · Portail de réservation avec espace privé",
+    "brief": "Portail de réservation avec espace privé. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "nextjs-milestone-3",
+    "courseId": "nextjs",
+    "title": "Livraison et soutenance · Portail de réservation avec espace privé",
+    "brief": "Portail de réservation avec espace privé. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "php-milestone-1",
+    "courseId": "php",
+    "title": "Prototype · Gestionnaire de commandes PHP",
+    "brief": "Gestionnaire de commandes PHP. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "php-milestone-2",
+    "courseId": "php",
+    "title": "Intégration · Gestionnaire de commandes PHP",
+    "brief": "Gestionnaire de commandes PHP. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "php-milestone-3",
+    "courseId": "php",
+    "title": "Livraison et soutenance · Gestionnaire de commandes PHP",
+    "brief": "Gestionnaire de commandes PHP. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "angular-milestone-1",
+    "courseId": "angular",
+    "title": "Prototype · Back-office de réservations Angular",
+    "brief": "Back-office de réservations Angular. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "angular-milestone-2",
+    "courseId": "angular",
+    "title": "Intégration · Back-office de réservations Angular",
+    "brief": "Back-office de réservations Angular. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "angular-milestone-3",
+    "courseId": "angular",
+    "title": "Livraison et soutenance · Back-office de réservations Angular",
+    "brief": "Back-office de réservations Angular. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "vue-milestone-1",
+    "courseId": "vue",
+    "title": "Prototype · Catalogue et réservations Vue",
+    "brief": "Catalogue et réservations Vue. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "vue-milestone-2",
+    "courseId": "vue",
+    "title": "Intégration · Catalogue et réservations Vue",
+    "brief": "Catalogue et réservations Vue. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "vue-milestone-3",
+    "courseId": "vue",
+    "title": "Livraison et soutenance · Catalogue et réservations Vue",
+    "brief": "Catalogue et réservations Vue. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "tailwindcss-milestone-1",
+    "courseId": "tailwindcss",
+    "title": "Prototype · Bibliothèque d’interface pour un catalogue",
+    "brief": "Bibliothèque d’interface pour un catalogue. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "tailwindcss-milestone-2",
+    "courseId": "tailwindcss",
+    "title": "Intégration · Bibliothèque d’interface pour un catalogue",
+    "brief": "Bibliothèque d’interface pour un catalogue. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "tailwindcss-milestone-3",
+    "courseId": "tailwindcss",
+    "title": "Livraison et soutenance · Bibliothèque d’interface pour un catalogue",
+    "brief": "Bibliothèque d’interface pour un catalogue. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "nodejs-milestone-1",
+    "courseId": "nodejs",
+    "title": "Prototype · API de commandes avec traitement de tâches",
+    "brief": "API de commandes avec traitement de tâches. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "nodejs-milestone-2",
+    "courseId": "nodejs",
+    "title": "Intégration · API de commandes avec traitement de tâches",
+    "brief": "API de commandes avec traitement de tâches. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "nodejs-milestone-3",
+    "courseId": "nodejs",
+    "title": "Livraison et soutenance · API de commandes avec traitement de tâches",
+    "brief": "API de commandes avec traitement de tâches. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "django-milestone-1",
+    "courseId": "django",
+    "title": "Prototype · Service de réservation Django",
+    "brief": "Service de réservation Django. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "django-milestone-2",
+    "courseId": "django",
+    "title": "Intégration · Service de réservation Django",
+    "brief": "Service de réservation Django. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "django-milestone-3",
+    "courseId": "django",
+    "title": "Livraison et soutenance · Service de réservation Django",
+    "brief": "Service de réservation Django. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "aspnet-core-milestone-1",
+    "courseId": "aspnet-core",
+    "title": "Prototype · API de réservations ASP.NET Core",
+    "brief": "API de réservations ASP.NET Core. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "aspnet-core-milestone-2",
+    "courseId": "aspnet-core",
+    "title": "Intégration · API de réservations ASP.NET Core",
+    "brief": "API de réservations ASP.NET Core. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "aspnet-core-milestone-3",
+    "courseId": "aspnet-core",
+    "title": "Livraison et soutenance · API de réservations ASP.NET Core",
+    "brief": "API de réservations ASP.NET Core. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "java-milestone-1",
+    "courseId": "java",
+    "title": "Prototype · Gestionnaire de prêts de matériel",
+    "brief": "Gestionnaire de prêts de matériel. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "java-milestone-2",
+    "courseId": "java",
+    "title": "Intégration · Gestionnaire de prêts de matériel",
+    "brief": "Gestionnaire de prêts de matériel. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "java-milestone-3",
+    "courseId": "java",
+    "title": "Livraison et soutenance · Gestionnaire de prêts de matériel",
+    "brief": "Gestionnaire de prêts de matériel. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "csharp-milestone-1",
+    "courseId": "csharp",
+    "title": "Prototype · Gestionnaire d’inventaire C#",
+    "brief": "Gestionnaire d’inventaire C#. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "csharp-milestone-2",
+    "courseId": "csharp",
+    "title": "Intégration · Gestionnaire d’inventaire C#",
+    "brief": "Gestionnaire d’inventaire C#. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "csharp-milestone-3",
+    "courseId": "csharp",
+    "title": "Livraison et soutenance · Gestionnaire d’inventaire C#",
+    "brief": "Gestionnaire d’inventaire C#. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "go-milestone-1",
+    "courseId": "go",
+    "title": "Prototype · Service de suivi de tâches Go",
+    "brief": "Service de suivi de tâches Go. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "go-milestone-2",
+    "courseId": "go",
+    "title": "Intégration · Service de suivi de tâches Go",
+    "brief": "Service de suivi de tâches Go. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "go-milestone-3",
+    "courseId": "go",
+    "title": "Livraison et soutenance · Service de suivi de tâches Go",
+    "brief": "Service de suivi de tâches Go. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "ruby-milestone-1",
+    "courseId": "ruby",
+    "title": "Prototype · Outil de gestion de dépenses Ruby",
+    "brief": "Outil de gestion de dépenses Ruby. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "ruby-milestone-2",
+    "courseId": "ruby",
+    "title": "Intégration · Outil de gestion de dépenses Ruby",
+    "brief": "Outil de gestion de dépenses Ruby. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "ruby-milestone-3",
+    "courseId": "ruby",
+    "title": "Livraison et soutenance · Outil de gestion de dépenses Ruby",
+    "brief": "Outil de gestion de dépenses Ruby. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "kotlin-milestone-1",
+    "courseId": "kotlin",
+    "title": "Prototype · Gestionnaire de catalogue Kotlin",
+    "brief": "Gestionnaire de catalogue Kotlin. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "kotlin-milestone-2",
+    "courseId": "kotlin",
+    "title": "Intégration · Gestionnaire de catalogue Kotlin",
+    "brief": "Gestionnaire de catalogue Kotlin. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "kotlin-milestone-3",
+    "courseId": "kotlin",
+    "title": "Livraison et soutenance · Gestionnaire de catalogue Kotlin",
+    "brief": "Gestionnaire de catalogue Kotlin. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "lua-milestone-1",
+    "courseId": "lua",
+    "title": "Prototype · Moteur de règles et inventaire Lua",
+    "brief": "Moteur de règles et inventaire Lua. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "lua-milestone-2",
+    "courseId": "lua",
+    "title": "Intégration · Moteur de règles et inventaire Lua",
+    "brief": "Moteur de règles et inventaire Lua. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "lua-milestone-3",
+    "courseId": "lua",
+    "title": "Livraison et soutenance · Moteur de règles et inventaire Lua",
+    "brief": "Moteur de règles et inventaire Lua. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "cobol-milestone-1",
+    "courseId": "cobol",
+    "title": "Prototype · Traitement de factures en lots COBOL",
+    "brief": "Traitement de factures en lots COBOL. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "cobol-milestone-2",
+    "courseId": "cobol",
+    "title": "Intégration · Traitement de factures en lots COBOL",
+    "brief": "Traitement de factures en lots COBOL. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "cobol-milestone-3",
+    "courseId": "cobol",
+    "title": "Livraison et soutenance · Traitement de factures en lots COBOL",
+    "brief": "Traitement de factures en lots COBOL. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "c-milestone-1",
+    "courseId": "c",
+    "title": "Prototype · Indexeur de fichiers et bibliothèque de collections C",
+    "brief": "Indexeur de fichiers et bibliothèque de collections C. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "c-milestone-2",
+    "courseId": "c",
+    "title": "Intégration · Indexeur de fichiers et bibliothèque de collections C",
+    "brief": "Indexeur de fichiers et bibliothèque de collections C. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "c-milestone-3",
+    "courseId": "c",
+    "title": "Livraison et soutenance · Indexeur de fichiers et bibliothèque de collections C",
+    "brief": "Indexeur de fichiers et bibliothèque de collections C. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "cpp-milestone-1",
+    "courseId": "cpp",
+    "title": "Prototype · Gestionnaire d’index et traitement de documents C++",
+    "brief": "Gestionnaire d’index et traitement de documents C++. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "cpp-milestone-2",
+    "courseId": "cpp",
+    "title": "Intégration · Gestionnaire d’index et traitement de documents C++",
+    "brief": "Gestionnaire d’index et traitement de documents C++. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "cpp-milestone-3",
+    "courseId": "cpp",
+    "title": "Livraison et soutenance · Gestionnaire d’index et traitement de documents C++",
+    "brief": "Gestionnaire d’index et traitement de documents C++. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "rust-milestone-1",
+    "courseId": "rust",
+    "title": "Prototype · Indexeur et service de traitement Rust",
+    "brief": "Indexeur et service de traitement Rust. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "rust-milestone-2",
+    "courseId": "rust",
+    "title": "Intégration · Indexeur et service de traitement Rust",
+    "brief": "Indexeur et service de traitement Rust. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "rust-milestone-3",
+    "courseId": "rust",
+    "title": "Livraison et soutenance · Indexeur et service de traitement Rust",
+    "brief": "Indexeur et service de traitement Rust. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "assembly-milestone-1",
+    "courseId": "assembly",
+    "title": "Prototype · Bibliothèque de routines x86-64 testée depuis C",
+    "brief": "Bibliothèque de routines x86-64 testée depuis C. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "assembly-milestone-2",
+    "courseId": "assembly",
+    "title": "Intégration · Bibliothèque de routines x86-64 testée depuis C",
+    "brief": "Bibliothèque de routines x86-64 testée depuis C. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "assembly-milestone-3",
+    "courseId": "assembly",
+    "title": "Livraison et soutenance · Bibliothèque de routines x86-64 testée depuis C",
+    "brief": "Bibliothèque de routines x86-64 testée depuis C. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "verilog-milestone-1",
+    "courseId": "verilog",
+    "title": "Prototype · Contrôleur de file et protocole matériel",
+    "brief": "Contrôleur de file et protocole matériel. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "verilog-milestone-2",
+    "courseId": "verilog",
+    "title": "Intégration · Contrôleur de file et protocole matériel",
+    "brief": "Contrôleur de file et protocole matériel. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "verilog-milestone-3",
+    "courseId": "verilog",
+    "title": "Livraison et soutenance · Contrôleur de file et protocole matériel",
+    "brief": "Contrôleur de file et protocole matériel. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "solidity-milestone-1",
+    "courseId": "solidity",
+    "title": "Prototype · Contrat de réservation avec dépôt simulé",
+    "brief": "Contrat de réservation avec dépôt simulé. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "solidity-milestone-2",
+    "courseId": "solidity",
+    "title": "Intégration · Contrat de réservation avec dépôt simulé",
+    "brief": "Contrat de réservation avec dépôt simulé. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "solidity-milestone-3",
+    "courseId": "solidity",
+    "title": "Livraison et soutenance · Contrat de réservation avec dépôt simulé",
+    "brief": "Contrat de réservation avec dépôt simulé. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "arduino-milestone-1",
+    "courseId": "arduino",
+    "title": "Prototype · Station de mesure et commande basse tension",
+    "brief": "Station de mesure et commande basse tension. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "arduino-milestone-2",
+    "courseId": "arduino",
+    "title": "Intégration · Station de mesure et commande basse tension",
+    "brief": "Station de mesure et commande basse tension. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "arduino-milestone-3",
+    "courseId": "arduino",
+    "title": "Livraison et soutenance · Station de mesure et commande basse tension",
+    "brief": "Station de mesure et commande basse tension. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "plc-milestone-1",
+    "courseId": "plc",
+    "title": "Prototype · Simulation de convoyeur et suivi de lots",
+    "brief": "Simulation de convoyeur et suivi de lots. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "plc-milestone-2",
+    "courseId": "plc",
+    "title": "Intégration · Simulation de convoyeur et suivi de lots",
+    "brief": "Simulation de convoyeur et suivi de lots. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "plc-milestone-3",
+    "courseId": "plc",
+    "title": "Livraison et soutenance · Simulation de convoyeur et suivi de lots",
+    "brief": "Simulation de convoyeur et suivi de lots. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "swift-milestone-1",
+    "courseId": "swift",
+    "title": "Prototype · Bibliothèque et application de suivi de dépenses Swift",
+    "brief": "Bibliothèque et application de suivi de dépenses Swift. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "swift-milestone-2",
+    "courseId": "swift",
+    "title": "Intégration · Bibliothèque et application de suivi de dépenses Swift",
+    "brief": "Bibliothèque et application de suivi de dépenses Swift. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "swift-milestone-3",
+    "courseId": "swift",
+    "title": "Livraison et soutenance · Bibliothèque et application de suivi de dépenses Swift",
+    "brief": "Bibliothèque et application de suivi de dépenses Swift. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "swiftui-milestone-1",
+    "courseId": "swiftui",
+    "title": "Prototype · Application de suivi de dépenses SwiftUI",
+    "brief": "Application de suivi de dépenses SwiftUI. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "swiftui-milestone-2",
+    "courseId": "swiftui",
+    "title": "Intégration · Application de suivi de dépenses SwiftUI",
+    "brief": "Application de suivi de dépenses SwiftUI. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "swiftui-milestone-3",
+    "courseId": "swiftui",
+    "title": "Livraison et soutenance · Application de suivi de dépenses SwiftUI",
+    "brief": "Application de suivi de dépenses SwiftUI. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "dart-milestone-1",
+    "courseId": "dart",
+    "title": "Prototype · Bibliothèque de budget et importateur Dart",
+    "brief": "Bibliothèque de budget et importateur Dart. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "dart-milestone-2",
+    "courseId": "dart",
+    "title": "Intégration · Bibliothèque de budget et importateur Dart",
+    "brief": "Bibliothèque de budget et importateur Dart. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "dart-milestone-3",
+    "courseId": "dart",
+    "title": "Livraison et soutenance · Bibliothèque de budget et importateur Dart",
+    "brief": "Bibliothèque de budget et importateur Dart. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "flutter-milestone-1",
+    "courseId": "flutter",
+    "title": "Prototype · Application de budget hors connexion Flutter",
+    "brief": "Application de budget hors connexion Flutter. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "flutter-milestone-2",
+    "courseId": "flutter",
+    "title": "Intégration · Application de budget hors connexion Flutter",
+    "brief": "Application de budget hors connexion Flutter. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "flutter-milestone-3",
+    "courseId": "flutter",
+    "title": "Livraison et soutenance · Application de budget hors connexion Flutter",
+    "brief": "Application de budget hors connexion Flutter. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "unity-milestone-1",
+    "courseId": "unity",
+    "title": "Prototype · Jeu d’exploration avec inventaire et sauvegarde",
+    "brief": "Jeu d’exploration avec inventaire et sauvegarde. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "unity-milestone-2",
+    "courseId": "unity",
+    "title": "Intégration · Jeu d’exploration avec inventaire et sauvegarde",
+    "brief": "Jeu d’exploration avec inventaire et sauvegarde. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "unity-milestone-3",
+    "courseId": "unity",
+    "title": "Livraison et soutenance · Jeu d’exploration avec inventaire et sauvegarde",
+    "brief": "Jeu d’exploration avec inventaire et sauvegarde. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "godot-milestone-1",
+    "courseId": "godot",
+    "title": "Prototype · Jeu 2D d’exploration Godot",
+    "brief": "Jeu 2D d’exploration Godot. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "godot-milestone-2",
+    "courseId": "godot",
+    "title": "Intégration · Jeu 2D d’exploration Godot",
+    "brief": "Jeu 2D d’exploration Godot. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "godot-milestone-3",
+    "courseId": "godot",
+    "title": "Livraison et soutenance · Jeu 2D d’exploration Godot",
+    "brief": "Jeu 2D d’exploration Godot. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "pygame-milestone-1",
+    "courseId": "pygame",
+    "title": "Prototype · Jeu d’arcade 2D Pygame",
+    "brief": "Jeu d’arcade 2D Pygame. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "pygame-milestone-2",
+    "courseId": "pygame",
+    "title": "Intégration · Jeu d’arcade 2D Pygame",
+    "brief": "Jeu d’arcade 2D Pygame. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "pygame-milestone-3",
+    "courseId": "pygame",
+    "title": "Livraison et soutenance · Jeu d’arcade 2D Pygame",
+    "brief": "Jeu d’arcade 2D Pygame. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "gdscript-milestone-1",
+    "courseId": "gdscript",
+    "title": "Prototype · Bibliothèque de logique de jeu GDScript",
+    "brief": "Bibliothèque de logique de jeu GDScript. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "gdscript-milestone-2",
+    "courseId": "gdscript",
+    "title": "Intégration · Bibliothèque de logique de jeu GDScript",
+    "brief": "Bibliothèque de logique de jeu GDScript. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "gdscript-milestone-3",
+    "courseId": "gdscript",
+    "title": "Livraison et soutenance · Bibliothèque de logique de jeu GDScript",
+    "brief": "Bibliothèque de logique de jeu GDScript. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "roblox-milestone-1",
+    "courseId": "roblox",
+    "title": "Prototype · Expérience coopérative avec inventaire persistant",
+    "brief": "Expérience coopérative avec inventaire persistant. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "roblox-milestone-2",
+    "courseId": "roblox",
+    "title": "Intégration · Expérience coopérative avec inventaire persistant",
+    "brief": "Expérience coopérative avec inventaire persistant. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "roblox-milestone-3",
+    "courseId": "roblox",
+    "title": "Livraison et soutenance · Expérience coopérative avec inventaire persistant",
+    "brief": "Expérience coopérative avec inventaire persistant. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "luau-milestone-1",
+    "courseId": "luau",
+    "title": "Prototype · Bibliothèque typée de règles et inventaire Luau",
+    "brief": "Bibliothèque typée de règles et inventaire Luau. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "luau-milestone-2",
+    "courseId": "luau",
+    "title": "Intégration · Bibliothèque typée de règles et inventaire Luau",
+    "brief": "Bibliothèque typée de règles et inventaire Luau. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "luau-milestone-3",
+    "courseId": "luau",
+    "title": "Livraison et soutenance · Bibliothèque typée de règles et inventaire Luau",
+    "brief": "Bibliothèque typée de règles et inventaire Luau. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "sqlite-milestone-1",
+    "courseId": "sqlite",
+    "title": "Prototype · Base de réservations et rapports SQLite",
+    "brief": "Base de réservations et rapports SQLite. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "sqlite-milestone-2",
+    "courseId": "sqlite",
+    "title": "Intégration · Base de réservations et rapports SQLite",
+    "brief": "Base de réservations et rapports SQLite. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "sqlite-milestone-3",
+    "courseId": "sqlite",
+    "title": "Livraison et soutenance · Base de réservations et rapports SQLite",
+    "brief": "Base de réservations et rapports SQLite. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "postgresql-milestone-1",
+    "courseId": "postgresql",
+    "title": "Prototype · Service de réservations transactionnel PostgreSQL",
+    "brief": "Service de réservations transactionnel PostgreSQL. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "postgresql-milestone-2",
+    "courseId": "postgresql",
+    "title": "Intégration · Service de réservations transactionnel PostgreSQL",
+    "brief": "Service de réservations transactionnel PostgreSQL. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "postgresql-milestone-3",
+    "courseId": "postgresql",
+    "title": "Livraison et soutenance · Service de réservations transactionnel PostgreSQL",
+    "brief": "Service de réservations transactionnel PostgreSQL. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "r-milestone-1",
+    "courseId": "r",
+    "title": "Prototype · Analyse reproductible de fréquentation et revenus",
+    "brief": "Analyse reproductible de fréquentation et revenus. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "r-milestone-2",
+    "courseId": "r",
+    "title": "Intégration · Analyse reproductible de fréquentation et revenus",
+    "brief": "Analyse reproductible de fréquentation et revenus. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "r-milestone-3",
+    "courseId": "r",
+    "title": "Livraison et soutenance · Analyse reproductible de fréquentation et revenus",
+    "brief": "Analyse reproductible de fréquentation et revenus. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "excel-milestone-1",
+    "courseId": "excel",
+    "title": "Prototype · Classeur de pilotage de réservations",
+    "brief": "Classeur de pilotage de réservations. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "excel-milestone-2",
+    "courseId": "excel",
+    "title": "Intégration · Classeur de pilotage de réservations",
+    "brief": "Classeur de pilotage de réservations. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "excel-milestone-3",
+    "courseId": "excel",
+    "title": "Livraison et soutenance · Classeur de pilotage de réservations",
+    "brief": "Classeur de pilotage de réservations. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "power-bi-milestone-1",
+    "courseId": "power-bi",
+    "title": "Prototype · Modèle et tableau de bord de fréquentation",
+    "brief": "Modèle et tableau de bord de fréquentation. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "power-bi-milestone-2",
+    "courseId": "power-bi",
+    "title": "Intégration · Modèle et tableau de bord de fréquentation",
+    "brief": "Modèle et tableau de bord de fréquentation. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "power-bi-milestone-3",
+    "courseId": "power-bi",
+    "title": "Livraison et soutenance · Modèle et tableau de bord de fréquentation",
+    "brief": "Modèle et tableau de bord de fréquentation. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "machine-learning-milestone-1",
+    "courseId": "machine-learning",
+    "title": "Prototype · Prévision de fréquentation et dossier d’évaluation",
+    "brief": "Prévision de fréquentation et dossier d’évaluation. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "machine-learning-milestone-2",
+    "courseId": "machine-learning",
+    "title": "Intégration · Prévision de fréquentation et dossier d’évaluation",
+    "brief": "Prévision de fréquentation et dossier d’évaluation. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "machine-learning-milestone-3",
+    "courseId": "machine-learning",
+    "title": "Livraison et soutenance · Prévision de fréquentation et dossier d’évaluation",
+    "brief": "Prévision de fréquentation et dossier d’évaluation. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "ai-prompts-milestone-1",
+    "courseId": "ai-prompts",
+    "title": "Prototype · Assistant de tri de demandes avec évaluation",
+    "brief": "Assistant de tri de demandes avec évaluation. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "ai-prompts-milestone-2",
+    "courseId": "ai-prompts",
+    "title": "Intégration · Assistant de tri de demandes avec évaluation",
+    "brief": "Assistant de tri de demandes avec évaluation. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "ai-prompts-milestone-3",
+    "courseId": "ai-prompts",
+    "title": "Livraison et soutenance · Assistant de tri de demandes avec évaluation",
+    "brief": "Assistant de tri de demandes avec évaluation. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "ai-engineering-milestone-1",
+    "courseId": "ai-engineering",
+    "title": "Prototype · Assistant documentaire évalué et traçable",
+    "brief": "Assistant documentaire évalué et traçable. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "ai-engineering-milestone-2",
+    "courseId": "ai-engineering",
+    "title": "Intégration · Assistant documentaire évalué et traçable",
+    "brief": "Assistant documentaire évalué et traçable. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "ai-engineering-milestone-3",
+    "courseId": "ai-engineering",
+    "title": "Livraison et soutenance · Assistant documentaire évalué et traçable",
+    "brief": "Assistant documentaire évalué et traçable. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "pyspark-milestone-1",
+    "courseId": "pyspark",
+    "title": "Prototype · Pipeline distribué de ventes et qualité de données",
+    "brief": "Pipeline distribué de ventes et qualité de données. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "pyspark-milestone-2",
+    "courseId": "pyspark",
+    "title": "Intégration · Pipeline distribué de ventes et qualité de données",
+    "brief": "Pipeline distribué de ventes et qualité de données. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "pyspark-milestone-3",
+    "courseId": "pyspark",
+    "title": "Livraison et soutenance · Pipeline distribué de ventes et qualité de données",
+    "brief": "Pipeline distribué de ventes et qualité de données. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "terminal-milestone-1",
+    "courseId": "terminal",
+    "title": "Prototype · Outil de contrôle et archivage de journaux locaux",
+    "brief": "Outil de contrôle et archivage de journaux locaux. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "terminal-milestone-2",
+    "courseId": "terminal",
+    "title": "Intégration · Outil de contrôle et archivage de journaux locaux",
+    "brief": "Outil de contrôle et archivage de journaux locaux. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "terminal-milestone-3",
+    "courseId": "terminal",
+    "title": "Livraison et soutenance · Outil de contrôle et archivage de journaux locaux",
+    "brief": "Outil de contrôle et archivage de journaux locaux. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "git-milestone-1",
+    "courseId": "git",
+    "title": "Prototype · Dépôt collaboratif avec corrections, versions et reprise",
+    "brief": "Dépôt collaboratif avec corrections, versions et reprise. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "git-milestone-2",
+    "courseId": "git",
+    "title": "Intégration · Dépôt collaboratif avec corrections, versions et reprise",
+    "brief": "Dépôt collaboratif avec corrections, versions et reprise. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "git-milestone-3",
+    "courseId": "git",
+    "title": "Livraison et soutenance · Dépôt collaboratif avec corrections, versions et reprise",
+    "brief": "Dépôt collaboratif avec corrections, versions et reprise. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "powershell-milestone-1",
+    "courseId": "powershell",
+    "title": "Prototype · Inventaire local et rapport JSON reproductible",
+    "brief": "Inventaire local et rapport JSON reproductible. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "powershell-milestone-2",
+    "courseId": "powershell",
+    "title": "Intégration · Inventaire local et rapport JSON reproductible",
+    "brief": "Inventaire local et rapport JSON reproductible. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "powershell-milestone-3",
+    "courseId": "powershell",
+    "title": "Livraison et soutenance · Inventaire local et rapport JSON reproductible",
+    "brief": "Inventaire local et rapport JSON reproductible. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "docker-milestone-1",
+    "courseId": "docker",
+    "title": "Prototype · Service local conteneurisé avec stockage et procédure de reprise",
+    "brief": "Service local conteneurisé avec stockage et procédure de reprise. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "docker-milestone-2",
+    "courseId": "docker",
+    "title": "Intégration · Service local conteneurisé avec stockage et procédure de reprise",
+    "brief": "Service local conteneurisé avec stockage et procédure de reprise. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "docker-milestone-3",
+    "courseId": "docker",
+    "title": "Livraison et soutenance · Service local conteneurisé avec stockage et procédure de reprise",
+    "brief": "Service local conteneurisé avec stockage et procédure de reprise. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "kubernetes-milestone-1",
+    "courseId": "kubernetes",
+    "title": "Prototype · Déploiement observable et récupérable d’un service de laboratoire",
+    "brief": "Déploiement observable et récupérable d’un service de laboratoire. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "kubernetes-milestone-2",
+    "courseId": "kubernetes",
+    "title": "Intégration · Déploiement observable et récupérable d’un service de laboratoire",
+    "brief": "Déploiement observable et récupérable d’un service de laboratoire. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "kubernetes-milestone-3",
+    "courseId": "kubernetes",
+    "title": "Livraison et soutenance · Déploiement observable et récupérable d’un service de laboratoire",
+    "brief": "Déploiement observable et récupérable d’un service de laboratoire. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "physics-milestone-1",
+    "courseId": "physics",
+    "title": "Prototype · Dossier de simulation d’un chariot sur une piste",
+    "brief": "Dossier de simulation d’un chariot sur une piste. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "physics-milestone-2",
+    "courseId": "physics",
+    "title": "Intégration · Dossier de simulation d’un chariot sur une piste",
+    "brief": "Dossier de simulation d’un chariot sur une piste. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "physics-milestone-3",
+    "courseId": "physics",
+    "title": "Livraison et soutenance · Dossier de simulation d’un chariot sur une piste",
+    "brief": "Dossier de simulation d’un chariot sur une piste. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "chemistry-milestone-1",
+    "courseId": "chemistry",
+    "title": "Prototype · Dossier théorique de réaction et bilan de matière",
+    "brief": "Dossier théorique de réaction et bilan de matière. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "chemistry-milestone-2",
+    "courseId": "chemistry",
+    "title": "Intégration · Dossier théorique de réaction et bilan de matière",
+    "brief": "Dossier théorique de réaction et bilan de matière. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "chemistry-milestone-3",
+    "courseId": "chemistry",
+    "title": "Livraison et soutenance · Dossier théorique de réaction et bilan de matière",
+    "brief": "Dossier théorique de réaction et bilan de matière. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "cybersecurity-milestone-1",
+    "courseId": "cybersecurity",
+    "title": "Prototype · Durcissement et revue d’un service de notes privées de laboratoire",
+    "brief": "Durcissement et revue d’un service de notes privées de laboratoire. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "cybersecurity-milestone-2",
+    "courseId": "cybersecurity",
+    "title": "Intégration · Durcissement et revue d’un service de notes privées de laboratoire",
+    "brief": "Durcissement et revue d’un service de notes privées de laboratoire. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "cybersecurity-milestone-3",
+    "courseId": "cybersecurity",
+    "title": "Livraison et soutenance · Durcissement et revue d’un service de notes privées de laboratoire",
+    "brief": "Durcissement et revue d’un service de notes privées de laboratoire. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "python-milestone-1",
+    "courseId": "python",
+    "title": "Prototype · Gestionnaire de commandes et de stocks",
+    "brief": "Gestionnaire de commandes et de stocks. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "python-milestone-2",
+    "courseId": "python",
+    "title": "Intégration · Gestionnaire de commandes et de stocks",
+    "brief": "Gestionnaire de commandes et de stocks. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "python-milestone-3",
+    "courseId": "python",
+    "title": "Livraison et soutenance · Gestionnaire de commandes et de stocks",
+    "brief": "Gestionnaire de commandes et de stocks. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "javascript-milestone-1",
+    "courseId": "javascript",
+    "title": "Prototype · Gestionnaire de commandes et de stocks",
+    "brief": "Gestionnaire de commandes et de stocks. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "javascript-milestone-2",
+    "courseId": "javascript",
+    "title": "Intégration · Gestionnaire de commandes et de stocks",
+    "brief": "Gestionnaire de commandes et de stocks. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "javascript-milestone-3",
+    "courseId": "javascript",
+    "title": "Livraison et soutenance · Gestionnaire de commandes et de stocks",
+    "brief": "Gestionnaire de commandes et de stocks. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  },
+  {
+    "id": "typescript-milestone-1",
+    "courseId": "typescript",
+    "title": "Prototype · Gestionnaire de commandes et de stocks",
+    "brief": "Gestionnaire de commandes et de stocks. Construis une première version depuis un contrat écrit avec les trois premiers modules. Délimite une fonction utile et vérifie-la sur des données différentes de celles du cours.",
+    "documentaryStatus": "unmapped",
+    "criteria": 6
+  },
+  {
+    "id": "typescript-milestone-2",
+    "courseId": "typescript",
+    "title": "Intégration · Gestionnaire de commandes et de stocks",
+    "brief": "Gestionnaire de commandes et de stocks. Assemble les sept premiers modules en un résultat utilisable. Définis leurs interfaces, traite les échecs et conserve les vérifications du prototype.",
+    "documentaryStatus": "unmapped",
+    "criteria": 7
+  },
+  {
+    "id": "typescript-milestone-3",
+    "courseId": "typescript",
+    "title": "Livraison et soutenance · Gestionnaire de commandes et de stocks",
+    "brief": "Gestionnaire de commandes et de stocks. Livre le projet complet depuis le cahier des charges ci-dessous. Fais reproduire tes résultats par une autre personne, puis défends tes choix et réalise une modification imprévue.",
+    "documentaryStatus": "unmapped",
+    "criteria": 12
+  }
+]

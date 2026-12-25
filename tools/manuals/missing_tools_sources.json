@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id":"powerbi-start", "title":"Power BI : premiers rapports et données, documentation Microsoft conservée", "url":"https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started",
+      "courseIds":["power-bi"], "asset":"assets/manuals/powerbi-start.json", "documentId":"powerbi-start", "status":"approved",
+      "license":"CC-BY-4.0 (texte) ; MIT (exemples)", "publisher":"Microsoft et contributeurs Power BI ; copie du dépôt conservée par Rui Romano", "revision":"033c5c3e3f0e167ff390fad1f94aac0de06e0343", "version":"Copie documentaire historique de Power BI, articles datés dans pageInventory (notamment octobre 2023) ; ce n'est pas la documentation 2026",
+      "licenses":[
+        {"url":"https://raw.githubusercontent.com/RuiRomano/powerbi-docs/033c5c3e3f0e167ff390fad1f94aac0de06e0343/LICENSE","markers":["Attribution 4.0 International","reproduce and Share the Licensed Material"],"role":"documentation"},
+        {"url":"https://raw.githubusercontent.com/RuiRomano/powerbi-docs/033c5c3e3f0e167ff390fad1f94aac0de06e0343/LICENSE-CODE","markers":["Copyright (c) Microsoft Corporation","Permission is hereby granted"],"role":"examples"},
+        {"url":"https://raw.githubusercontent.com/RuiRomano/powerbi-docs/033c5c3e3f0e167ff390fad1f94aac0de06e0343/ThirdPartyNotices","markers":["Microsoft and any contributors grant you a license to the Microsoft documentation","Creative Commons Attribution 4.0"],"role":"notice explicite du titulaire des droits"}
+      ],
+      "includeScope":"https://raw.githubusercontent.com/RuiRomano/powerbi-docs/033c5c3e3f0e167ff390fad1f94aac0de06e0343/",
+      "attribution":"Microsoft et contributeurs Power BI. Texte CC BY 4.0 ; exemples MIT. Originaux du dépôt Microsoft conservés dans le fork RuiRomano/powerbi-docs à la révision indiquée. Extraction de présentation et inclusions documentaires résolues ; aucune actualisation ni traduction des procédures.",
+      "scopeDescription":"Premiers rapports Power BI Desktop et service : découverte du produit, installation, connexion, transformation et combinaison de données, premier rapport et publication. Articles originaux Microsoft d'une copie historique à révision fixe.",
+      "scopes":["https://github.com/RuiRomano/powerbi-docs/tree/033c5c3e3f0e167ff390fad1f94aac0de06e0343/powerbi-docs/"],
+      "limitations":["Copie historique, principalement 2023 : les menus, offres commerciales et écrans 2026 peuvent différer. Le dépôt Microsoft public original répondait 404 lors de cette acquisition.","Texte anglais original ; captures, classeurs d'exemple, comptes et logiciel Power BI non embarqués. Les procédures cloud nécessitent une connexion."],
+      "pageGroups":[{"baseUrl":"https://github.com/RuiRomano/powerbi-docs/blob/033c5c3e3f0e167ff390fad1f94aac0de06e0343/powerbi-docs/","sourceBaseUrl":"https://raw.githubusercontent.com/RuiRomano/powerbi-docs/033c5c3e3f0e167ff390fad1f94aac0de06e0343/powerbi-docs/","format":"markdown","paths":[
+        ["fundamentals/power-bi-overview.md","What is Power BI?","01 · Découvrir Power BI"],
+        ["fundamentals/desktop-what-is-desktop.md","What is Power BI Desktop?","01 · Découvrir Power BI"],
+        ["fundamentals/desktop-get-the-desktop.md","Get Power BI Desktop","02 · Installer et préparer"],
+        ["fundamentals/desktop-getting-started.md","Get started with Power BI Desktop","03 · Construire son premier rapport Desktop"],
+        ["connect-data/desktop-connect-to-data.md","Connect to data","04 · Connecter et préparer les données"],
+        ["connect-data/desktop-shape-and-combine-data.md","Shape and combine data","04 · Connecter et préparer les données"],
+        ["create-reports/desktop-excel-stunning-report.md","From Excel to a report","05 · Créer et publier un rapport complet"],
+        ["fundamentals/service-get-started.md","Get started with the Power BI service","05 · Créer et publier un rapport complet"]
+      ]}]
+    },
+    {
+      "id":"powerbi-manual", "title":"Power BI : modèles, DAX et visualisations, documentation Microsoft conservée", "url":"https://learn.microsoft.com/en-us/power-bi/",
+      "courseIds":["power-bi"], "asset":"assets/manuals/powerbi-manual.json", "documentId":"powerbi-manual", "status":"approved",
+      "license":"CC-BY-4.0 (texte) ; MIT (exemples)", "publisher":"Microsoft et contributeurs Power BI ; copie du dépôt conservée par Rui Romano", "revision":"033c5c3e3f0e167ff390fad1f94aac0de06e0343", "version":"Copie historique de Power BI, dates originales par page ; ce n'est pas un manuel de la version 2026",
+      "licenses":[
+        {"url":"https://raw.githubusercontent.com/RuiRomano/powerbi-docs/033c5c3e3f0e167ff390fad1f94aac0de06e0343/LICENSE","markers":["Attribution 4.0 International","reproduce and Share the Licensed Material"],"role":"documentation"},
+        {"url":"https://raw.githubusercontent.com/RuiRomano/powerbi-docs/033c5c3e3f0e167ff390fad1f94aac0de06e0343/LICENSE-CODE","markers":["Copyright (c) Microsoft Corporation","Permission is hereby granted"],"role":"examples"},
+        {"url":"https://raw.githubusercontent.com/RuiRomano/powerbi-docs/033c5c3e3f0e167ff390fad1f94aac0de06e0343/ThirdPartyNotices","markers":["Microsoft and any contributors grant you a license to the Microsoft documentation","Creative Commons Attribution 4.0"],"role":"notice explicite du titulaire des droits"}
+      ],
+      "includeScope":"https://raw.githubusercontent.com/RuiRomano/powerbi-docs/033c5c3e3f0e167ff390fad1f94aac0de06e0343/",
+      "attribution":"Microsoft et contributeurs Power BI. Texte CC BY 4.0 ; exemples MIT. Originaux Microsoft conservés dans le fork RuiRomano/powerbi-docs à la révision indiquée ; extraction de présentation et découpage par titres.",
+      "scopeDescription":"Sélection de guides Microsoft historiques : Query Editor, relations de données, schéma en étoile, DAX, mesures, colonnes calculées, visualisations et filtres. Ce corpus n'est pas la référence complète de Power BI, DAX ou Power Query.",
+      "scopes":["https://github.com/RuiRomano/powerbi-docs/tree/033c5c3e3f0e167ff390fad1f94aac0de06e0343/powerbi-docs/"],
+      "limitations":["Documentation historique, dates originales par page ; les menus et fonctionnalités actuels peuvent différer.","Texte anglais ; captures et jeux de données externes. Passerelles, administration, Fabric, toute la référence DAX et tous les connecteurs ne sont pas couverts."],
+      "pageGroups":[{"baseUrl":"https://github.com/RuiRomano/powerbi-docs/blob/033c5c3e3f0e167ff390fad1f94aac0de06e0343/powerbi-docs/","sourceBaseUrl":"https://raw.githubusercontent.com/RuiRomano/powerbi-docs/033c5c3e3f0e167ff390fad1f94aac0de06e0343/powerbi-docs/","format":"markdown","paths":[
+        ["transform-model/desktop-query-overview.md","Query overview","01 · Transformer les données"],
+        ["transform-model/desktop-common-query-tasks.md","Common query tasks","01 · Transformer les données"],
+        ["transform-model/desktop-relationships-understand.md","Understand relationships","02 · Construire le modèle de données"],
+        ["transform-model/desktop-create-and-manage-relationships.md","Create and manage relationships","02 · Construire le modèle de données"],
+        ["guidance/star-schema.md","Understand star schema","02 · Construire le modèle de données"],
+        ["transform-model/desktop-quickstart-learn-dax-basics.md","DAX basics","03 · Calculer avec DAX"],
+        ["transform-model/desktop-tutorial-create-measures.md","Create measures","03 · Calculer avec DAX"],
+        ["transform-model/desktop-tutorial-create-calculated-columns.md","Create calculated columns","03 · Calculer avec DAX"],
+        ["transform-model/desktop-calculations-options.md","Calculation options","03 · Calculer avec DAX"],
+        ["visuals/power-bi-report-visualizations.md","Report visualizations","04 · Visualiser et filtrer"],
+        ["visuals/power-bi-visualization-types-for-reports-and-q-and-a.md","Visualization types","04 · Visualiser et filtrer"],
+        ["create-reports/power-bi-report-add-filter.md","Add a filter to a report","04 · Visualiser et filtrer"],
+        ["create-reports/desktop-conditional-table-formatting.md","Conditional formatting in tables","04 · Visualiser et filtrer"]
+      ]}]
+    },
+    {
+      "id":"arduino-manual", "title":"Arduino : référence anglaise des structures, types et fonctions", "url":"https://github.com/arduino/reference-en/tree/b367b025a1eba4c78ec9ebe0f5766349f6d11c1c/Language",
+      "courseIds":["arduino"], "asset":"assets/manuals/arduino-manual.json", "documentId":"arduino-manual", "status":"approved",
+      "license":"CC-BY-SA-3.0", "publisher":"Arduino et contributeurs Arduino Language Reference", "revision":"b367b025a1eba4c78ec9ebe0f5766349f6d11c1c", "version":"Arduino reference-en, révision du 11 avril 2025 ; référence historique distincte du nouveau site 2026",
+      "licenses":[{"url":"https://raw.githubusercontent.com/arduino/reference-en/b367b025a1eba4c78ec9ebe0f5766349f6d11c1c/LICENSE.md","markers":["Attribution-ShareAlike 3.0 Unported","Reproduce the Work"],"role":"documentation"}],
+      "attribution":"Arduino et contributeurs Arduino Language Reference. Texte CC BY-SA 3.0 Unported. Originaux AsciiDoc à la révision indiquée ; retrait des commentaires et des métadonnées de présentation, conservation de la prose et des exemples. Le découpage local est soumis à CC BY-SA 3.0.",
+      "scopeDescription":"Tous les fichiers AsciiDoc du répertoire Language/ du dépôt anglais reference-en à la révision indiquée : structure des sketches, opérateurs, types, constantes, variables et fonctions/bibliothèques documentées. L'inventaire exact du dépôt est conservé.",
+      "scopes":["https://github.com/arduino/reference-en/tree/b367b025a1eba4c78ec9ebe0f5766349f6d11c1c/Language/"],
+      "limitations":["Référence anglaise historique de 2025 ; les cartes, versions et bibliothèques plus récentes peuvent comporter des API supplémentaires.","Images et liens vers les exemples matériels externes. Le balisage des liens AsciiDoc est conservé comme texte lisible ; l'application n'exécute pas AsciiDoc."],
+      "repositoryTree":{
+        "url":"https://api.github.com/repos/arduino/reference-en/git/trees/b367b025a1eba4c78ec9ebe0f5766349f6d11c1c?recursive=1",
+        "prefix":"Language/", "suffix":".adoc", "format":"asciidoc",
+        "publicBaseUrl":"https://github.com/arduino/reference-en/blob/b367b025a1eba4c78ec9ebe0f5766349f6d11c1c/",
+        "sourceBaseUrl":"https://raw.githubusercontent.com/arduino/reference-en/b367b025a1eba4c78ec9ebe0f5766349f6d11c1c/",
+        "stages":[
+          {"prefix":"Language/Structure/Sketch/","stage":"01 · Structure des sketches"},
+          {"prefix":"Language/Structure/","stage":"02 · Contrôle et opérateurs"},
+          {"prefix":"Language/Variables/","stage":"03 · Types, constantes et variables"},
+          {"prefix":"Language/Functions/","stage":"04 · Fonctions et bibliothèques"}
+        ]
+      }
+    },
+    {
+      "id":"tailwind-manual", "title":"Installation et manuel Tailwind CSS", "url":"https://tailwindcss.com/docs/installation/using-vite",
+      "courseIds":["tailwindcss"], "documentId":"tailwind-manual", "status":"link_only",
+      "reason":"La licence MIT du framework ne couvre pas sa documentation : les README des branches v3 et v4 de tailwindcss.com déclarent explicitement que ce projet n'a pas de licence open source et appartient à Tailwind Labs. L'arbre complet de la révision v4 examinée ne contient aucune licence de redistribution du texte. Aucun texte importé.",
+      "evidenceUrls":["https://raw.githubusercontent.com/tailwindlabs/tailwindcss.com/v3/README.md","https://raw.githubusercontent.com/tailwindlabs/tailwindcss.com/7f92c2213315c195dae583d68752da4042da3ade/README.md","https://api.github.com/repos/tailwindlabs/tailwindcss.com/git/trees/7f92c2213315c195dae583d68752da4042da3ade?recursive=1","https://raw.githubusercontent.com/tailwindlabs/tailwindcss.com/7f92c2213315c195dae583d68752da4042da3ade/package.json"]
+    },
+    {
+      "id":"pygame-start", "title":"Premiers programmes Pygame", "url":"https://www.pygame.org/docs/",
+      "courseIds":["pygame"], "documentId":"pygame-start", "status":"link_only",
+      "reason":"La notice examinée LGPL-2.1 vise explicitement la bibliothèque. Les articles PygameIntro, MoveIt, SpriteIntro et Chimp sont attribués à leurs auteurs mais ne portent pas de licence textuelle explicite ; PygameIntro signale une publication originale PyZine. La redistribution de ces articles n'est pas confirmée. Aucun texte importé.",
+      "evidenceUrls":["https://raw.githubusercontent.com/pygame/pygame/85fda3f719d437cf27106afae8c890e6b88ba5f5/README.rst","https://www.pygame.org/docs/LGPL.txt","https://raw.githubusercontent.com/pygame/pygame/85fda3f719d437cf27106afae8c890e6b88ba5f5/docs/reST/tut/PygameIntro.rst","https://raw.githubusercontent.com/pygame/pygame/85fda3f719d437cf27106afae8c890e6b88ba5f5/docs/reST/tut/ChimpLineByLine.rst"]
+    },
+    {
+      "id":"pygame-reference", "title":"Référence Pygame", "url":"https://www.pygame.org/docs/ref/pygame.html",
+      "courseIds":["pygame"], "documentId":"pygame-reference", "status":"link_only",
+      "reason":"Le fichier docs/LGPL.txt donne le texte de la LGPL de la bibliothèque ; README.rst dit This library is distributed. La configuration Sphinx fournit le copyright des développeurs sans permission distincte pour le texte documentaire. Périmètre de licence documentaire non confirmé : conserver le lien.",
+      "evidenceUrls":["https://raw.githubusercontent.com/pygame/pygame/85fda3f719d437cf27106afae8c890e6b88ba5f5/README.rst","https://raw.githubusercontent.com/pygame/pygame/85fda3f719d437cf27106afae8c890e6b88ba5f5/docs/reST/conf.py","https://raw.githubusercontent.com/pygame/pygame/85fda3f719d437cf27106afae8c890e6b88ba5f5/docs/reST/ref/display.rst","https://www.pygame.org/docs/ref/display.html"]
+    },
+    {
+      "id":"roblox-tutorial", "title":"Roblox Studio : premiers projets, histoire interactive et jeu de plateformes", "url":"https://create.roblox.com/docs/tutorials/curriculums/studio",
+      "courseIds":["roblox"], "asset":"assets/manuals/roblox-tutorial.json", "documentId":"roblox-tutorial", "status":"approved",
+      "license":"CC-BY-4.0 (texte) ; MIT (exemples)", "publisher":"Roblox Corporation et contributeurs Creator Documentation", "revision":"15274606f14d3fdbd5536f1f482ab31ab2318a69", "version":"Creator Documentation, révision du 5 décembre 2026",
+      "licenses":[
+        {"url":"https://raw.githubusercontent.com/Roblox/creator-docs/15274606f14d3fdbd5536f1f482ab31ab2318a69/LICENSE","markers":["Attribution 4.0 International","reproduce and Share the Licensed Material"],"role":"documentation"},
+        {"url":"https://raw.githubusercontent.com/Roblox/creator-docs/15274606f14d3fdbd5536f1f482ab31ab2318a69/LICENSE-CODE","markers":["Copyright (c) 2023 Roblox Corporation","Permission is hereby granted"],"role":"examples"}
+      ],
+      "attribution":"Roblox Corporation et contributeurs Creator Documentation. Texte CC BY 4.0 ; exemples MIT. Métadonnées et wrappers MDX retirés ; prose anglaise et code d'origine conservés, sans traduction ni synthèse.",
+      "scopeDescription":"Parcours complets Studio, Building et Coding, puis Core Curriculum : installer Studio, construire et tester, écrire une histoire interactive et réaliser un jeu de plateformes 3D (terrain, éclairage, effets, scripts et données du joueur).",
+      "scopes":["https://create.roblox.com/docs/tutorials/curriculums/"],
+      "limitations":["Texte original anglais ; vidéos, captures, modèles et fichiers Studio externes. Les exercices demandent Roblox Studio et un compte.","Le chemin historique /tutorials/first-experience n'existe plus dans cette révision du dépôt ; les curriculums officiels actuels sont importés et identifiés explicitement."],
+      "pageGroups":[{"baseUrl":"https://github.com/Roblox/creator-docs/blob/15274606f14d3fdbd5536f1f482ab31ab2318a69/content/en-us/tutorials/curriculums/","sourceBaseUrl":"https://raw.githubusercontent.com/Roblox/creator-docs/15274606f14d3fdbd5536f1f482ab31ab2318a69/content/en-us/tutorials/curriculums/","format":"markdown","paths":[
+        ["studio/index.md","Learn about Studio","01 · Installer et découvrir Studio"],
+        ["studio/create-account.md","Create an account","01 · Installer et découvrir Studio"],
+        ["studio/install-studio.md","Install Studio","01 · Installer et découvrir Studio"],
+        ["studio/explore-ui.md","Explore the UI","01 · Installer et découvrir Studio"],
+        ["studio/next-steps.md","Studio next steps","01 · Installer et découvrir Studio"],
+        ["building/index.md","Building curriculum","02 · Construire un premier jeu"],
+        ["building/get-started.md","Get started building","02 · Construire un premier jeu"],
+        ["building/work-with-parts.md","Work with parts","02 · Construire un premier jeu"],
+        ["building/code-with-assistant.md","Code with Assistant","02 · Construire un premier jeu"],
+        ["building/test-and-save.md","Test and save","02 · Construire un premier jeu"],
+        ["building/next-steps.md","Building next steps","02 · Construire un premier jeu"],
+        ["coding/index.md","Coding curriculum","03 · Programmer une histoire interactive"],
+        ["coding/get-started.md","Get started coding","03 · Programmer une histoire interactive"],
+        ["coding/work-with-variables.md","Work with variables","03 · Programmer une histoire interactive"],
+        ["coding/test-and-save.md","Test and save","03 · Programmer une histoire interactive"],
+        ["coding/customize-strings.md","Customize strings","03 · Programmer une histoire interactive"],
+        ["coding/next-steps.md","Coding next steps","03 · Programmer une histoire interactive"],
+        ["core/index.md","Core curriculum","04 · Créer le monde du jeu de plateformes"],
+        ["core/building/create-a-project.md","Create a project","04 · Créer le monde du jeu de plateformes"],
+        ["core/building/greybox-a-playable-area.md","Greybox a playable area","04 · Créer le monde du jeu de plateformes"],
+        ["core/building/create-an-environment-with-terrain.md","Create an environment with terrain","04 · Créer le monde du jeu de plateformes"],
+        ["core/building/apply-polished-assets.md","Apply polished assets","04 · Créer le monde du jeu de plateformes"],
+        ["core/building/create-basic-visual-effects.md","Create basic visual effects","04 · Créer le monde du jeu de plateformes"],
+        ["core/building/customize-global-lighting.md","Customize global lighting","04 · Créer le monde du jeu de plateformes"],
+        ["core/scripting/script-game-behavior.md","Script game behavior","05 · Programmer le jeu de plateformes"],
+        ["core/scripting/create-player-hazards.md","Create player hazards","05 · Programmer le jeu de plateformes"],
+        ["core/scripting/record-and-display-player-data.md","Record and display player data","05 · Programmer le jeu de plateformes"],
+        ["core/scripting/script-an-upgrade-button.md","Script an upgrade button","05 · Programmer le jeu de plateformes"]
+      ]}]
+    },
+    {
+      "id":"roblox-manual", "title":"Roblox : scripts, événements et architecture client-serveur", "url":"https://create.roblox.com/docs/scripting",
+      "courseIds":["roblox"], "asset":"assets/manuals/roblox-manual.json", "documentId":"roblox-manual", "status":"approved",
+      "license":"CC-BY-4.0 (texte) ; MIT (exemples)", "publisher":"Roblox Corporation et contributeurs Creator Documentation", "revision":"15274606f14d3fdbd5536f1f482ab31ab2318a69", "version":"Creator Documentation, révision du 5 décembre 2026",
+      "licenses":[
+        {"url":"https://raw.githubusercontent.com/Roblox/creator-docs/15274606f14d3fdbd5536f1f482ab31ab2318a69/LICENSE","markers":["Attribution 4.0 International","reproduce and Share the Licensed Material"],"role":"documentation"},
+        {"url":"https://raw.githubusercontent.com/Roblox/creator-docs/15274606f14d3fdbd5536f1f482ab31ab2318a69/LICENSE-CODE","markers":["Copyright (c) 2023 Roblox Corporation","Permission is hereby granted"],"role":"examples"}
+      ],
+      "attribution":"Roblox Corporation et contributeurs Creator Documentation. Texte CC BY 4.0 ; exemples MIT. Extraction du texte MDX et découpage par titres ; prose anglaise et code d'origine conservés.",
+      "scopeDescription":"Guide ciblé des scripts, modules, services, événements, exécution client-serveur, synchronisation, tests Studio et sécurité de la frontière client-serveur. La référence des classes du moteur est une source distincte.",
+      "scopes":["https://create.roblox.com/docs/scripting/","https://create.roblox.com/docs/studio/"],
+      "limitations":["Texte original anglais. Modèles, vidéos et captures externes.","Les milliers de classes et membres de l'API Engine ne sont pas importés ; ce guide n'est pas le manuel complet de tous les outils Roblox."],
+      "pageGroups":[{"baseUrl":"https://github.com/Roblox/creator-docs/blob/15274606f14d3fdbd5536f1f482ab31ab2318a69/content/en-us/","sourceBaseUrl":"https://raw.githubusercontent.com/Roblox/creator-docs/15274606f14d3fdbd5536f1f482ab31ab2318a69/content/en-us/","format":"markdown","paths":[
+        ["scripting/index.md","Scripting","01 · Scripts et services"],
+        ["scripting/locations.md","Script locations","01 · Scripts et services"],
+        ["scripting/services.md","Services","01 · Scripts et services"],
+        ["scripting/module.md","Module scripts","01 · Scripts et services"],
+        ["scripting/attributes.md","Attributes","01 · Scripts et services"],
+        ["scripting/events/index.md","Events","02 · Événements et communication"],
+        ["scripting/events/bindable.md","Bindable events","02 · Événements et communication"],
+        ["scripting/events/remote.md","Remote events","02 · Événements et communication"],
+        ["scripting/events/deferred.md","Deferred events","02 · Événements et communication"],
+        ["scripting/debounce.md","Debounce","02 · Événements et communication"],
+        ["scripting/scheduler.md","Task scheduler","03 · Exécution et synchronisation"],
+        ["scripting/sync.md","Synchronization","03 · Exécution et synchronisation"],
+        ["scripting/security/client-server-boundary.md","Client-server boundary","04 · Sécuriser l'architecture"],
+        ["scripting/security/defensive-design.md","Defensive design","04 · Sécuriser l'architecture"],
+        ["scripting/security/third-party-vulnerabilities.md","Third-party vulnerabilities","04 · Sécuriser l'architecture"],
+        ["studio/testing-modes.md","Testing modes","05 · Tester dans Studio"]
+      ]}]
+    },
+    {
+      "id":"docker-start", "title":"Docker : atelier original de conteneurisation d'une application Todo", "url":"https://github.com/docker/getting-started/tree/2fc666a7bcdcf7b80624926413bdc2013849e728/docs/tutorial",
+      "courseIds":["docker"], "asset":"assets/manuals/docker-start.json", "documentId":"docker-start", "status":"approved",
+      "license":"Apache-2.0", "publisher":"Docker, Inc. et contributeurs Docker", "revision":"2fc666a7bcdcf7b80624926413bdc2013849e728", "version":"Atelier historique docker/getting-started, révision 2fc666a7bcdcf7b80624926413bdc2013849e728 ; empreintes de chaque original",
+      "licenses":[{"url":"https://raw.githubusercontent.com/docker/getting-started/2fc666a7bcdcf7b80624926413bdc2013849e728/LICENSE","markers":["Apache License","Version 2.0, January 2004","documentation"],"role":"documentation"}],
+      "attribution":"Copyright 2020-2022 Docker. Docker Getting Started Tutorial et contributeurs ; Apache License 2.0. Copie du texte original anglais, avec retrait des métadonnées de présentation et découpage par titres.",
+      "scopeDescription":"Atelier officiel original docker/getting-started, de la première commande au gestionnaire de tâches, aux volumes, réseaux, applications multi-conteneurs, Compose et constructions multi-étapes. La navigation mkdocs.yml détermine l'ordre des chapitres.",
+      "scopes":["https://github.com/docker/getting-started/tree/2fc666a7bcdcf7b80624926413bdc2013849e728/docs/tutorial"],
+      "limitations":["Atelier historique du dépôt docker/getting-started, distinct des nouveaux parcours Docker Learn de décembre 2026.","Les images applicatives, captures d'écran et app.zip sont externes ; les anciennes versions Node et les commandes Compose peuvent demander une adaptation sur une installation récente."],
+      "pageGroups":[{"baseUrl":"https://github.com/docker/getting-started/blob/2fc666a7bcdcf7b80624926413bdc2013849e728/docs/tutorial/","sourceBaseUrl":"https://raw.githubusercontent.com/docker/getting-started/2fc666a7bcdcf7b80624926413bdc2013849e728/docs/tutorial/","format":"markdown","paths":[
+        ["index.md","Getting started","01 · Démarrer un conteneur"],
+        ["our-application/index.md","Our application","02 · Construire l'application Todo"],
+        ["updating-our-app/index.md","Updating our application","03 · Modifier, reconstruire et partager"],
+        ["sharing-our-app/index.md","Sharing our application","03 · Modifier, reconstruire et partager"],
+        ["persisting-our-data/index.md","Persisting our data","04 · Conserver les données"],
+        ["using-bind-mounts/index.md","Using bind mounts","04 · Conserver les données"],
+        ["multi-container-apps/index.md","Multi-container applications","05 · Réseau et applications multi-conteneurs"],
+        ["using-docker-compose/index.md","Using Docker Compose","06 · Définir l'application avec Compose"],
+        ["image-building-best-practices/index.md","Image-building best practices","07 · Cache et constructions multi-étapes"],
+        ["what-next/index.md","What next?","08 · Poursuivre l'apprentissage"]
+      ]}]
+    },
+    {
+      "id":"docker-manual", "title":"Docker : construire des images, gérer conteneurs, données et réseaux", "url":"https://docs.docker.com/manuals/",
+      "courseIds":["docker"], "asset":"assets/manuals/docker-manual.json", "documentId":"docker-manual", "status":"approved",
+      "includeScope":"https://raw.githubusercontent.com/docker/docs/183a94a67c3f632ac8c7ab28efbcd03cccd68c55/",
+      "hugoIncludeBase":"https://raw.githubusercontent.com/docker/docs/183a94a67c3f632ac8c7ab28efbcd03cccd68c55/content/includes/",
+      "excludedPages":[
+        {"url":"https://raw.githubusercontent.com/docker/docs/183a94a67c3f632ac8c7ab28efbcd03cccd68c55/content/manuals/engine/containers/_index.md","reason":"Conteneur éditorial Hugo, build.render=never, sans texte de manuel."},
+        {"url":"https://raw.githubusercontent.com/docker/docs/183a94a67c3f632ac8c7ab28efbcd03cccd68c55/content/manuals/compose/intro/_index.md","reason":"Conteneur éditorial Hugo, build.render=never, sans texte de manuel."}
+      ],
+      "license":"Apache-2.0", "publisher":"Docker, Inc. et contributeurs Docker", "revision":"183a94a67c3f632ac8c7ab28efbcd03cccd68c55", "version":"Dépôt docker/docs du 4 décembre 2026, révision 183a94a67c3f632ac8c7ab28efbcd03cccd68c55",
+      "licenses":[
+        {"url":"https://raw.githubusercontent.com/docker/docs/183a94a67c3f632ac8c7ab28efbcd03cccd68c55/LICENSE","markers":["Apache License","Version 2.0, January 2004","documentation"],"role":"documentation"},
+        {"url":"https://raw.githubusercontent.com/docker/docs/183a94a67c3f632ac8c7ab28efbcd03cccd68c55/README.md","markers":["Copyright 2013-2026 Docker, Inc.","Apache 2.0 license"],"role":"notice de copyright et périmètre de la licence"}
+      ],
+      "attribution":"Copyright 2013-2026 Docker, Inc. et contributeurs Docker. Docker Documentation, Apache License 2.0. Texte original extrait des fichiers Markdown à la révision déclarée ; présentation Hugo retirée ou conservée comme balisage lorsqu'elle ne peut être rendue.",
+      "scopeDescription":"Sélection du manuel Docker à révision fixe : Dockerfile et contexte de construction, conteneurs, volumes et bind mounts, réseaux et ports, introduction et démarrage Compose. Ce corpus n'est pas l'intégralité des produits et commandes Docker.",
+      "scopes":["https://docs.docker.com/build/concepts/","https://docs.docker.com/engine/containers/","https://docs.docker.com/engine/storage/","https://docs.docker.com/engine/network/","https://docs.docker.com/compose/"],
+      "limitations":["Texte original anglais. Les illustrations, ressources applicatives et vidéos sont externes.","Sélection des guides ; Swarm, toute la référence CLI, Docker Desktop, Hub et les produits commerciaux ne sont pas intégralement importés.","Le Markdown Hugo peut contenir des indications de présentation ou des renvois vers des inclusions externes ; ces dépendances sont déclarées dans pageInventory."],
+      "pageGroups":[{"baseUrl":"https://github.com/docker/docs/blob/183a94a67c3f632ac8c7ab28efbcd03cccd68c55/content/manuals/","sourceBaseUrl":"https://raw.githubusercontent.com/docker/docs/183a94a67c3f632ac8c7ab28efbcd03cccd68c55/content/manuals/","format":"markdown","paths":[
+        ["build/concepts/overview.md","Build overview","01 · Comprendre et construire les images"],
+        ["build/concepts/dockerfile.md","Dockerfile","01 · Comprendre et construire les images"],
+        ["build/concepts/context.md","Build context","01 · Comprendre et construire les images"],
+        ["engine/containers/start-containers-automatically.md","Start containers automatically","02 · Gérer les conteneurs"],
+        ["engine/containers/resource_constraints.md","Resource constraints","02 · Gérer les conteneurs"],
+        ["engine/containers/multi-service_container.md","Run multiple processes in a container","02 · Gérer les conteneurs"],
+        ["engine/storage/_index.md","Storage","03 · Volumes et stockage"],
+        ["engine/storage/volumes.md","Volumes","03 · Volumes et stockage"],
+        ["engine/storage/bind-mounts.md","Bind mounts","03 · Volumes et stockage"],
+        ["engine/storage/tmpfs.md","tmpfs mounts","03 · Volumes et stockage"],
+        ["engine/network/_index.md","Networking","04 · Réseaux et ports"],
+        ["engine/network/port-publishing.md","Port publishing","04 · Réseaux et ports"],
+        ["engine/network/drivers/bridge.md","Bridge network driver","04 · Réseaux et ports"],
+        ["compose/intro/compose-application-model.md","Compose application model","05 · Orchestrer avec Compose"],
+        ["compose/gettingstarted.md","Compose quickstart","05 · Orchestrer avec Compose"],
+        ["compose/how-tos/startup-order.md","Startup order","06 · Configurer et déployer une application Compose"],
+        ["compose/how-tos/networking.md","Networking in Compose","06 · Configurer et déployer une application Compose"],
+        ["compose/how-tos/use-secrets.md","Secrets in Compose","06 · Configurer et déployer une application Compose"],
+        ["compose/how-tos/production.md","Compose in production","06 · Configurer et déployer une application Compose"]
+      ]}]
+    },
+    {
+      "id":"arduino-start", "title":"Arduino : préparer la carte et programmer les premiers montages", "url":"https://docs.arduino.cc/learn/starting-guide/getting-started-arduino/",
+      "courseIds":["arduino"], "asset":"assets/manuals/arduino-start.json", "documentId":"arduino-start", "status":"approved",
+      "license":"CC-BY-SA-4.0", "publisher":"Arduino et contributeurs, auteurs nommés dans les documents", "revision":"733fec5999a248bf674fad9c51ec5376b2fef9b4", "version":"Documentation Arduino du 3 décembre 2026, révision 733fec5999a248bf674fad9c51ec5376b2fef9b4",
+      "licenses":[{"url":"https://raw.githubusercontent.com/arduino/docs-content/733fec5999a248bf674fad9c51ec5376b2fef9b4/LICENSE.md","markers":["The Arduino Documentation is licensed under","Creative Commons Attribution-ShareAlike 4.0 International","ShareAlike"],"role":"documentation"}],
+      "attribution":"Arduino et contributeurs. Documentation Arduino, CC BY-SA 4.0. Texte original anglais ; métadonnées YAML de présentation retirées, auteurs conservés par page ; découpage local soumis à la même licence CC BY-SA 4.0.",
+      "scopeDescription":"Installation et outils, structure des sketches, variables et fonctions, puis exemples complets BareMinimum, Blink, entrées et sorties numériques/analogiques, bouton, anti-rebond et temporisation sans delay.",
+      "scopes":["https://docs.arduino.cc/learn/","https://docs.arduino.cc/built-in-examples/"],
+      "limitations":["Texte original anglais ; matériel et IDE à installer séparément.","Les schémas de câblage et photographies restent dans les sources. Vérifier les tensions et les broches avec la documentation de la carte."],
+      "pageGroups":[{"baseUrl":"https://github.com/arduino/docs-content/blob/733fec5999a248bf674fad9c51ec5376b2fef9b4/content/","sourceBaseUrl":"https://raw.githubusercontent.com/arduino/docs-content/733fec5999a248bf674fad9c51ec5376b2fef9b4/content/","format":"markdown","paths":[
+        ["learn/01.starting-guide/00.whats-arduino/whats-arduino.md","What is Arduino?","01 · Découvrir et installer"],
+        ["learn/01.starting-guide/00.getting-started-arduino/getting-started-arduino.md","Getting started with Arduino","01 · Découvrir et installer"],
+        ["learn/01.starting-guide/01.getting-started-with-arduino-tools/getting-started.md","Getting started with Arduino tools","01 · Découvrir et installer"],
+        ["learn/01.starting-guide/02.the-arduino-software-ide/arduino-software-ide.md","Arduino software IDE","01 · Découvrir et installer"],
+        ["learn/03.programming/03.sketches/sketches.md","Sketches","02 · Comprendre et écrire un sketch"],
+        ["learn/03.programming/01.variables/variables.md","Variables","02 · Comprendre et écrire un sketch"],
+        ["learn/03.programming/02.functions/functions.md","Functions","02 · Comprendre et écrire un sketch"],
+        ["built-in-examples/01.basics/BareMinimum/BareMinimum.md","Bare minimum","02 · Comprendre et écrire un sketch"],
+        ["built-in-examples/01.basics/Blink/Blink.md","Blink","03 · Entrées et sorties élémentaires"],
+        ["built-in-examples/01.basics/DigitalReadSerial/DigitalReadSerial.md","Digital read serial","03 · Entrées et sorties élémentaires"],
+        ["built-in-examples/01.basics/AnalogReadSerial/AnalogReadSerial.md","Analog read serial","03 · Entrées et sorties élémentaires"],
+        ["built-in-examples/01.basics/ReadAnalogVoltage/ReadAnalogVoltage.md","Read analog voltage","03 · Entrées et sorties élémentaires"],
+        ["built-in-examples/01.basics/Fade/Fade.md","Fade","03 · Entrées et sorties élémentaires"],
+        ["built-in-examples/02.digital/Button/Button.md","Button","04 · Boutons et temporisation"],
+        ["built-in-examples/02.digital/Debounce/Debounce.md","Debounce","04 · Boutons et temporisation"],
+        ["built-in-examples/02.digital/BlinkWithoutDelay/BlinkWithoutDelay.md","Blink without delay","04 · Boutons et temporisation"],
+        ["learn/01.starting-guide/04.software-libraries/libraries.md","Libraries","05 · Bibliothèques et diagnostic"],
+        ["learn/01.starting-guide/06.troubleshooting-sketches/troubleshooting-sketches.md","Troubleshooting sketches","05 · Bibliothèques et diagnostic"]
+      ]}]
+    },
+    {
+      "id":"plc-manual", "title":"PLC : langages IEC 61131-3 avec Arduino PLC IDE", "url":"https://docs.arduino.cc/software/plc-ide/tutorials/plc-programming-introduction/",
+      "courseIds":["plc"], "asset":"assets/manuals/plc-manual.json", "documentId":"plc-manual", "status":"approved",
+      "license":"CC-BY-SA-4.0", "publisher":"Arduino, Pablo Marquínez et contributeurs nommés dans les documents", "revision":"733fec5999a248bf674fad9c51ec5376b2fef9b4", "version":"Arduino PLC IDE, documentation du 3 décembre 2026",
+      "licenses":[{"url":"https://raw.githubusercontent.com/arduino/docs-content/733fec5999a248bf674fad9c51ec5376b2fef9b4/LICENSE.md","markers":["The Arduino Documentation is licensed under","Creative Commons Attribution-ShareAlike 4.0 International","ShareAlike"],"role":"documentation"}],
+      "attribution":"Arduino, Pablo Marquínez et auteurs nommés dans chaque page. Arduino PLC IDE documentation, CC BY-SA 4.0. Texte original anglais ; extraction et découpage local soumis à la même licence.",
+      "scopeDescription":"Introduction aux cinq langages IEC 61131-3 et tutoriels Arduino PLC IDE : installation, variables partagées, mapping des broches, Modbus, CAN et IoT Cloud. Source alternative explicitement identifiée, distincte du manuel OpenPLC.",
+      "scopes":["https://docs.arduino.cc/software/plc-ide/"],
+      "limitations":["Ce corpus enseigne Arduino PLC IDE ; il ne constitue ni le manuel OpenPLC ni le texte normatif IEC 61131-3.","Les schémas et le matériel Arduino industriel ne sont pas embarqués ; certains outils ou cartes nécessitent une licence ou un achat."],
+      "unconfirmedAlternative":{"url":"https://autonomylogic.com/docs/","reason":"Droits de redistribution du texte OpenPLC non confirmés ; conserver un lien seulement."},
+      "pageGroups":[{"baseUrl":"https://github.com/arduino/docs-content/blob/733fec5999a248bf674fad9c51ec5376b2fef9b4/content/software/plc-ide/","sourceBaseUrl":"https://raw.githubusercontent.com/arduino/docs-content/733fec5999a248bf674fad9c51ec5376b2fef9b4/content/software/plc-ide/","format":"markdown","paths":[
+        ["tutorials/01.plc-ide-setup-license/content.md","Arduino PLC IDE setup and license","01 · Préparer Arduino PLC IDE"],
+        ["tutorials/02.plc-programming-introduction/content.md","Programming introduction with Arduino PLC IDE","02 · Programmer avec IEC 61131-3"],
+        ["tutorials/10.plc-ide-pin-mapping/content.md","Pin mapping","03 · Connecter les entrées et sorties"],
+        ["tutorials/05.modbus-setup/content.md","Modbus setup","04 · Communications industrielles"],
+        ["tutorials/08.can-setup/content.md","CAN setup","04 · Communications industrielles"],
+        ["tutorials/09.plc-ide-cloud-support/content.md","IoT Cloud support","05 · Connecter à Arduino Cloud"]
+      ]}]
+    },
+    {
+      "id": "aspnet-start", "title": "ASP.NET Core 10 : premières applications et API de tâches", "url": "https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-10.0",
+      "courseIds": ["aspnet-core"], "asset": "assets/manuals/aspnet-start.json", "documentId": "aspnet-start", "status": "approved",
+      "license": "CC-BY-4.0 (texte) ; MIT (exemples)", "publisher": "Microsoft et contributeurs ASP.NET Core", "version": "ASP.NET Core 10.0 ; capture datée des pages publiées",
+      "licenses": [
+        {"url":"https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/9d2de26bc3e31b64f5148c6cccbd760ba78a2ce4/LICENSE","markers":["Attribution 4.0 International","reproduce and Share the Licensed Material"],"role":"documentation"},
+        {"url":"https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/9d2de26bc3e31b64f5148c6cccbd760ba78a2ce4/LICENSE-CODE","markers":["Copyright (c) Microsoft Corporation","Permission is hereby granted"],"role":"examples"}
+      ],
+      "attribution": "Microsoft et contributeurs ASP.NET Core, ASP.NET Core documentation. Texte CC BY 4.0 ; exemples MIT. Extraction de présentation et découpage par titres ; texte original anglais conservé. Liens et empreintes de chaque page dans pageInventory.",
+      "scopeDescription": "Introduction, installation et tutoriels complets de première application Razor Pages, API minimale et API avec contrôleurs Todo, pour ASP.NET Core 10.0.",
+      "scopes": ["https://learn.microsoft.com/en-us/aspnet/core/"],
+      "limitations": ["Texte original anglais. Illustrations et projets téléchargeables non embarqués.","Les exemples s'exécutent dans un SDK .NET 10 installé séparément ; les onglets d'outils de la page publiée sont conservés."],
+      "pages": [
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/introduction-to-aspnet-core?view=aspnetcore-10.0","format":"html","stage":"01 · Comprendre ASP.NET Core"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/getting-started?view=aspnetcore-10.0","format":"html","stage":"02 · Installer et exécuter une première application"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/tutorials/razor-pages/razor-pages-start?view=aspnetcore-10.0","format":"html","stage":"02 · Installer et exécuter une première application"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/tutorials/min-web-api?view=aspnetcore-10.0","format":"html","stage":"03 · Construire une API minimale Todo"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-10.0","format":"html","stage":"04 · Construire et tester une API avec contrôleurs Todo"}
+      ]
+    },
+    {
+      "id": "aspnet-manual", "title": "ASP.NET Core 10 : fondamentaux, données, sécurité et tests", "url": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/?view=aspnetcore-10.0",
+      "courseIds": ["aspnet-core"], "asset": "assets/manuals/aspnet-manual.json", "documentId": "aspnet-manual", "status": "approved",
+      "license": "CC-BY-4.0 (texte) ; MIT (exemples)", "publisher": "Microsoft et contributeurs ASP.NET Core", "version": "ASP.NET Core 10.0 ; capture datée des pages publiées",
+      "licenses": [
+        {"url":"https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/9d2de26bc3e31b64f5148c6cccbd760ba78a2ce4/LICENSE","markers":["Attribution 4.0 International","reproduce and Share the Licensed Material"],"role":"documentation"},
+        {"url":"https://raw.githubusercontent.com/dotnet/AspNetCore.Docs/9d2de26bc3e31b64f5148c6cccbd760ba78a2ce4/LICENSE-CODE","markers":["Copyright (c) Microsoft Corporation","Permission is hereby granted"],"role":"examples"}
+      ],
+      "attribution": "Microsoft et contributeurs ASP.NET Core, ASP.NET Core documentation. Texte CC BY 4.0 ; exemples MIT. Extraction de présentation et découpage par titres ; texte original anglais conservé. Liens et empreintes de chaque page dans pageInventory.",
+      "scopeDescription": "Sélection explicite de guides ASP.NET Core 10 : hôte, configuration, injection, middleware, routage, journaux, erreurs, API, sécurité, tests et publication. Ce corpus n'est pas la référence entière du framework.",
+      "scopes": ["https://learn.microsoft.com/en-us/aspnet/core/"],
+      "limitations": ["Texte original anglais. Images et dépôts d'exemples externes non embarqués.","Blazor, SignalR, gRPC, la référence complète des API et les architectures de production ne sont pas couverts par cette sélection."],
+      "pages": [
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/fundamentals/?view=aspnetcore-10.0","format":"html","stage":"01 · Hôte, configuration et dépendances"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/fundamentals/host/generic-host?view=aspnetcore-10.0","format":"html","stage":"01 · Hôte, configuration et dépendances"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-10.0","format":"html","stage":"01 · Hôte, configuration et dépendances"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection?view=aspnetcore-10.0","format":"html","stage":"01 · Hôte, configuration et dépendances"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-10.0","format":"html","stage":"02 · Pipeline HTTP et routage"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/fundamentals/routing?view=aspnetcore-10.0","format":"html","stage":"02 · Pipeline HTTP et routage"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/fundamentals/static-files?view=aspnetcore-10.0","format":"html","stage":"02 · Pipeline HTTP et routage"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-10.0","format":"html","stage":"03 · Observer et traiter les erreurs"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling?view=aspnetcore-10.0","format":"html","stage":"03 · Observer et traiter les erreurs"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-10.0","format":"html","stage":"04 · Construire des API et valider les entrées"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/overview?view=aspnetcore-10.0","format":"html","stage":"04 · Construire des API et valider les entrées"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/mvc/models/model-binding?view=aspnetcore-10.0","format":"html","stage":"04 · Construire des API et valider les entrées"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/mvc/models/validation?view=aspnetcore-10.0","format":"html","stage":"04 · Construire des API et valider les entrées"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/security/?view=aspnetcore-10.0","format":"html","stage":"05 · Authentifier et autoriser"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/security/authentication/?view=aspnetcore-10.0","format":"html","stage":"05 · Authentifier et autoriser"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/security/authorization/introduction?view=aspnetcore-10.0","format":"html","stage":"05 · Authentifier et autoriser"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/security/app-secrets?view=aspnetcore-10.0","format":"html","stage":"05 · Authentifier et autoriser"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/security/cors?view=aspnetcore-10.0","format":"html","stage":"05 · Authentifier et autoriser"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/test/integration-tests?view=aspnetcore-10.0","format":"html","stage":"06 · Tester et publier"},
+        {"url":"https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/?view=aspnetcore-10.0","format":"html","stage":"06 · Tester et publier"}
+      ]
+    }
+  ]
+}

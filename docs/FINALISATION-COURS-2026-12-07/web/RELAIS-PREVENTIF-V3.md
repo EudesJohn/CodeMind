@@ -1,0 +1,31 @@
+# Continuité du relais web v3 — 7 décembre 2026
+
+Auteur exclusif courant : `ses_dae18baabffehnUX8XUsuWvJl1`, coordinateur `ses_dae25ab37ffeN19gAm0hQFXt7V`. Le reviewer a été transféré à `ses_dae09f76effePD1rhSDmSJ2SXf` ; vérifier assignments au moment de toute notification. Aucun nouvel agent créé. Ce document préventif n'est pas un arrêt exclusif et ne transfère pas la propriété.
+
+L'auteur a lu les consignes intégrales, directive ACTIVE, progression sans quotas, relais v2 avec appendice prioritaire et reçu d'arrêt. Le contrôle d'entrée des douze SHA est dans `execution/v3/exclusive-resume.json`, SHA `ad08a152e0ab1804a84e877cd69672d44ae41d6dd6faf69a096d797db989b33d`. Les anciennes propositions v1/v2 et leurs programmes sont immuables. Les six objets v1 et seize v2 sont déjà intégrés ; l'intégration v2 est attestée par le snapshot `quality-supervision-20261207/integration/checked-extensions-20261207T191610610257Z/`, pas un état global final.
+
+## Gel applicatif effectif
+
+À la demande du coordinateur, `production-freeze-supervision.json` porte productionWritesStopped=true, SHA `b2bda0370df1ad1bfdb0176d65493bc5f0d54c23e1f586d8df5b64564eb8d7e3`. Aucune écriture dans app/lib n'a eu lieu pendant ce relais. Ne pas reprendre ces écritures avant instruction explicite après campagne commune. Le travail hors app/lib reste demandé. La propriété des dossiers web et des quatre réservations reste à l'auteur jusqu'à transfert exclusif explicite.
+
+## Résultats établis sans rejeu
+
+`projects/atelier-v3/` contient serveur HTTP local, site HTML avec quatre destinations et POST/réception, catalogue CSS avec extrêmes, thèmes/impression, et réservation React18.3.1. Son README contient les cahiers des charges, lancement sans téléchargement, pratiques autonomes et limites.
+
+`execution/v3/atelier-20261207T192100509711Z/` : quatre cas positifs (parcours HTML sans JS, refus serveur avec saisie échappée et focus, liens/clavier/structure, six largeurs CSS), puis échec du banc pour injection de style inline refusée par CSP. Conserver le reçu exit1. `atelier-20261207T192512136030Z/` reprend au cas CSS inachevé avec feuilles externes ; huit cas positifs et exit0 : espacements/police×2, thèmes/print, catalogue distant et droits, forme/vide/503/reprise, lecture périmée ignorée, conflit409, annulation et navigation/320px. Aucun succès ancien rejoué.
+
+Relecture : `Bookings` retirait le bouton actif après annulation ; correction du focus sur statut effectuée. `atelier-20261207T194046499196Z/focus-details.json` contient quatre nouveaux cas positifs : quantités invalides, double activation locale, focus clavier d'annulation, deux POST simultanés (201/409). Mais le processus a dépassé le délai à la fermeture : reçu exitCode=null, PAS un succès de commande. Aucun processus propre actif observé ensuite. `atelier-20261207T194538034906Z/` exécute seulement ouverture/fermeture : exit0, journal `teardown.json` et zéro assertion métier rejouée. Conserver cette distinction et les SHA.
+
+Six Lesson v3 ont été rédigées dans proposals/lessons-v3.dart/json, ordre dans integration-v3.json et graphe concept-graph-v3.json. Elles ne sont pas encore figées dans cet état du relais. Le contrôle Dart `object-check-20261207T194046371558Z/` a chargé six objets et neuf vérifications ; deux exemples ont ensuite été corrigés pour correspondre à la syntaxe annoncée (HTML rendu plutôt que serveur JS ; CSS seul plutôt que HTML+CSS). Donc refaire seulement le contrôle des objets modifiés avant gel. Les sorties précédentes restent historiques sous proposals/history/.
+
+Les lectures v3 initiales et complémentaires ont été affichées intégralement et attestées dans readings/v3/read-receipt.json ; les six sections `*-exact-followup.txt` (chemins/fragments/impression) ont aussi été affichées et lues, mais leur rattachement au reçu et aux documentTopics reste à faire. Les locateurs manquants initiaux sont des échecs de sélection, pas des lectures. Les pages HTTP303/409/422 et WAI notifications/espacements ont leurs octets et métadonnées conservés. Aucun achat/API payante.
+
+Audit de liaison v2 réparé : `execution/v3/reading-link-repair.json`, 25 liens ajoutés à dix matrices, historique avant changement sous courses/history/pre-v3-reading-link-repair/. Le contrôle des onze matrices retrouve tous leurs sourceReadingIds v2. Le thème Tailwind reste partiellement lu, RxJS404 non lu, notFound déjà attesté rattaché. L'état d'intégration des objectifs v2 doit encore être relié au snapshot intégré réel, en conservant les preuves par extrait et les limites.
+
+## Revue indépendante reçue et travail immédiat
+
+1. Angular : l'introduction Observable/Subscription v2 est après le module qui emploie déjà pipe/debounceTime/distinctUntilChanged/switchMap. Fournir un correctif versionné déplaçant l'introduction avant ce module et de nouveaux préliminaires complets aux opérateurs, sources exactes et pratique, sans modifier v2 gelé. Ne pas supprimer le prérequis en prétendant fermer le graphe. Angular/RxJS non exécutés tant que runtime absent ; l'appui outils du coordinateur cherche déjà, ne pas refaire une vaste recherche.
+2. HTML v2 demande une route /reception non fournie au débutant. Fournir une fixture complète GET sans mutation, lancement et instructions, puis correction de champ versionnée qui la raccorde. Ne pas exiger la construction serveur autonome dans un cours HTML. La fixture développeur Playwright v2 ne suffit pas. Ne pas rejouer les trois cas v2 déjà réussis ; éprouver seulement le lancement/contrat nouveau.
+3. Finaliser objets v3, liaisons source/exemple/preuve et matrice des trois projets ; contrôler leurs SHA, geler packet-v3-frozen.json et notifier coordinateur/reviewer courants. Le générateur doit refuser d'écraser les paquets gelés.
+
+Limites générales ouvertes : aucun cours ready_for_review/completed ; couverture intégrale de manuel et anciennes attentes vagues non closes ; zoom natif/lecteur écran humain/tactile/validateur HTML complet non exécutés ; serveur mémoire sans transaction durable ni idempotence interclients ; Node26 ne prouve pas24 ; Next/Angular/Vue/Tailwind/.NET non exécutés. Aucun Flutter/pub/Gradle/build/install/téléphone/global runtime. Conserver les IDs/sauvegardes et toute preuve en échec. Seul le reviewer désigné accepte un cours avec ses SHA finaux.

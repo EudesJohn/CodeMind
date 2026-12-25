@@ -1,0 +1,2724 @@
+{
+  "generated_at": "2026-12-05T17:42:25.386654+00:00",
+  "probe_version": 1,
+  "results": [
+    {
+      "id": "declared-html",
+      "url_requested": "https://developer.mozilla.org/fr/docs/Web/HTML",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:04.834572+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://developer.mozilla.org/fr/docs/Web/HTML",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"0b82778f9ef277838ae803612b4a50c1\"",
+        "Last-Modified": "Fri, 04 Dec 2026 00:57:25 GMT",
+        "Content-Length": "204957"
+      },
+      "bytes_read": 204957,
+      "response_complete": true,
+      "response_sha256": "d93594a473677072369df38652068a0e66e8066e70a4470864216634206fabee",
+      "title": "HTML : HyperText Markup Language | MDNMDNMDNMozilla",
+      "declared_metadata": [],
+      "headings_observed": [
+        "HTML : HyperText Markup Language",
+        "Dans cet article",
+        "Tutoriels pour les débutant·e·s",
+        "Guides",
+        "Référence",
+        "Sujets associés",
+        "Aider à améliorer MDN"
+      ],
+      "links_to_examine": [
+        "https://developer.mozilla.org/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+        "https://developer.mozilla.org/en-US/curriculum/",
+        "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/CSS_layout",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Structuring_content",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Styling_basics",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Forms",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content",
+        "https://developer.mozilla.org/fr/docs/Web/HTML/How_to/Define_terms_with_HTML",
+        "https://scrimba.com/frontend-path-c0j?via=mdn-learn-navbar",
+        "https://www.mozilla.org/about/legal/terms/mozilla"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-css",
+      "url_requested": "https://developer.mozilla.org/fr/docs/Web/CSS",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:04.835103+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://developer.mozilla.org/fr/docs/Web/CSS",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"44b0c9aea739ab9867e588fbf03b713a\"",
+        "Last-Modified": "Fri, 04 Dec 2026 00:57:17 GMT",
+        "Content-Length": "352706"
+      },
+      "bytes_read": 352706,
+      "response_complete": true,
+      "response_sha256": "426b85376ad08aad6d232ef0521e22b83376d2ba65e4a460fce754b54576003f",
+      "title": "CSS : Feuilles de style en cascade | MDNMDNMDNMozilla",
+      "declared_metadata": [],
+      "headings_observed": [
+        "CSS : Feuilles de style en cascade",
+        "Dans cet article",
+        "Tutoriels pour les débutant·e·s",
+        "Guides",
+        "Comment faire ?",
+        "Outils",
+        "Référence",
+        "Voir aussi",
+        "Aider à améliorer MDN"
+      ],
+      "links_to_examine": [
+        "https://developer.mozilla.org/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+        "https://developer.mozilla.org/en-US/curriculum/",
+        "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/CSS_layout",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Structuring_content",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Styling_basics",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Text_styling",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Your_first_website/Styling_the_content",
+        "https://scrimba.com/frontend-path-c0j?via=mdn-learn-navbar",
+        "https://www.mozilla.org/about/legal/terms/mozilla"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-python",
+      "url_requested": "https://docs.python.org/3/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:04.835430+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://docs.python.org/3/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"6b13efeb-4cb0\"",
+        "Last-Modified": "Sat, 05 Dec 2026 11:05:15 GMT",
+        "Content-Length": "19632"
+      },
+      "bytes_read": 19632,
+      "response_complete": true,
+      "response_sha256": "c940a7594b634b74f3e3347be240d87dbf51556bdb4b244d99a24c7737d29ad9",
+      "title": "Python 3.15.2 documentation",
+      "declared_metadata": [
+        {
+          "name": "readthedocs-addons-api-version",
+          "content": "1"
+        }
+      ],
+      "headings_observed": [
+        "Download",
+        "Docs by version",
+        "Other resources",
+        "Navigation",
+        "Python 3.15.2 documentation",
+        "Download",
+        "Docs by version",
+        "Other resources",
+        "Navigation"
+      ],
+      "links_to_examine": [
+        "https://docs.python.org/3/copyright.html",
+        "https://docs.python.org/3/license.html",
+        "https://docs.python.org/license.html"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-javascript",
+      "url_requested": "https://developer.mozilla.org/fr/docs/Web/JavaScript",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:04.836110+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://developer.mozilla.org/fr/docs/Web/JavaScript",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"e733294278763468c2eeb65ddea6022a\"",
+        "Last-Modified": "Fri, 04 Dec 2026 00:57:29 GMT",
+        "Content-Length": "227157"
+      },
+      "bytes_read": 227157,
+      "response_complete": true,
+      "response_sha256": "c06c2d1d743865e31bc19e85b2fa51a800178e1f285df5325333316c7e71d1e2",
+      "title": "JavaScript | MDNMDNMDNMozilla",
+      "declared_metadata": [],
+      "headings_observed": [
+        "JavaScript",
+        "Dans cet article",
+        "Tutoriels pour les débutant·e·s",
+        "Guides JavaScript",
+        "Guides fondamentaux du langage",
+        "Intermédiaire",
+        "Avancé",
+        "Référence",
+        "Aider à améliorer MDN"
+      ],
+      "links_to_examine": [
+        "https://developer.mozilla.org/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+        "https://developer.mozilla.org/en-US/curriculum/",
+        "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+        "https://developer.mozilla.org/fr/docs/Glossary/Prototype-based_programming",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/CSS_layout",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Frameworks_libraries",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Structuring_content",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Styling_basics",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Async_JS",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Client-side_APIs",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started",
+        "https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Your_first_website/Adding_interactivity",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Meta_programming",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Errors/Illegal_character",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Errors/Invalid_assignment_left-hand_side",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Errors/Invalid_const_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Addition_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Bitwise_AND_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Bitwise_OR_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Bitwise_XOR_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Division_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Exponentiation_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Left_shift_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Logical_AND_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Logical_OR_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Multiplication_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Remainder_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Right_shift_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Subtraction_assignment",
+        "https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Operators/Unsigned_right_shift_assignment",
+        "https://scrimba.com/frontend-path-c0j?via=mdn-learn-navbar",
+        "https://www.mozilla.org/about/legal/terms/mozilla"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-typescript",
+      "url_requested": "https://www.typescriptlang.org/docs/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:05.786475+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://www.typescriptlang.org/docs/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"6b13342f-2a656\"",
+        "Last-Modified": "Fri, 04 Dec 2026 21:44:15 GMT",
+        "Content-Length": "173654"
+      },
+      "bytes_read": 173654,
+      "response_complete": true,
+      "response_sha256": "ddff43800789d09cfcdbaffe7777a34c9cffd85b0bc39ff9381fcc6e0b79f653",
+      "title": "TypeScript: The starting point for learning TypeScript",
+      "declared_metadata": [],
+      "headings_observed": [
+        "TypeScript Documentation",
+        "Learning Resources",
+        "Customize",
+        "Popular Documentation Pages",
+        "Using TypeScript",
+        "Community"
+      ],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-react",
+      "url_requested": "https://react.dev/learn",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:06.543759+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://react.dev/learn",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"3f70802a29d88e741855d718364277ab\"",
+        "Last-Modified": null,
+        "Content-Length": "245584"
+      },
+      "bytes_read": 245584,
+      "response_complete": true,
+      "response_sha256": "640950f235e16ce71d0ec18ff3a73e8a3b6aa0c5df357d6cabc380d7d116d7c6",
+      "title": "Quick Start – React",
+      "declared_metadata": [],
+      "headings_observed": [
+        "GET STARTED",
+        "LEARN REACT",
+        "Quick Start",
+        "You will learn",
+        "Creating and nesting components",
+        "Writing markup with JSX",
+        "Adding styles",
+        "Displaying data",
+        "Conditional rendering",
+        "Rendering lists",
+        "Responding to events",
+        "Updating the screen",
+        "Using Hooks",
+        "Sharing data between components",
+        "Next Steps",
+        "On this page"
+      ],
+      "links_to_examine": [
+        "https://es.react.dev/learn",
+        "https://fr.react.dev/learn",
+        "https://ja.react.dev/learn",
+        "https://ko.react.dev/learn",
+        "https://lfprojects.org/policies/terms-of-use/",
+        "https://react.dev/learn",
+        "https://react.dev/learn/add-react-to-an-existing-project",
+        "https://react.dev/learn/adding-interactivity",
+        "https://react.dev/learn/build-a-react-app-from-scratch",
+        "https://react.dev/learn/choosing-the-state-structure",
+        "https://react.dev/learn/conditional-rendering",
+        "https://react.dev/learn/creating-a-react-app",
+        "https://react.dev/learn/describing-the-ui",
+        "https://react.dev/learn/editor-setup",
+        "https://react.dev/learn/escape-hatches",
+        "https://react.dev/learn/extracting-state-logic-into-a-reducer",
+        "https://react.dev/learn/importing-and-exporting-components",
+        "https://react.dev/learn/installation",
+        "https://react.dev/learn/javascript-in-jsx-with-curly-braces",
+        "https://react.dev/learn/keeping-components-pure",
+        "https://react.dev/learn/lifecycle-of-reactive-effects",
+        "https://react.dev/learn/managing-state",
+        "https://react.dev/learn/manipulating-the-dom-with-refs",
+        "https://react.dev/learn/passing-data-deeply-with-context",
+        "https://react.dev/learn/passing-props-to-a-component",
+        "https://react.dev/learn/preserving-and-resetting-state",
+        "https://react.dev/learn/queueing-a-series-of-state-updates",
+        "https://react.dev/learn/react-compiler",
+        "https://react.dev/learn/react-compiler/debugging",
+        "https://react.dev/learn/react-compiler/incremental-adoption",
+        "https://react.dev/learn/react-compiler/installation",
+        "https://react.dev/learn/react-compiler/introduction",
+        "https://react.dev/learn/react-developer-tools",
+        "https://react.dev/learn/reacting-to-input-with-state",
+        "https://react.dev/learn/referencing-values-with-refs",
+        "https://react.dev/learn/removing-effect-dependencies",
+        "https://react.dev/learn/render-and-commit",
+        "https://react.dev/learn/rendering-lists",
+        "https://react.dev/learn/responding-to-events",
+        "https://react.dev/learn/reusing-logic-with-custom-hooks",
+        "https://react.dev/learn/scaling-up-with-reducer-and-context",
+        "https://react.dev/learn/separating-events-from-effects",
+        "https://react.dev/learn/setup",
+        "https://react.dev/learn/sharing-state-between-components",
+        "https://react.dev/learn/state-a-components-memory",
+        "https://react.dev/learn/state-as-a-snapshot",
+        "https://react.dev/learn/synchronizing-with-effects",
+        "https://react.dev/learn/thinking-in-react",
+        "https://react.dev/learn/tutorial-tic-tac-toe",
+        "https://react.dev/learn/typescript",
+        "https://react.dev/learn/understanding-your-ui-as-a-tree",
+        "https://react.dev/learn/updating-arrays-in-state",
+        "https://react.dev/learn/updating-objects-in-state",
+        "https://react.dev/learn/writing-markup-with-jsx",
+        "https://react.dev/learn/you-might-not-need-an-effect",
+        "https://react.dev/learn/your-first-component",
+        "https://tr.react.dev/learn",
+        "https://zh-hans.react.dev/learn"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-nextjs",
+      "url_requested": "https://nextjs.org/docs/app",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:06.869342+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://nextjs.org/docs/app",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"xl297h5dpm99my\"",
+        "Last-Modified": null,
+        "Content-Length": null
+      },
+      "bytes_read": 432414,
+      "response_complete": true,
+      "response_sha256": "8e3512181bff913ab367de44acc847091227ce807ba786cd5524ea3876efc89c",
+      "title": "App Router",
+      "declared_metadata": [],
+      "headings_observed": [
+        "App Router",
+        "Next Steps",
+        "Installation",
+        "Project Structure",
+        "Layouts and Pages",
+        "Linking and Navigating",
+        "Server and Client Components",
+        "Get started",
+        "More",
+        "About Vercel",
+        "Legal"
+      ],
+      "links_to_examine": [
+        "https://nextjs.org/learn",
+        "https://vercel.com/legal/privacy-policy"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-php",
+      "url_requested": "https://www.php.net/manual/fr/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:06.999935+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://www.php.net/manual/fr/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": "Sat, 05 Dec 2026 16:15:35 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 44484,
+      "response_complete": true,
+      "response_sha256": "9f0863b69986289c9488ce70c592013d32c1acc5545ec214859068a890a94490",
+      "title": "PHP: Préface - Manual",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Manuel PHP",
+        "Found A Problem?",
+        "User Contributed Notes",
+        "PHP",
+        "Learn",
+        "The PHP Foundation",
+        "Legal"
+      ],
+      "links_to_examine": [
+        "https://www.php.net/manual/fr/cc.license.php",
+        "https://www.php.net/manual/fr/copyright.php"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-java",
+      "url_requested": "https://dev.java/learn/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:07.190831+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://dev.java/learn/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"6b1435cf-470a\"",
+        "Last-Modified": "Sat, 05 Dec 2026 16:03:27 GMT",
+        "Content-Length": "18186"
+      },
+      "bytes_read": 18186,
+      "response_complete": true,
+      "response_sha256": "3a603222ea6f46ec9dba7f7bd4b74b028c08d6668c693bd9b3e7497206446266",
+      "title": "General Tutorials - Dev.java",
+      "declared_metadata": [],
+      "headings_observed": [
+        "General Tutorials",
+        "Your First Steps in Java",
+        "Getting to Know the Language",
+        "Mastering the API",
+        "Organizing your Application",
+        "Getting to know the JVM",
+        "Fundamentals of Security using JDK Libraries",
+        "Developing Rich Client Applications with JavaFX",
+        "Validate Foundational Knowledge",
+        "References for the latest release"
+      ],
+      "links_to_examine": [
+        "https://dev.java/learn",
+        "https://dev.java/learn/",
+        "https://dev.java/learn/api/",
+        "https://dev.java/learn/api/collections-and-streams/",
+        "https://dev.java/learn/api/date-time-regex/",
+        "https://dev.java/learn/api/io/",
+        "https://dev.java/learn/api/reflection-method-handles/",
+        "https://dev.java/learn/api/virtual-threads/",
+        "https://dev.java/learn/faq/",
+        "https://dev.java/learn/first-steps/",
+        "https://dev.java/learn/first-steps/first-java-code/",
+        "https://dev.java/learn/first-steps/first-java-code/jshell-tool/",
+        "https://dev.java/learn/first-steps/first-java-code/launch-simple-source-code-programs/",
+        "https://dev.java/learn/first-steps/using-ides/",
+        "https://dev.java/learn/getting-started",
+        "https://dev.java/learn/javafx/",
+        "https://dev.java/learn/javafx/a11y/",
+        "https://dev.java/learn/javafx/core/",
+        "https://dev.java/learn/javafx/install/",
+        "https://dev.java/learn/javafx/javafx-animations/",
+        "https://dev.java/learn/jvm/",
+        "https://dev.java/learn/jvm/core-tools/",
+        "https://dev.java/learn/jvm/monitoring-troubleshooting/",
+        "https://dev.java/learn/jvm/other-tools/",
+        "https://dev.java/learn/jvm/security-gc/",
+        "https://dev.java/learn/language/",
+        "https://dev.java/learn/language/annotations-exceptions/",
+        "https://dev.java/learn/language/constructs/",
+        "https://dev.java/learn/language/fp/",
+        "https://dev.java/learn/language/oop/",
+        "https://dev.java/learn/organizing/",
+        "https://dev.java/learn/organizing/jlink/",
+        "https://dev.java/learn/organizing/modules/",
+        "https://dev.java/learn/ou/",
+        "https://dev.java/learn/security/",
+        "https://dev.java/learn/security/app-integrity-tools/",
+        "https://dev.java/learn/security/digital-signature/",
+        "https://dev.java/learn/security/intro/",
+        "https://dev.java/learn/security/monitor/",
+        "https://dev.java/learn/validate/",
+        "https://dev.java/learn/validate/java-cert-overview/",
+        "https://dev.java/learn/watchlisten/",
+        "https://www.oracle.com/legal/copyright.html",
+        "https://www.oracle.com/legal/privacy/",
+        "https://www.oracle.com/legal/terms.html",
+        "https://www.oracle.com/legal/trademarks.html"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-csharp",
+      "url_requested": "https://learn.microsoft.com/dotnet/csharp/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:07.725171+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+      "redirects": [
+        {
+          "from": "https://learn.microsoft.com/dotnet/csharp/",
+          "to": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+          "status": 302
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"nVSNUMydv3bGHKCaFeG+xrhDpSs=\"",
+        "Last-Modified": "Fri, 04 Dec 2026 13:17:11 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 59238,
+      "response_complete": true,
+      "response_sha256": "2fa2d1657040623c44091aebaace251d582815c28f8d3ad7d16e751274137054",
+      "title": "C# Guide - .NET managed language - C# | Microsoft Learn",
+      "declared_metadata": [
+        {
+          "name": "author",
+          "content": "BillWagner"
+        },
+        {
+          "name": "ms.author",
+          "content": "wiwagn"
+        },
+        {
+          "name": "ms.date",
+          "content": "2026-02-06T00:00:00Z"
+        },
+        {
+          "name": "document_version_independent_id",
+          "content": "cfb1ad21-e822-4075-2726-bd130ec2358d"
+        },
+        {
+          "name": "updated_at",
+          "content": "2026-12-04T13:13:00Z"
+        }
+      ],
+      "headings_observed": [
+        "C# language documentation",
+        "Learn to program",
+        "Get started",
+        "Fundamentals",
+        "Language concepts",
+        "Advanced language concepts",
+        "Reference",
+        "Language reference",
+        "Language reference",
+        "Language specification",
+        "Build C# apps with the Visual Studio family",
+        "Create your application",
+        "Machine learning and AI",
+        "Cloud",
+        "Web",
+        "Microservices",
+        "Mobile, Desktop, and IoT",
+        "Game development",
+        "API and language reference"
+      ],
+      "links_to_examine": [
+        "https://aka.ms/dotnet/beginnervideos/learn/csharp",
+        "https://docs.cryengine.com/display/CEPROG/C%23+Programming",
+        "https://learn.microsoft.com/en-us/azure/machine-learning",
+        "https://learn.microsoft.com/en-us/contribute",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/",
+        "https://learn.microsoft.com/en-us/dotnet/fsharp/scenarios/machine-learning",
+        "https://learn.microsoft.com/en-us/dotnet/machine-learning/",
+        "https://learn.microsoft.com/en-us/legal/termsofuse",
+        "https://learn.microsoft.com/en-us/lifecycle/faq/internet-explorer-microsoft-edge",
+        "https://learn.microsoft.com/en-us/previous-versions/",
+        "https://learn.microsoft.com/en-us/principles-for-ai-generated-content",
+        "https://techcommunity.microsoft.com/t5/microsoft-learn-blog/bg-p/MicrosoftLearnBlog",
+        "https://visualstudio.microsoft.com/vs/features/game-development/?utm_medium=microsoft&utm_source=learn.microsoft.com&utm_campaign=inline+link",
+        "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/",
+        "https://www.microsoft.com/legal/intellectualproperty/Trademarks/"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-go",
+      "url_requested": "https://go.dev/doc/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:08.343359+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://go.dev/doc/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": null,
+        "Content-Length": "47874"
+      },
+      "bytes_read": 47874,
+      "response_complete": true,
+      "response_sha256": "63b6d9acdfd3759cbd0ed7547f1c44fd62a5aeb8fd70ad9cf7ea0c70c1d0a509",
+      "title": "Documentation - The Go Programming Language",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Documentation",
+        "Getting Started",
+        "Installing Go",
+        "Tutorial: Getting started",
+        "Tutorial: Create a module",
+        "Tutorial: Getting started with multi-module workspaces",
+        "Tutorial: Developing a RESTful API with Go and Gin",
+        "Tutorial: Getting started with generics",
+        "Tutorial: Getting started with fuzzing",
+        "Writing Web Applications",
+        "How to write Go code",
+        "A Tour of Go",
+        "Using and understanding Go",
+        "Effective Go",
+        "Frequently Asked Questions (FAQ)",
+        "Editor plugins and IDEs",
+        "Diagnostics",
+        "A Guide to the Go Garbage Collector",
+        "Managing dependencies",
+        "Fuzzing",
+        "Coverage for Go applications",
+        "Profile-guided optimization",
+        "encoding/json/v2 Migration Guide",
+        "References",
+        "Package Documentation"
+      ],
+      "links_to_examine": [
+        "https://go.dev/blog/profiling-go-programs",
+        "https://go.dev/copyright",
+        "https://go.dev/learn/",
+        "https://go.dev/wiki/Learn"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-ruby",
+      "url_requested": "https://www.ruby-lang.org/fr/documentation/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:08.407960+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://www.ruby-lang.org/fr/documentation/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"6b12cb6a-b6d3\"",
+        "Last-Modified": "Fri, 04 Dec 2026 14:17:14 GMT",
+        "Content-Length": "46803"
+      },
+      "bytes_read": 46803,
+      "response_complete": true,
+      "response_sha256": "338c9d10cdb7d24cec695e40c1521a38763815c375831646eefdbc19976cedff",
+      "title": "Documentation | Ruby",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Documentation",
+        "Documentation",
+        "Table of Contents",
+        "Documentation",
+        "Installer Ruby",
+        "Débuter avec Ruby",
+        "Manuels",
+        "Documentation de référence",
+        "Lectures additionnelles",
+        "Table of Contents"
+      ],
+      "links_to_examine": [
+        "http://en.wikibooks.org/wiki/Ruby_programming_language",
+        "http://pine.fm/LearnToProgram/",
+        "http://pragmaticprogrammer.com/titles/ruby/index.html",
+        "http://www.meshplex.org/wiki/Ruby/Ruby_on_Rails_programming_tutorials",
+        "http://www.ruby-doc.org/docs/ApprendreProgrammer/Apprendre_%E0_Programmer.pdf",
+        "https://web.archive.org/web/20250512022451/https://ruby-doc.com/docs/ProgrammingRuby/",
+        "https://www.ruby-lang.org/en/about/license.txt"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-kotlin",
+      "url_requested": "https://kotlinlang.org/docs/home.html",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:08.593528+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://kotlinlang.org/docs/home.html",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"a9ac918cc0608eede129c617ebb29097\"",
+        "Last-Modified": "Fri, 04 Dec 2026 16:34:21 GMT",
+        "Content-Length": "3819"
+      },
+      "bytes_read": 3819,
+      "response_complete": true,
+      "response_sha256": "1b0751c019d0d36022d8552a1e96c0da4012a1616008e9b4fce1479e45ecc0f3",
+      "title": "Kotlin Docs | Kotlin Documentation",
+      "declared_metadata": [],
+      "headings_observed": [],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-lua",
+      "url_requested": "https://www.lua.org/manual/5.4/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:09.346432+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://www.lua.org/manual/5.4/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"6a73cfdd-7fde\"",
+        "Last-Modified": "Thu, 06 Aug 2026 00:05:49 GMT",
+        "Content-Length": "32734"
+      },
+      "bytes_read": 32734,
+      "response_complete": true,
+      "response_sha256": "400cce3bc5b23b1d424a01c23dae926fbecb56fbbe266a3b7a669f5f180cefa0",
+      "title": "Lua 5.4 Reference Manual - contents",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Lua 5.4 Reference Manual",
+        "Contents",
+        "Index",
+        "Lua functions",
+        "metamethods",
+        "environmentvariables",
+        "C API",
+        "auxiliary library",
+        "standard library",
+        "constants"
+      ],
+      "links_to_examine": [
+        "https://www.lua.org/license.html"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-c",
+      "url_requested": "https://en.cppreference.com/w/c",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:09.436783+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://en.cppreference.com/c",
+      "redirects": [
+        {
+          "from": "https://en.cppreference.com/w/c",
+          "to": "https://en.cppreference.com/c",
+          "status": 301
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": "Tue, 01 Dec 2026 02:01:53 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 104563,
+      "response_complete": true,
+      "response_sha256": "30a2ef9807d419efd33e039c5529cc1014ce6408cc017a1ca7d5ba9d2d592a11",
+      "title": "C reference - cppreference.com",
+      "declared_metadata": [],
+      "headings_observed": [
+        "C reference"
+      ],
+      "links_to_examine": [
+        "https://en.cppreference.com/c/program"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-cpp",
+      "url_requested": "https://en.cppreference.com/w/cpp",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:09.569104+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://en.cppreference.com/cpp",
+      "redirects": [
+        {
+          "from": "https://en.cppreference.com/w/cpp",
+          "to": "https://en.cppreference.com/cpp",
+          "status": 301
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": "Tue, 01 Dec 2026 01:51:58 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 126429,
+      "response_complete": true,
+      "response_sha256": "4629efc873bbc7e920b8d1d34964e960ed4ea548c8159c3c6b600f287514e700",
+      "title": "C++ reference - cppreference.com",
+      "declared_metadata": [],
+      "headings_observed": [
+        "C++ reference"
+      ],
+      "links_to_examine": [
+        "https://en.cppreference.com/cpp/utility/program",
+        "https://en.cppreference.com/cpp/utility/program#Non-local_jumps",
+        "https://en.cppreference.com/cpp/utility/program#Signals"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-rust",
+      "url_requested": "https://doc.rust-lang.org/book/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:09.659725+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://doc.rust-lang.org/book/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"53f412dea702d566ee85bffa6d9eb934\"",
+        "Last-Modified": "Fri, 27 Nov 2026 19:24:58 GMT",
+        "Content-Length": "22496"
+      },
+      "bytes_read": 22496,
+      "response_complete": true,
+      "response_sha256": "ce071fa7d8c010a30b957f79eab9ccbb49b16442134e23727bde1112a97b9c29",
+      "title": "The Rust Programming Language - The Rust Programming Language",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Keyboard shortcuts",
+        "The Rust Programming Language",
+        "The Rust Programming Language"
+      ],
+      "links_to_examine": [
+        "https://doc.rust-lang.org/book/#the-rust-programming-language",
+        "https://nostarch.com/rust-programming-language-3rd-edition"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-assembly",
+      "url_requested": "https://www.nasm.us/doc/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:10.334877+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://www.nasm.us/doc/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"186b7-6555c48eb5b40\"",
+        "Last-Modified": "Mon, 29 Jun 2026 03:45:09 GMT",
+        "Content-Length": "100023"
+      },
+      "bytes_read": 100023,
+      "response_complete": true,
+      "response_sha256": "7bdb97145459c388622d515a3618043683dba1335f19815293c9df1a096d956d",
+      "title": "NASM - The Netwide Assembler",
+      "declared_metadata": [],
+      "headings_observed": [
+        "NASM - The Netwide Assembler",
+        "version 3.02",
+        "Table of Contents",
+        "Chapters",
+        "Appendices"
+      ],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-verilog",
+      "url_requested": "https://steveicarus.github.io/iverilog/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:10.347757+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://steveicarus.github.io/iverilog/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"6b142a9d-5a67\"",
+        "Last-Modified": "Sat, 05 Dec 2026 15:15:41 GMT",
+        "Content-Length": "23143"
+      },
+      "bytes_read": 23143,
+      "response_complete": true,
+      "response_sha256": "421bfebb4233031a7ea806d9246838e10c7e1e582e1591949df83ac294439d52",
+      "title": "Icarus Verilog documentation",
+      "declared_metadata": [],
+      "headings_observed": [
+        "On this page",
+        "Icarus Verilog¶",
+        "Indices and tables¶"
+      ],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-solidity",
+      "url_requested": "https://docs.soliditylang.org/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:10.806960+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://docs.soliditylang.org/en/v0.9.0-pre.1/",
+      "redirects": [
+        {
+          "from": "https://docs.soliditylang.org/",
+          "to": "https://docs.soliditylang.org/en/v0.9.0-pre.1/",
+          "status": 302
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": "Thu, 26 Nov 2026 07:00:54 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 52021,
+      "response_complete": true,
+      "response_sha256": "07a65a5bf9d7aad99dee712b91c544c252613051fdb9f1489e5af069c34b94c4",
+      "title": "Solidity — Solidity 0.9.0-develop documentation",
+      "declared_metadata": [
+        {
+          "name": "readthedocs-addons-api-version",
+          "content": "1"
+        },
+        {
+          "name": "readthedocs-version-slug",
+          "content": "v0.9.0-pre.1"
+        }
+      ],
+      "headings_observed": [
+        "Solidity",
+        "Getting Started",
+        "Translations",
+        "Contents"
+      ],
+      "links_to_examine": [
+        "https://docs.soliditylang.org/en/v0.9.0-pre.1/brand-guide.html#solidity-logo-license",
+        "https://docs.soliditylang.org/en/v0.9.0-pre.1/control-structures.html#assignment",
+        "https://docs.soliditylang.org/en/v0.9.0-pre.1/ethdebug.html#the-programs",
+        "https://docs.soliditylang.org/en/v0.9.0-pre.1/layout-of-source-files.html#spdx-license-identifier",
+        "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type#Curly_bracket_languages"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-swift",
+      "url_requested": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:10.846072+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://docs.swift.org/latest/documentation/the-swift-programming-language/",
+      "redirects": [
+        {
+          "from": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/",
+          "to": "https://docs.swift.org/latest/documentation/the-swift-programming-language/",
+          "status": 301
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"f82-661e4439c04c0\"",
+        "Last-Modified": "Sat, 05 Dec 2026 15:01:15 GMT",
+        "Content-Length": "1713"
+      },
+      "bytes_read": 1713,
+      "response_complete": true,
+      "response_sha256": "8d9623bce91fded90f7802a38eb1600df403afd6a81b8d20c020016cec8da0ef",
+      "title": "",
+      "declared_metadata": [],
+      "headings_observed": [],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-swiftui",
+      "url_requested": "https://developer.apple.com/documentation/swiftui",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:11.323383+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://developer.apple.com/documentation/swiftui",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"470f-661cfe9614634\"",
+        "Last-Modified": "Fri, 04 Dec 2026 14:44:21 GMT",
+        "Content-Length": "18191"
+      },
+      "bytes_read": 18191,
+      "response_complete": true,
+      "response_sha256": "bfff1ed9c090ca2371e8c39e0d22c14654ebe46292b5ef11f27d256e805d7d86",
+      "title": "SwiftUI | Apple Developer Documentation",
+      "declared_metadata": [],
+      "headings_observed": [
+        "This page requires JavaScript.",
+        "Automated tools and assistive tools:"
+      ],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-dart",
+      "url_requested": "https://dart.dev/language",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:12.084315+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://dart.dev/language",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"835ea8335296f4827797f46677af2aba7cd9125ade0ed5e2304530857477ede2\"",
+        "Last-Modified": "Sat, 05 Dec 2026 01:17:52 GMT",
+        "Content-Length": "240339"
+      },
+      "bytes_read": 240339,
+      "response_complete": true,
+      "response_sha256": "ab61b4ffd241c85276e088352ab29c5bc2c5cbb3c5f0d84cf6587ed0428b2bec",
+      "title": "Introduction to Dart",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Introduction to Dart",
+        "Hello World",
+        "Variables",
+        "Control flow statements",
+        "Functions",
+        "Comments",
+        "Imports",
+        "Classes",
+        "Enums",
+        "Inheritance",
+        "Mixins",
+        "Interfaces and abstract classes",
+        "Async",
+        "Exceptions",
+        "Important concepts",
+        "Additional resources"
+      ],
+      "links_to_examine": [
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://dart.dev/learn",
+        "https://dart.dev/learn/tutorial",
+        "https://dart.dev/terms",
+        "https://opensource.org/licenses/BSD-3-Clause"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-unity",
+      "url_requested": "https://docs.unity3d.com/Manual/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:12.208227+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "access_result": "not_consulted",
+      "error": "ValueError: URL outside the explicitly permitted HTTPS hosts."
+    },
+    {
+      "id": "declared-godot",
+      "url_requested": "https://docs.godotengine.org/fr/stable/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:12.400965+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://docs.godotengine.org/fr/4.x/",
+      "redirects": [
+        {
+          "from": "https://docs.godotengine.org/fr/stable/",
+          "to": "https://docs.godotengine.org/fr/4.x/",
+          "status": 302
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": "Thu, 03 Dec 2026 19:07:44 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 1048577,
+      "response_complete": false,
+      "access_result": "not_consulted",
+      "error": "ValueError: Response exceeds 1 MiB consultation limit; no content imported."
+    },
+    {
+      "id": "declared-pygame",
+      "url_requested": "https://www.pygame.org/docs/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:12.700014+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://www.pygame.org/docs/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "W/\"1693645904.645217-24470-4205646752\"",
+        "Last-Modified": "Sat, 02 Sep 2023 09:11:44 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 24470,
+      "response_complete": true,
+      "response_sha256": "56a7833db0f15d126c1eec0713d4f0daade5c39c61f84b9314c65214ef045abe",
+      "title": "Pygame Front Page — pygame v2.6.0 documentation",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Pygame Front Page¶",
+        "Quick start¶",
+        "Documents¶",
+        "Tutorials¶",
+        "Reference¶",
+        "Navigation"
+      ],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-gdscript",
+      "url_requested": "https://docs.godotengine.org/fr/stable/tutorials/scripting/gdscript/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:12.854254+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://docs.godotengine.org/fr/4.x/tutorials/scripting/gdscript/",
+      "redirects": [
+        {
+          "from": "https://docs.godotengine.org/fr/stable/tutorials/scripting/gdscript/",
+          "to": "https://docs.godotengine.org/fr/4.x/tutorials/scripting/gdscript/",
+          "status": 302
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": "Thu, 03 Dec 2026 19:07:58 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 1048577,
+      "response_complete": false,
+      "access_result": "not_consulted",
+      "error": "ValueError: Response exceeds 1 MiB consultation limit; no content imported."
+    },
+    {
+      "id": "declared-roblox",
+      "url_requested": "https://create.roblox.com/docs",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:13.532058+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://create.roblox.com/docs",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"hxhay2dcszbeqt\"",
+        "Last-Modified": null,
+        "Content-Length": "532647"
+      },
+      "bytes_read": 532647,
+      "response_complete": true,
+      "response_sha256": "0ec937cead5888671ae5cfb41f22286ff2264bbfc19182dd349cfc491c8b0793",
+      "title": "Learn | Documentation - Roblox Creator Hub",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Learn",
+        "Featured",
+        "How to make a 2.5D game",
+        "Animating guide: part 2",
+        "Friendslop template",
+        "Beginner's animating guide",
+        "Add rain to your game",
+        "From SEGA to Starforged",
+        "What it takes to round a corner",
+        "How Lua became Luau",
+        "Updates",
+        "Browse",
+        "Documentation"
+      ],
+      "links_to_examine": [
+        "https://create.roblox.com/docs/learn/more#more-latest",
+        "https://create.roblox.com/docs/learn/more#more-staff-featured",
+        "https://create.roblox.com/docs/learn/more/luau",
+        "https://create.roblox.com/docs/learn/more/rounded-corners",
+        "https://create.roblox.com/docs/tutorials/curriculums/coding",
+        "https://create.roblox.com/docs/tutorials/curriculums/core",
+        "https://www.roblox.com/info/terms",
+        "https://www.youtube.com/@RobloxLearn"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-luau",
+      "url_requested": "https://luau.org/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:13.592678+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://luau.org/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"6b0ab189-9c94\"",
+        "Last-Modified": "Sat, 28 Nov 2026 10:48:41 GMT",
+        "Content-Length": "40084"
+      },
+      "bytes_read": 40084,
+      "response_complete": true,
+      "response_sha256": "86340dccc2c21d8a5dc22d1489b422dede62321e4aab18e8e26ae05469de20d4",
+      "title": "Luau | Luau",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Luau",
+        "Try Luau!",
+        "Why Luau?",
+        "Get started",
+        "About",
+        "Connect"
+      ],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-sqlite",
+      "url_requested": "https://www.sqlite.org/docs.html",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:14.662316+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://www.sqlite.org/docs.html",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"m6b13e351s86f5\"",
+        "Last-Modified": "Sat, 05 Dec 2026 10:11:29 GMT",
+        "Content-Length": "34549"
+      },
+      "bytes_read": 34549,
+      "response_complete": true,
+      "response_sha256": "f557941d6c34cd84ff547f298ea60572d7aad79674966e5acff0dafd37859cbf",
+      "title": "SQLite Documentation",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Common Links",
+        "Documentation"
+      ],
+      "links_to_examine": [
+        "https://www.sqlite.org/copyright.html"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-r",
+      "url_requested": "https://cran.r-project.org/manuals.html",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:14.925201+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://cran.r-project.org/manuals.html",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"1e73-64f3eac297cac\"",
+        "Last-Modified": "Sun, 12 Apr 2026 07:54:15 GMT",
+        "Content-Length": "7795"
+      },
+      "bytes_read": 7795,
+      "response_complete": true,
+      "response_sha256": "6b1aa7af7ddef432d7ed543fb602cc624c0406e67689d3858f39a640bb788c22",
+      "title": "CRAN: Manuals",
+      "declared_metadata": [],
+      "headings_observed": [
+        "R: A Language and Environment for Statistical Computing",
+        "The R Manuals"
+      ],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-excel",
+      "url_requested": "https://support.microsoft.com/excel",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:15.201489+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://support.microsoft.com/en-us/excel/",
+      "redirects": [
+        {
+          "from": "https://support.microsoft.com/excel",
+          "to": "https://support.microsoft.com/en-us/excel/",
+          "status": 301
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": null,
+        "Content-Length": null
+      },
+      "bytes_read": 92051,
+      "response_complete": true,
+      "response_sha256": "1f54ec00ac491eab22fc1ce253aaecdc96c87d18fe9c23c1d74b85ab12a6d085",
+      "title": "Excel help & learning | Microsoft SupportYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "declared_metadata": [
+        {
+          "name": "author",
+          "content": "bitaylor-creates"
+        },
+        {
+          "name": "document_version_independent_id",
+          "content": "fad9efa7-61a5-cebb-f2d2-54bcbfbcb385"
+        },
+        {
+          "name": "ms.author",
+          "content": "aljerabe"
+        },
+        {
+          "name": "ms.date",
+          "content": "06/19/2026"
+        },
+        {
+          "name": "updated_at",
+          "content": "2026-09-11 10:38 PM"
+        }
+      ],
+      "headings_observed": [
+        "Excel help & learning",
+        "Quick access",
+        "Get started",
+        "Collaborate",
+        "Formulas & functions",
+        "Import & analyze",
+        "Format data",
+        "Troubleshoot",
+        "Get more done with Excel",
+        "Do more with your data",
+        "Use functions",
+        "Customize your data",
+        "Analyze with PivotTables",
+        "Explore more resources",
+        "Microsoft 365 for Enterprise",
+        "Technical resources and training",
+        "Accessibility tools for Excel",
+        "End of support for Excel 2016 and Excel 2019",
+        "Thank you for your feedback!"
+      ],
+      "links_to_examine": [
+        "https://education.microsoft.com/",
+        "https://learn.microsoft.com/",
+        "https://learn.microsoft.com/answers/",
+        "https://learn.microsoft.com/microsoft-365/",
+        "https://learn.microsoft.com/microsoft-365/enterprise/",
+        "https://learn.microsoft.com/surface-hub/",
+        "https://support.microsoft.com/css/Learn/learn.min.css?v=30Z8gU8DdgabkxUwuM0EcPs62zw-5bGJaun3CWc3iew",
+        "https://support.microsoft.com/en-us/education/",
+        "https://www.microsoft.com/education/how-to-buy",
+        "https://www.microsoft.com/en-us/education",
+        "https://www.microsoft.com/en-us/education/ai-in-education",
+        "https://www.microsoft.com/en-us/education/devices/overview",
+        "https://www.microsoft.com/en-us/education/products/microsoft-365",
+        "https://www.microsoft.com/en-us/education/products/teams",
+        "https://www.microsoft.com/en-us/legal/compliance/recycling",
+        "https://www.microsoft.com/en-us/store/b/education"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-machine-learning",
+      "url_requested": "https://scikit-learn.org/stable/user_guide.html",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:16.047996+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://scikit-learn.org/stable/user_guide.html",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"6b13cd37-15e31\"",
+        "Last-Modified": "Sat, 05 Dec 2026 08:37:11 GMT",
+        "Content-Length": "89649"
+      },
+      "bytes_read": 89649,
+      "response_complete": true,
+      "response_sha256": "6c6c264ef869e05cbd5a682bdcdbdfa7302478eb897be90112fa3d2655766875",
+      "title": "User Guide — scikit-learn 1.9.1 documentation",
+      "declared_metadata": [
+        {
+          "name": "docsearch:version",
+          "content": "1.9"
+        }
+      ],
+      "headings_observed": [
+        "User Guide#"
+      ],
+      "links_to_examine": [
+        "https://blog.scikit-learn.org/",
+        "https://github.com/scikit-learn/scikit-learn",
+        "https://probabl.ai/lp/scikit-learn",
+        "https://scikit-learn.org/dev/developers/index.html",
+        "https://scikit-learn.org/stable/callbacks.html#scikit-learn-s-built-in-callbacks",
+        "https://scikit-learn.org/stable/computing/scaling_strategies.html#scaling-with-instances-using-out-of-core-learning",
+        "https://scikit-learn.org/stable/datasets/sample_generators.html#generators-for-manifold-learning",
+        "https://scikit-learn.org/stable/machine_learning_map.html",
+        "https://scikit-learn.org/stable/modules/decomposition.html#dictionary-learning",
+        "https://scikit-learn.org/stable/modules/learning_curve.html",
+        "https://scikit-learn.org/stable/modules/learning_curve.html#learning-curve",
+        "https://scikit-learn.org/stable/modules/learning_curve.html#validation-curve",
+        "https://scikit-learn.org/stable/modules/tree.html#multi-output-problems",
+        "https://scikit-learn.org/stable/presentations.html#the-scikit-learn-mooc",
+        "https://scikit-learn.org/stable/supervised_learning.html",
+        "https://scikit-learn.org/stable/unsupervised_learning.html",
+        "https://scikit-learn.org/stable/user_guide.html"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-ai-prompts",
+      "url_requested": "https://platform.openai.com/docs/guides/prompt-engineering",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:16.204348+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "access_result": "not_consulted",
+      "error": "ValueError: URL outside the explicitly permitted HTTPS hosts."
+    },
+    {
+      "id": "declared-terminal",
+      "url_requested": "https://www.gnu.org/software/bash/manual/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:16.780649+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://www.gnu.org/software/bash/manual/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": null,
+        "Content-Length": "8740"
+      },
+      "bytes_read": 8740,
+      "response_complete": true,
+      "response_sha256": "7ad30ac4a87909d0cd0301439950090b5531f249dc1b937891ec5c6614928ebb",
+      "title": "GNU Bash manual - GNU Project - Free Software Foundation",
+      "declared_metadata": [],
+      "headings_observed": [
+        "GNU Bash manual"
+      ],
+      "links_to_examine": [
+        "https://creativecommons.org/licenses/by-nd/3.0/us/",
+        "https://www.gnu.org/education/education.html",
+        "https://www.gnu.org/licenses/licenses.html"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-git",
+      "url_requested": "https://git-scm.com/docs",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:16.845558+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://git-scm.com/docs",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "W/\"6b12bbc9-3efa\"",
+        "Last-Modified": "Fri, 04 Dec 2026 13:10:33 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 16122,
+      "response_complete": true,
+      "response_sha256": "048ca9a238e213105219de31bd9c61bc08f00db522c1c9fbc35ef0a67864d5ac",
+      "title": "Git - Reference",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Reference",
+        "Setup and Config",
+        "Getting and Creating Projects",
+        "Basic Snapshotting",
+        "Branching and Merging",
+        "Sharing and Updating Projects",
+        "Inspection and Comparison",
+        "Patching",
+        "Debugging",
+        "Guides",
+        "Email",
+        "External Systems",
+        "Administration",
+        "Server Admin",
+        "Plumbing Commands"
+      ],
+      "links_to_examine": [
+        "https://git-scm.com/learn"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-docker",
+      "url_requested": "https://docs.docker.com/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:17.291080+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://docs.docker.com/",
+      "redirects": [],
+      "content_type": "text/markdown",
+      "headers": {
+        "ETag": "\"9ae2d5ac784f636b0aafe29900fc0df0\"",
+        "Last-Modified": "Fri, 04 Dec 2026 16:03:44 GMT",
+        "Content-Length": "1994"
+      },
+      "bytes_read": 1994,
+      "response_complete": true,
+      "response_sha256": "88689093bd036fd1ad4ef0557cc9fdb4d50b768529c8ca1b0fd1fc152087f312",
+      "extraction_note": "This probe does not parse this media type.",
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-kubernetes",
+      "url_requested": "https://kubernetes.io/docs/home/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:17.317120+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://kubernetes.io/docs/home/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"a00693c3ac4303dcdebddf2b55ceba09-ssl\"",
+        "Last-Modified": null,
+        "Content-Length": "502987"
+      },
+      "bytes_read": 502987,
+      "response_complete": true,
+      "response_sha256": "e98274058f1bd0b6845074b51203828f9e9fb2b57332577bb4e79818e048be60",
+      "title": "Kubernetes Documentation | Kubernetes",
+      "declared_metadata": [
+        {
+          "name": "dateModified",
+          "content": "2026-11-07T21:00:02+01:00"
+        }
+      ],
+      "headings_observed": [
+        "Kubernetes Documentation",
+        "Understand Kubernetes",
+        "Try Kubernetes",
+        "Set up a K8s cluster",
+        "Learn how to use Kubernetes",
+        "Look up reference information",
+        "Contribute to Kubernetes",
+        "Training",
+        "Download Kubernetes",
+        "About the documentation"
+      ],
+      "links_to_examine": [
+        "https://git.k8s.io/website/LICENSE",
+        "https://kubernetes.io/docs/setup/#learning-environment",
+        "https://kubernetes.io/docs/setup/learning-environment/"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-ai-engineering",
+      "url_requested": "https://platform.openai.com/docs/overview",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:17.545113+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://platform.openai.com/",
+      "redirects": [
+        {
+          "from": "https://platform.openai.com/docs/overview",
+          "to": "https://platform.openai.com/",
+          "status": 302
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": null,
+        "Content-Length": null
+      },
+      "bytes_read": 16127,
+      "response_complete": true,
+      "response_sha256": "809e2cabf452568f89773a3071159b10df3792cddc6321f5e786b07e690e60bf",
+      "title": "OpenAI Platform",
+      "declared_metadata": [],
+      "headings_observed": [],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-angular",
+      "url_requested": "https://angular.dev/overview",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:17.659973+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://angular.dev/overview",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"384da0b5296669e9799e2263f2641f10b182bd1308e56356f46eb2ebe518387f\"",
+        "Last-Modified": "Sat, 05 Dec 2026 00:08:25 GMT",
+        "Content-Length": "296342"
+      },
+      "bytes_read": 296342,
+      "response_complete": true,
+      "response_sha256": "1488c5961921532c58abdec988cdd651e85e940242928abc8cc4c9a4091858c9",
+      "title": "What is Angular? • Angular",
+      "declared_metadata": [
+        {
+          "name": "author",
+          "content": "Angular Team"
+        }
+      ],
+      "headings_observed": [
+        "What is Angular?",
+        "Essentials",
+        "Tutorials",
+        "On this page",
+        "Features that power your development",
+        "Components",
+        "Angular Signals",
+        "Server-side rendering",
+        "Dependency injection",
+        "Angular Routing",
+        "Forms in Angular",
+        "Develop applications faster than ever",
+        "CLI",
+        "DevTools",
+        "ng update",
+        "Language Service",
+        "Ship with confidence",
+        "Verified commit-by-commit against Google's colossal monorepo",
+        "Clear support policies and predictable release schedule",
+        "Works at any scale",
+        "Reach users everywhere with internationalization support",
+        "Protect your users with security by default",
+        "Keep large teams productive with Vite and esbuild",
+        "Proven in some of Google's largest web apps",
+        "Open-source first"
+      ],
+      "links_to_examine": [
+        "https://angular.dev/license",
+        "https://angular.dev/tutorials/learn-angular",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-arduino",
+      "url_requested": "https://docs.arduino.cc/learn/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:17.922030+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://docs.arduino.cc/learn/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "W/\"73c8dd4a8beabb69d7a89c37bb4e3b0b\"",
+        "Last-Modified": "Fri, 04 Dec 2026 07:12:08 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 424151,
+      "response_complete": true,
+      "response_sha256": "2a09baa2a6336f1efa4c20dfeed9d5ac138b45e5bc3f478ab4e365febda93147",
+      "title": "",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Learn",
+        "Arduino Ecosystem",
+        "Microcontrollers",
+        "Programming",
+        "Electronics",
+        "Communication",
+        "Hardware Design",
+        "Built-in Libraries",
+        "Contributions",
+        "Edge AI"
+      ],
+      "links_to_examine": [
+        "https://arduino.cc/en/terms-conditions",
+        "https://docs.arduino.cc/learn/built-in-libraries/eeprom/",
+        "https://docs.arduino.cc/learn/built-in-libraries/i2s/",
+        "https://docs.arduino.cc/learn/built-in-libraries/pdm/",
+        "https://docs.arduino.cc/learn/built-in-libraries/software-serial/",
+        "https://docs.arduino.cc/learn/communication/bluetooth/",
+        "https://docs.arduino.cc/learn/communication/can/",
+        "https://docs.arduino.cc/learn/communication/gps-nmea-data-101/",
+        "https://docs.arduino.cc/learn/communication/lorawan-101/",
+        "https://docs.arduino.cc/learn/communication/low-power-wide-area-networks-101/",
+        "https://docs.arduino.cc/learn/communication/modbus/",
+        "https://docs.arduino.cc/learn/communication/one-wire/",
+        "https://docs.arduino.cc/learn/communication/spi/",
+        "https://docs.arduino.cc/learn/communication/uart/",
+        "https://docs.arduino.cc/learn/communication/wire",
+        "https://docs.arduino.cc/learn/communication/wire/",
+        "https://docs.arduino.cc/learn/contributions/arduino-creating-library-guide/",
+        "https://docs.arduino.cc/learn/contributions/arduino-library-style-guide/",
+        "https://docs.arduino.cc/learn/contributions/arduino-writing-style-guide/",
+        "https://docs.arduino.cc/learn/edge-ai/eac1-ai-fundamentals/",
+        "https://docs.arduino.cc/learn/edge-ai/eac2-ml-fundamentals/",
+        "https://docs.arduino.cc/learn/edge-ai/eac3-edge-ai-workflow/",
+        "https://docs.arduino.cc/learn/edge-ai/eac4-practical-transition/",
+        "https://docs.arduino.cc/learn/electronics/lcd-displays/",
+        "https://docs.arduino.cc/learn/electronics/low-power/",
+        "https://docs.arduino.cc/learn/electronics/multimeter-basics/",
+        "https://docs.arduino.cc/learn/electronics/potentiometer-basics/",
+        "https://docs.arduino.cc/learn/electronics/power-consumption/",
+        "https://docs.arduino.cc/learn/electronics/power-pins/",
+        "https://docs.arduino.cc/learn/electronics/power-tree/",
+        "https://docs.arduino.cc/learn/electronics/servo-motors",
+        "https://docs.arduino.cc/learn/electronics/servo-motors/",
+        "https://docs.arduino.cc/learn/electronics/soldering-basics/",
+        "https://docs.arduino.cc/learn/electronics/stepper-motors/",
+        "https://docs.arduino.cc/learn/electronics/transistor-motor-control/",
+        "https://docs.arduino.cc/learn/hardware/nano-pcb-guide/",
+        "https://docs.arduino.cc/learn/hardware/nicla-form-factor/",
+        "https://docs.arduino.cc/learn/microcontrollers/5v-3v3/",
+        "https://docs.arduino.cc/learn/microcontrollers/analog-input/",
+        "https://docs.arduino.cc/learn/microcontrollers/analog-output/",
+        "https://docs.arduino.cc/learn/microcontrollers/debugging/",
+        "https://docs.arduino.cc/learn/microcontrollers/digital-pins/",
+        "https://docs.arduino.cc/learn/programming/audio/",
+        "https://docs.arduino.cc/learn/programming/bit-mask/",
+        "https://docs.arduino.cc/learn/programming/bit-math/",
+        "https://docs.arduino.cc/learn/programming/eeprom-guide/",
+        "https://docs.arduino.cc/learn/programming/functions/",
+        "https://docs.arduino.cc/learn/programming/memory-guide/",
+        "https://docs.arduino.cc/learn/programming/reference/",
+        "https://docs.arduino.cc/learn/programming/sd-guide/",
+        "https://docs.arduino.cc/learn/programming/sketches",
+        "https://docs.arduino.cc/learn/programming/sketches/",
+        "https://docs.arduino.cc/learn/programming/variables/",
+        "https://docs.arduino.cc/learn/programming/vidor/",
+        "https://docs.arduino.cc/learn/starting-guide/arduino-comic/",
+        "https://docs.arduino.cc/learn/starting-guide/arduino-iot-cloud/",
+        "https://docs.arduino.cc/learn/starting-guide/cores/",
+        "https://docs.arduino.cc/learn/starting-guide/getting-started-arduino",
+        "https://docs.arduino.cc/learn/starting-guide/getting-started-arduino/",
+        "https://docs.arduino.cc/learn/starting-guide/getting-started-with-arduino-tools/",
+        "https://docs.arduino.cc/learn/starting-guide/software-libraries/",
+        "https://docs.arduino.cc/learn/starting-guide/the-arduino-software-ide/",
+        "https://docs.arduino.cc/learn/starting-guide/the-arduino-web-editor/",
+        "https://docs.arduino.cc/learn/starting-guide/troubleshooting-sketches/",
+        "https://docs.arduino.cc/learn/starting-guide/whats-arduino/"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-aspnet-core",
+      "url_requested": "https://learn.microsoft.com/aspnet/core/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:18.743134+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-11.0",
+      "redirects": [
+        {
+          "from": "https://learn.microsoft.com/aspnet/core/",
+          "to": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "status": 302
+        },
+        {
+          "from": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "to": "https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-11.0",
+          "status": 301
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"nFzoZSl15+/nYKRoggg+a7Q1oq8=\"",
+        "Last-Modified": "Tue, 01 Dec 2026 16:00:50 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 73453,
+      "response_complete": true,
+      "response_sha256": "66168547279091d0c156615a3e156517f654dd83bf159c6582a9dc8badedf934",
+      "title": "ASP.NET documentation | Microsoft Learn",
+      "declared_metadata": [
+        {
+          "name": "author",
+          "content": "guardrex"
+        },
+        {
+          "name": "ms.author",
+          "content": "daroth"
+        },
+        {
+          "name": "ms.update-cycle",
+          "content": "365-days"
+        },
+        {
+          "name": "ms.date",
+          "content": "2025-07-28T00:00:00Z"
+        },
+        {
+          "name": "document_version_independent_id",
+          "content": "a3c1d2a6-625a-3409-120d-8372230a8196"
+        },
+        {
+          "name": "updated_at",
+          "content": "2026-12-01T16:00:00Z"
+        }
+      ],
+      "headings_observed": [
+        "ASP.NET documentation",
+        "Develop ASP.NET Core apps",
+        "HTTP API apps",
+        "Interactive client-side Blazor apps",
+        "Page-focused web UI with Razor Pages",
+        "Page-focused web UI with MVC",
+        "Data-driven web apps",
+        "Real-time web apps with SignalR",
+        "Remote Procedure Call (RPC) apps - gRPC services",
+        "Previous ASP.NET framework versions",
+        "ASP.NET Core video tutorials",
+        "Concepts and features",
+        "API reference for ASP.NET Core",
+        "Servers",
+        "Host and deploy",
+        "Security and identity",
+        "Globalization and localization",
+        "Test, debug and troubleshoot",
+        "Azure and ASP.NET Core",
+        "Performance",
+        "Advanced features",
+        "Migration",
+        "Architecture"
+      ],
+      "links_to_examine": [
+        "https://dotnet.microsoft.com/learn/aspnet/blazor-tutorial/intro",
+        "https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-11.0",
+        "https://learn.microsoft.com/en-us/contribute",
+        "https://learn.microsoft.com/en-us/legal/termsofuse",
+        "https://learn.microsoft.com/en-us/lifecycle/faq/internet-explorer-microsoft-edge",
+        "https://learn.microsoft.com/en-us/previous-versions/",
+        "https://learn.microsoft.com/en-us/principles-for-ai-generated-content",
+        "https://techcommunity.microsoft.com/t5/microsoft-learn-blog/bg-p/MicrosoftLearnBlog",
+        "https://www.microsoft.com/legal/intellectualproperty/Trademarks/"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-chemistry",
+      "url_requested": "https://openstax.org/details/books/chemistry-2e",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:19.135060+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://openstax.org/details/books/chemistry-2e",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"649b1b516d53c67c388a53a96919333b\"",
+        "Last-Modified": "Tue, 24 Nov 2026 08:21:41 GMT",
+        "Content-Length": "12071"
+      },
+      "bytes_read": 12071,
+      "response_complete": true,
+      "response_sha256": "795bf23703807085d5abad5783d7d023fab1674c46d6f76622946a9c039428ea",
+      "title": "OpenStax",
+      "declared_metadata": [],
+      "headings_observed": [],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-cobol",
+      "url_requested": "https://gnucobol.sourceforge.io/doc/gnucobol.html",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:19.566100+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://gnucobol.sourceforge.io/doc/gnucobol.html",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "W/\"4dcb8-5ec3fccc534b7\"",
+        "Last-Modified": "Sun, 30 Oct 2022 12:40:46 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 318648,
+      "response_complete": true,
+      "response_sha256": "5ee0ed8d499b542958e550b9ef67986a79fde60997724a7ee545097bb0a81661",
+      "title": "GnuCOBOL Manual",
+      "declared_metadata": [],
+      "headings_observed": [
+        "GnuCOBOL Manual",
+        "Top",
+        "1 Getting started",
+        "1.1 Hello, world!",
+        "2 Compile",
+        "2.1 Compiler options",
+        "2.2 Multiple sources",
+        "2.3 C interface",
+        "3 Customize",
+        "3.1 Customizing compiler",
+        "3.2 Customizing library",
+        "4 Optimize",
+        "4.1 Optimize options",
+        "4.2 Optimize call",
+        "4.3 Optimize binary",
+        "5 Debug",
+        "5.1 Debug options",
+        "5.2 Source Level Debugger",
+        "5.3 Memory Dumps",
+        "5.4 Tracing execution",
+        "6 Non-standard extensions",
+        "6.1 SELECT ASSIGN TO",
+        "6.2 Indexed file packages",
+        "6.3 Extended ACCEPT statement",
+        "6.4 ACCEPT special keys"
+      ],
+      "links_to_examine": [
+        "https://www.gnu.org/licenses/"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-cybersecurity",
+      "url_requested": "https://owasp.org/www-project-top-ten/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:20.216752+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://owasp.org/projects/top-ten",
+      "redirects": [
+        {
+          "from": "https://owasp.org/www-project-top-ten/",
+          "to": "https://owasp.org/www-project-top-ten",
+          "status": 308
+        },
+        {
+          "from": "https://owasp.org/www-project-top-ten",
+          "to": "https://owasp.org/projects/top-ten",
+          "status": 308
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": null,
+        "Content-Length": null
+      },
+      "bytes_read": 89588,
+      "response_complete": true,
+      "response_sha256": "bb2763ed2754ba143c9fc132a509cb50157bc098fe108fddef5d8250ad0e410b",
+      "title": "OWASP Top 10 | OWASP FoundationOWASP Foundation",
+      "declared_metadata": [
+        {
+          "name": "author",
+          "content": "OWASP Foundation"
+        }
+      ],
+      "headings_observed": [
+        "OWASP Top 10",
+        "About OWASP Top 10",
+        "Social",
+        "Project Resources",
+        "Project Leaders",
+        "Project Information"
+      ],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-django",
+      "url_requested": "https://docs.djangoproject.com/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:20.520568+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://docs.djangoproject.com/en/6.1/",
+      "redirects": [
+        {
+          "from": "https://docs.djangoproject.com/",
+          "to": "https://docs.djangoproject.com/en/6.1/",
+          "status": 302
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": null,
+        "Content-Length": "54775"
+      },
+      "bytes_read": 54775,
+      "response_complete": true,
+      "response_sha256": "26ceb822c891300823c9e2134d2ade03644be3c55ec376434654a9497098cf07",
+      "title": "Django documentation | Django documentation | Django",
+      "declared_metadata": [
+        {
+          "name": "Copyright",
+          "content": "Django Software Foundation"
+        }
+      ],
+      "headings_observed": [
+        "Django documentation¶",
+        "First steps¶",
+        "Getting help¶",
+        "How the documentation is organized¶",
+        "The model layer¶",
+        "The view layer¶",
+        "The template layer¶",
+        "Forms¶",
+        "The development process¶",
+        "The admin¶",
+        "Security¶",
+        "Internationalization and localization¶",
+        "Performance and optimization¶",
+        "Geographic framework¶",
+        "Common web application tools¶",
+        "Other core functionalities¶",
+        "The Django open-source project¶",
+        "Additional Information",
+        "Support Django!",
+        "Browse",
+        "You are here:",
+        "Getting help",
+        "Download:",
+        "Sponsored Fellow, Diamond and Platinum Members",
+        "Django Links"
+      ],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-flutter",
+      "url_requested": "https://docs.flutter.dev/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:21.110750+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://docs.flutter.dev/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"2d325e73c25b49566242c77aab0fb31dfd996b66ccece0f529a7050daea49b29\"",
+        "Last-Modified": "Fri, 04 Dec 2026 21:26:55 GMT",
+        "Content-Length": "149903"
+      },
+      "bytes_read": 149903,
+      "response_complete": true,
+      "response_sha256": "f8a3813adcc51f4c294dd98d566ca3c4a114ff4179c94ee2719348224fb09a9e",
+      "title": "Flutter documentation",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Flutter documentation",
+        "New to Flutter?",
+        "Docs",
+        "Videos"
+      ],
+      "links_to_examine": [
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://docs.flutter.dev/learn",
+        "https://docs.flutter.dev/learn/pathway",
+        "https://docs.flutter.dev/reference/learning-resources",
+        "https://docs.flutter.dev/resources/courses",
+        "https://opensource.org/licenses/BSD-3-Clause"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-nodejs",
+      "url_requested": "https://nodejs.org/docs/latest/api/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:21.378639+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://nodejs.org/docs/latest/api/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"d71c7c8d046931f26dd60c4ffe425e84\"",
+        "Last-Modified": "Mon, 30 Nov 2026 22:42:42 GMT",
+        "Content-Length": "18743"
+      },
+      "bytes_read": 18743,
+      "response_complete": true,
+      "response_sha256": "0d18ee79b3fc0dad93f7595576329e11cde9e6c8bfda63388df4c5b601fb29db",
+      "title": "Index | Node.js v26.14.0 Documentation",
+      "declared_metadata": [
+        {
+          "name": "nodejs.org:node-version",
+          "content": "v26.14.0"
+        }
+      ],
+      "headings_observed": [
+        "Node.js v26.14.0 documentation",
+        "Index#"
+      ],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-physics",
+      "url_requested": "https://openstax.org/subjects/science",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:22.044802+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://openstax.org/subjects/science",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"649b1b516d53c67c388a53a96919333b\"",
+        "Last-Modified": "Tue, 24 Nov 2026 08:21:41 GMT",
+        "Content-Length": "12071"
+      },
+      "bytes_read": 12071,
+      "response_complete": true,
+      "response_sha256": "795bf23703807085d5abad5783d7d023fab1674c46d6f76622946a9c039428ea",
+      "title": "OpenStax",
+      "declared_metadata": [],
+      "headings_observed": [],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-plc",
+      "url_requested": "https://www.plcopen.org/iec-61131-3",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:22.205120+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://www.plcopen.org/standards/",
+      "redirects": [
+        {
+          "from": "https://www.plcopen.org/iec-61131-3",
+          "to": "https://www.plcopen.org/standards/",
+          "status": 301
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": null,
+        "Content-Length": null
+      },
+      "bytes_read": 21868,
+      "response_complete": true,
+      "response_sha256": "09c7e288cf2e67d71fec724d08024775c8ed03253185f9acd486ffdb4df0e3ba",
+      "title": "PLCopen Standards",
+      "declared_metadata": [
+        {
+          "name": "author",
+          "content": "De Webmakers"
+        }
+      ],
+      "headings_observed": [
+        "PLCopen Standards"
+      ],
+      "links_to_examine": [
+        "https://www.plcopen.org/legal/legal-notice/",
+        "https://www.plcopen.org/legal/privacy-statement/"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-postgresql",
+      "url_requested": "https://www.postgresql.org/docs/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:22.230790+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://www.postgresql.org/docs/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": null,
+        "Last-Modified": null,
+        "Content-Length": null
+      },
+      "bytes_read": 8480,
+      "response_complete": true,
+      "response_sha256": "93962bad28fb7b4a91bd0ccd6498729168d2a5cc38f2500c0ffe1a47fc4157b6",
+      "title": "PostgreSQL: Documentation",
+      "declared_metadata": [
+        {
+          "name": "copyright",
+          "content": "The PostgreSQL Global Development Group"
+        }
+      ],
+      "headings_observed": [
+        "Quick Links",
+        "Documentation",
+        "Manuals",
+        "Translated Manuals"
+      ],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-power-bi",
+      "url_requested": "https://learn.microsoft.com/power-bi/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:22.343735+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://learn.microsoft.com/en-us/power-bi/",
+      "redirects": [
+        {
+          "from": "https://learn.microsoft.com/power-bi/",
+          "to": "https://learn.microsoft.com/en-us/power-bi/",
+          "status": 302
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"UnLix6CSB5zdaOTs/THPTpLDoCo=\"",
+        "Last-Modified": "Fri, 27 Nov 2026 11:13:03 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 49757,
+      "response_complete": true,
+      "response_sha256": "c98062adfa9c9715be0be874f620da0cd45972b711f80351440a99e13cefdb55",
+      "title": "Power BI documentation - Power BI | Microsoft Learn",
+      "declared_metadata": [
+        {
+          "name": "author",
+          "content": "rolevass"
+        },
+        {
+          "name": "ms.author",
+          "content": "rolevass"
+        },
+        {
+          "name": "ms.date",
+          "content": "2026-02-02T00:00:00Z"
+        },
+        {
+          "name": "document_version_independent_id",
+          "content": "7cde095b-b079-64ff-3cf6-d4e4d0fa9a6d"
+        },
+        {
+          "name": "updated_at",
+          "content": "2026-11-27T11:10:00Z"
+        }
+      ],
+      "headings_observed": [
+        "Power BI documentation",
+        "Power BI by scenario",
+        "Understand the Power BI service",
+        "Analyze data in Microsoft Fabric with Power BI",
+        "Create reports and dashboards",
+        "View and explore reports",
+        "Connect to data",
+        "Run Power BI on-premises",
+        "Embed Power BI in applications",
+        "Follow best practices",
+        "Power BI by role",
+        "Power BI tools and deployment options",
+        "Community",
+        "Learning",
+        "Community resources",
+        "Recognition programs"
+      ],
+      "links_to_examine": [
+        "https://learn.microsoft.com/en-us/contribute",
+        "https://learn.microsoft.com/en-us/legal/termsofuse",
+        "https://learn.microsoft.com/en-us/lifecycle/faq/internet-explorer-microsoft-edge",
+        "https://learn.microsoft.com/en-us/power-bi/",
+        "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-learning-path-directory",
+        "https://learn.microsoft.com/en-us/previous-versions/",
+        "https://learn.microsoft.com/en-us/principles-for-ai-generated-content",
+        "https://techcommunity.microsoft.com/t5/microsoft-learn-blog/bg-p/MicrosoftLearnBlog",
+        "https://www.microsoft.com/legal/intellectualproperty/Trademarks/"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-powershell",
+      "url_requested": "https://learn.microsoft.com/powershell/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:22.713093+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://learn.microsoft.com/en-us/powershell/",
+      "redirects": [
+        {
+          "from": "https://learn.microsoft.com/powershell/",
+          "to": "https://learn.microsoft.com/en-us/powershell/",
+          "status": 302
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"G17e9v0wa97ER1WkQIQpKv7L0nA=\"",
+        "Last-Modified": "Wed, 02 Dec 2026 22:11:14 GMT",
+        "Content-Length": null
+      },
+      "bytes_read": 48521,
+      "response_complete": true,
+      "response_sha256": "83c42896dd3b4ea49a0007a33a73181bec9c26510312da36bf17aeab31b33d1e",
+      "title": "PowerShell Documentation - PowerShell | Microsoft Learn",
+      "declared_metadata": [
+        {
+          "name": "author",
+          "content": "mgreenegit"
+        },
+        {
+          "name": "ms.author",
+          "content": "migreene"
+        },
+        {
+          "name": "ms.update-cycle",
+          "content": "1825-days"
+        },
+        {
+          "name": "ms.date",
+          "content": "2026-08-19T00:00:00Z"
+        },
+        {
+          "name": "document_version_independent_id",
+          "content": "9c320fe6-fb0e-4802-70de-f470ff54b744"
+        },
+        {
+          "name": "updated_at",
+          "content": "2026-12-02T22:10:00Z"
+        }
+      ],
+      "headings_observed": [
+        "PowerShell Documentation",
+        "PowerShell Editions + Tools",
+        "PowerShell",
+        "PowerShell Utility modules",
+        "Desired State Configuration",
+        "PowerShell Gallery",
+        "Developer resources",
+        "Related technologies",
+        "Community Resources",
+        "PowerShell Team"
+      ],
+      "links_to_examine": [
+        "https://community.spiceworks.com/programming/powershell",
+        "https://learn.microsoft.com/en-us/contribute",
+        "https://learn.microsoft.com/en-us/legal/termsofuse",
+        "https://learn.microsoft.com/en-us/lifecycle/faq/internet-explorer-microsoft-edge",
+        "https://learn.microsoft.com/en-us/powershell/",
+        "https://learn.microsoft.com/en-us/previous-versions/",
+        "https://learn.microsoft.com/en-us/principles-for-ai-generated-content",
+        "https://techcommunity.microsoft.com/t5/microsoft-learn-blog/bg-p/MicrosoftLearnBlog",
+        "https://www.microsoft.com/legal/intellectualproperty/Trademarks/"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-pyspark",
+      "url_requested": "https://spark.apache.org/docs/latest/api/python/",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:22.846375+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://spark.apache.org/docs/latest/api/python/",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"74e2-65f10a0d11823\"",
+        "Last-Modified": "Fri, 30 Oct 2026 15:41:22 GMT",
+        "Content-Length": "29922"
+      },
+      "bytes_read": 29922,
+      "response_complete": true,
+      "response_sha256": "338de1d8532c496260e3ccfd2482e0a1a8dacb628dbae50b815965b354771db5",
+      "title": "PySpark Overview — PySpark 4.3.0 documentation",
+      "declared_metadata": [],
+      "headings_observed": [
+        "PySpark Overview#"
+      ],
+      "links_to_examine": [
+        "https://spark.apache.org/docs/latest/streaming-programming-guide.html",
+        "https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html",
+        "https://www.apache.org/licenses/LICENSE-2.0"
+      ],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-tailwindcss",
+      "url_requested": "https://tailwindcss.com/docs",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:23.749023+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://tailwindcss.com/docs/installation/using-vite",
+      "redirects": [
+        {
+          "from": "https://tailwindcss.com/docs",
+          "to": "https://tailwindcss.com/docs/installation/using-vite",
+          "status": 307
+        }
+      ],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "W/\"1c9e56bfd834a7eed3ccd0895bf4a17d\"",
+        "Last-Modified": null,
+        "Content-Length": null
+      },
+      "bytes_read": 329738,
+      "response_complete": true,
+      "response_sha256": "f3e1d6ab781c4edf4d2e375f199f577e4885481cc443ccdb7a40fd30ad117275",
+      "title": "Installing Tailwind CSS with Vite - Tailwind CSS",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Getting started",
+        "Core concepts",
+        "Base styles",
+        "Layout",
+        "Flexbox & Grid",
+        "Spacing",
+        "Sizing",
+        "Typography",
+        "Backgrounds",
+        "Borders",
+        "Effects",
+        "Filters",
+        "Tables",
+        "Transitions & Animation",
+        "Transforms",
+        "Interactivity",
+        "SVG",
+        "Accessibility",
+        "Get started with Tailwind CSS",
+        "Installation",
+        "Using Vite",
+        "Using PostCSS",
+        "Tailwind CLI",
+        "Framework Guides",
+        "Play CDN"
+      ],
+      "links_to_examine": [],
+      "access_result": "consulted"
+    },
+    {
+      "id": "declared-vue",
+      "url_requested": "https://fr.vuejs.org/guide/introduction.html",
+      "kind": "declared_course_reference",
+      "consulted_at": "2026-12-05T17:42:23.770943+00:00",
+      "source_status": "a_confirmer",
+      "editorial_state": "brouillon",
+      "publication_allowed": false,
+      "rights_assessment": "pending",
+      "evidence_scope": "Access, response metadata and document headings only; content correctness not assessed.",
+      "http_status": 200,
+      "url_final": "https://fr.vuejs.org/guide/introduction.html",
+      "redirects": [],
+      "content_type": "text/html",
+      "headers": {
+        "ETag": "\"a2e26cafe09c4421766dd77f0849648d\"",
+        "Last-Modified": "Sat, 05 Dec 2026 17:42:25 GMT",
+        "Content-Length": "119362"
+      },
+      "bytes_read": 119362,
+      "response_complete": true,
+      "response_sha256": "3b7976f65dfaac5ca38f74a67bb8f34a3b38a1bbe03f279cb9c5bebfb82f1797",
+      "title": "Introduction | Vue.js",
+      "declared_metadata": [],
+      "headings_observed": [
+        "Commencer",
+        "Les essentiels",
+        "Composants en détails",
+        "Réutilisabilité",
+        "Composants natifs",
+        "Approfondir",
+        "Bonnes Pratiques",
+        "TypeScript",
+        "Sujets additionnels",
+        "Introduction ​",
+        "Qu'est-ce que Vue? ​",
+        "Le Framework Évolutif ​",
+        "Composant monofichier (Single-File Components) ​",
+        "Styles d'API ​",
+        "Options API ​",
+        "Composition API ​",
+        "Laquelle choisir ? ​",
+        "Encore des questions ? ​",
+        "Choisissez votre parcours d'apprentissage ​"
+      ],
+      "links_to_examine": [
+        "https://developer.mozilla.org/fr/docs/Learn/CSS/First_steps",
+        "https://developer.mozilla.org/fr/docs/Learn/HTML/Introduction_to_HTML",
+        "https://fr.vuejs.org/guide/introduction.html#pick-your-learning-path",
+        "https://www.vuemastery.com/courses/"
+      ],
+      "access_result": "consulted"
+    }
+  ]
+}

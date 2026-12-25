@@ -1,0 +1,31 @@
+# Captures et informations propres au telephone : conserver en local.
+/evidence/*
+!/evidence/README.md
+/local.json
+/local.*.json
+
+# Messages de coordination enregistres en local.
+/1
+/2
+/exit0
+/release
+/verify--report
+
+# Environnement et fichiers generes.
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+build/
+dist/
+.dart_tool/
+.flutter-plugins-dependencies
+android/local.properties
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db
+tools/web_validation/node_modules/

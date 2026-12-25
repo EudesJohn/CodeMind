@@ -1,0 +1,1883 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-07T07:31:54.850382+00:00",
+  "policy": "Un passage documentaire, une leçon guidée, un exercice déclaré et une exécution vérifiée sont des preuves distinctes. Aucun cours n’est déclaré exhaustif ou certifié par ces compteurs.",
+  "courses": [
+    {
+      "id": "html",
+      "name": "HTML",
+      "registeredLessons": 120,
+      "guidedLessons": 120,
+      "supplementaryLessons": 0,
+      "foundationLessons": 8,
+      "guidedQuizQuestions": 314,
+      "guidedWorkspaces": 114,
+      "guidedWorkshopContracts": 106,
+      "offlineManuals": [
+        "mdn-html"
+      ],
+      "originalSections": 4184,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 8,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "registeredLessons": 111,
+      "guidedLessons": 111,
+      "supplementaryLessons": 0,
+      "foundationLessons": 8,
+      "guidedQuizQuestions": 311,
+      "guidedWorkspaces": 108,
+      "guidedWorkshopContracts": 100,
+      "offlineManuals": [
+        "mdn-css"
+      ],
+      "originalSections": 19146,
+      "partialManuals": [
+        "mdn-css"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 8,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "registeredLessons": 129,
+      "guidedLessons": 129,
+      "supplementaryLessons": 0,
+      "foundationLessons": 18,
+      "guidedQuizQuestions": 318,
+      "guidedWorkspaces": 118,
+      "guidedWorkshopContracts": 100,
+      "offlineManuals": [
+        "django-manual",
+        "fastapi",
+        "flask",
+        "matplotlib",
+        "numpy",
+        "pandas",
+        "pytest",
+        "python-manual",
+        "pytorch",
+        "requests",
+        "scipy",
+        "sklearn"
+      ],
+      "originalSections": 17651,
+      "partialManuals": [
+        "pytest",
+        "sklearn"
+      ],
+      "referenceOnly": [
+        "python-packaging"
+      ],
+      "sourcedProjects": 6,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 18,
+      "foundationExamplesWithLocalEngine": 14,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "registeredLessons": 118,
+      "guidedLessons": 118,
+      "supplementaryLessons": 0,
+      "foundationLessons": 18,
+      "guidedQuizQuestions": 318,
+      "guidedWorkspaces": 118,
+      "guidedWorkshopContracts": 100,
+      "offlineManuals": [
+        "mdn-js-guide"
+      ],
+      "originalSections": 15478,
+      "partialManuals": [
+        "mdn-js-guide"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 18,
+      "foundationExamplesWithLocalEngine": 14,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "registeredLessons": 117,
+      "guidedLessons": 117,
+      "supplementaryLessons": 0,
+      "foundationLessons": 17,
+      "guidedQuizQuestions": 317,
+      "guidedWorkspaces": 117,
+      "guidedWorkshopContracts": 100,
+      "offlineManuals": [
+        "typescript-dom-project",
+        "typescript-handbook"
+      ],
+      "originalSections": 843,
+      "partialManuals": [
+        "typescript-handbook"
+      ],
+      "referenceOnly": [
+        "typescript-reference"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 17,
+      "foundationExamplesWithLocalEngine": 16,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "registeredLessons": 118,
+      "guidedLessons": 118,
+      "supplementaryLessons": 0,
+      "foundationLessons": 15,
+      "guidedQuizQuestions": 318,
+      "guidedWorkspaces": 118,
+      "guidedWorkshopContracts": 100,
+      "offlineManuals": [
+        "react-learn"
+      ],
+      "originalSections": 2242,
+      "partialManuals": [
+        "react-learn"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 15,
+      "foundationExamplesWithLocalEngine": 2,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "registeredLessons": 116,
+      "guidedLessons": 26,
+      "supplementaryLessons": 90,
+      "foundationLessons": 13,
+      "guidedQuizQuestions": 46,
+      "guidedWorkspaces": 26,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "nextjs-manual"
+      ],
+      "originalSections": 4048,
+      "partialManuals": [],
+      "referenceOnly": [
+        "nextjs-learn"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 13,
+      "foundationExamplesWithLocalEngine": 1,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "registeredLessons": 124,
+      "guidedLessons": 34,
+      "supplementaryLessons": 90,
+      "foundationLessons": 21,
+      "guidedQuizQuestions": 54,
+      "guidedWorkspaces": 34,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "php-manual"
+      ],
+      "originalSections": 69944,
+      "partialManuals": [
+        "php-manual"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 21,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "registeredLessons": 120,
+      "guidedLessons": 30,
+      "supplementaryLessons": 90,
+      "foundationLessons": 17,
+      "guidedQuizQuestions": 50,
+      "guidedWorkspaces": 30,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "java-learn"
+      ],
+      "originalSections": 242,
+      "partialManuals": [
+        "java-learn"
+      ],
+      "referenceOnly": [
+        "java-spec"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 17,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "registeredLessons": 118,
+      "guidedLessons": 28,
+      "supplementaryLessons": 90,
+      "foundationLessons": 15,
+      "guidedQuizQuestions": 48,
+      "guidedWorkspaces": 28,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "csharp-manual"
+      ],
+      "originalSections": 5453,
+      "partialManuals": [
+        "csharp-manual"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 15,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "registeredLessons": 122,
+      "guidedLessons": 32,
+      "supplementaryLessons": 90,
+      "foundationLessons": 19,
+      "guidedQuizQuestions": 52,
+      "guidedWorkspaces": 32,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "go-tutorials"
+      ],
+      "originalSections": 375,
+      "partialManuals": [],
+      "referenceOnly": [
+        "go-packages"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 19,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "registeredLessons": 122,
+      "guidedLessons": 32,
+      "supplementaryLessons": 90,
+      "foundationLessons": 19,
+      "guidedQuizQuestions": 52,
+      "guidedWorkspaces": 32,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "ruby-manual"
+      ],
+      "originalSections": 4668,
+      "partialManuals": [
+        "ruby-manual"
+      ],
+      "referenceOnly": [
+        "ruby-intro"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 19,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "registeredLessons": 119,
+      "guidedLessons": 29,
+      "supplementaryLessons": 90,
+      "foundationLessons": 16,
+      "guidedQuizQuestions": 49,
+      "guidedWorkspaces": 29,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "kotlin-manual"
+      ],
+      "originalSections": 6661,
+      "partialManuals": [
+        "kotlin-manual"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 16,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "lua",
+      "name": "Lua",
+      "registeredLessons": 117,
+      "guidedLessons": 27,
+      "supplementaryLessons": 90,
+      "foundationLessons": 14,
+      "guidedQuizQuestions": 47,
+      "guidedWorkspaces": 27,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "lua-manual"
+      ],
+      "originalSections": 428,
+      "partialManuals": [],
+      "referenceOnly": [
+        "lua-pil-first-edition"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 14,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "registeredLessons": 118,
+      "guidedLessons": 28,
+      "supplementaryLessons": 90,
+      "foundationLessons": 15,
+      "guidedQuizQuestions": 48,
+      "guidedWorkspaces": 28,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "gnu-c"
+      ],
+      "originalSections": 650,
+      "partialManuals": [],
+      "referenceOnly": [
+        "c-library"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 15,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "registeredLessons": 119,
+      "guidedLessons": 29,
+      "supplementaryLessons": 90,
+      "foundationLessons": 16,
+      "guidedQuizQuestions": 49,
+      "guidedWorkspaces": 29,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "cpp-reference"
+      ],
+      "originalSections": 36958,
+      "partialManuals": [],
+      "referenceOnly": [
+        "cpp-draft",
+        "cmake-cpp-tutorial"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 16,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "registeredLessons": 121,
+      "guidedLessons": 31,
+      "supplementaryLessons": 90,
+      "foundationLessons": 18,
+      "guidedQuizQuestions": 51,
+      "guidedWorkspaces": 31,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "rust-book",
+        "rust-reference"
+      ],
+      "originalSections": 1390,
+      "partialManuals": [],
+      "referenceOnly": [
+        "rust-std"
+      ],
+      "sourcedProjects": 2,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 18,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly",
+      "registeredLessons": 114,
+      "guidedLessons": 24,
+      "supplementaryLessons": 90,
+      "foundationLessons": 11,
+      "guidedQuizQuestions": 44,
+      "guidedWorkspaces": 24,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "nasm-manual"
+      ],
+      "originalSections": 687,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 11,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "verilog",
+      "name": "Verilog",
+      "registeredLessons": 114,
+      "guidedLessons": 24,
+      "supplementaryLessons": 90,
+      "foundationLessons": 11,
+      "guidedQuizQuestions": 44,
+      "guidedWorkspaces": 24,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "iverilog-manual"
+      ],
+      "originalSections": 54,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 11,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "solidity",
+      "name": "Solidity",
+      "registeredLessons": 116,
+      "guidedLessons": 26,
+      "supplementaryLessons": 90,
+      "foundationLessons": 13,
+      "guidedQuizQuestions": 46,
+      "guidedWorkspaces": 26,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "solidity-manual"
+      ],
+      "originalSections": 561,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 13,
+      "foundationExamplesWithLocalEngine": 1,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "registeredLessons": 120,
+      "guidedLessons": 30,
+      "supplementaryLessons": 90,
+      "foundationLessons": 17,
+      "guidedQuizQuestions": 50,
+      "guidedWorkspaces": 30,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "swift-book"
+      ],
+      "originalSections": 643,
+      "partialManuals": [],
+      "referenceOnly": [
+        "swift-cli-tutorial",
+        "swiftui-tutorial"
+      ],
+      "sourcedProjects": 2,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 17,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "swiftui",
+      "name": "SwiftUI",
+      "registeredLessons": 112,
+      "guidedLessons": 22,
+      "supplementaryLessons": 90,
+      "foundationLessons": 9,
+      "guidedQuizQuestions": 42,
+      "guidedWorkspaces": 22,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "swiftui-manual"
+      ],
+      "originalSections": 51,
+      "partialManuals": [],
+      "referenceOnly": [
+        "swiftui-tutorial",
+        "swiftui-reference"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 9,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "dart",
+      "name": "Dart",
+      "registeredLessons": 117,
+      "guidedLessons": 27,
+      "supplementaryLessons": 90,
+      "foundationLessons": 14,
+      "guidedQuizQuestions": 47,
+      "guidedWorkspaces": 27,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "dart-language"
+      ],
+      "originalSections": 522,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 14,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "unity",
+      "name": "C# for Unity",
+      "registeredLessons": 117,
+      "guidedLessons": 27,
+      "supplementaryLessons": 90,
+      "foundationLessons": 14,
+      "guidedQuizQuestions": 47,
+      "guidedWorkspaces": 27,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "unity-official-original-ncnd",
+        "unity-tutorial-open"
+      ],
+      "originalSections": 178,
+      "partialManuals": [],
+      "referenceOnly": [
+        "unity-manual",
+        "unity-api",
+        "unity-learn-roll-a-ball"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 14,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "godot",
+      "name": "Godot",
+      "registeredLessons": 112,
+      "guidedLessons": 22,
+      "supplementaryLessons": 90,
+      "foundationLessons": 9,
+      "guidedQuizQuestions": 42,
+      "guidedWorkspaces": 22,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "godot-manual"
+      ],
+      "originalSections": 2937,
+      "partialManuals": [
+        "godot-manual"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 9,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "pygame",
+      "name": "Pygame",
+      "registeredLessons": 120,
+      "guidedLessons": 30,
+      "supplementaryLessons": 90,
+      "foundationLessons": 17,
+      "guidedQuizQuestions": 50,
+      "guidedWorkspaces": 30,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "pygame-tutorial-open"
+      ],
+      "originalSections": 193,
+      "partialManuals": [],
+      "referenceOnly": [
+        "pygame-start",
+        "pygame-reference"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 17,
+      "foundationExamplesWithLocalEngine": 4,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "gdscript",
+      "name": "GDScript",
+      "registeredLessons": 112,
+      "guidedLessons": 22,
+      "supplementaryLessons": 90,
+      "foundationLessons": 9,
+      "guidedQuizQuestions": 42,
+      "guidedWorkspaces": 22,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "godot-manual"
+      ],
+      "originalSections": 2937,
+      "partialManuals": [
+        "godot-manual"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 9,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "roblox",
+      "name": "Roblox",
+      "registeredLessons": 113,
+      "guidedLessons": 23,
+      "supplementaryLessons": 90,
+      "foundationLessons": 10,
+      "guidedQuizQuestions": 43,
+      "guidedWorkspaces": 23,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "roblox-manual",
+        "roblox-tutorial"
+      ],
+      "originalSections": 245,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 10,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "luau",
+      "name": "Luau",
+      "registeredLessons": 116,
+      "guidedLessons": 26,
+      "supplementaryLessons": 90,
+      "foundationLessons": 13,
+      "guidedQuizQuestions": 46,
+      "guidedWorkspaces": 26,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "luau-manual",
+        "roblox-manual"
+      ],
+      "originalSections": 193,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 13,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "registeredLessons": 115,
+      "guidedLessons": 25,
+      "supplementaryLessons": 90,
+      "foundationLessons": 12,
+      "guidedQuizQuestions": 45,
+      "guidedWorkspaces": 25,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "sqlite-manual"
+      ],
+      "originalSections": 2832,
+      "partialManuals": [
+        "sqlite-manual"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 12,
+      "foundationExamplesWithLocalEngine": 10,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "r",
+      "name": "R",
+      "registeredLessons": 111,
+      "guidedLessons": 21,
+      "supplementaryLessons": 90,
+      "foundationLessons": 8,
+      "guidedQuizQuestions": 41,
+      "guidedWorkspaces": 21,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "r-intro"
+      ],
+      "originalSections": 187,
+      "partialManuals": [],
+      "referenceOnly": [
+        "r-manuals"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 8,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "excel",
+      "name": "Excel",
+      "registeredLessons": 112,
+      "guidedLessons": 22,
+      "supplementaryLessons": 90,
+      "foundationLessons": 9,
+      "guidedQuizQuestions": 42,
+      "guidedWorkspaces": 22,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "excel-open-guide",
+        "excel-openstax"
+      ],
+      "originalSections": 400,
+      "partialManuals": [],
+      "referenceOnly": [
+        "excel-manual"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 9,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "machine-learning",
+      "name": "Machine Learning",
+      "registeredLessons": 116,
+      "guidedLessons": 26,
+      "supplementaryLessons": 90,
+      "foundationLessons": 13,
+      "guidedQuizQuestions": 46,
+      "guidedWorkspaces": 26,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "pytorch",
+        "sklearn"
+      ],
+      "originalSections": 2077,
+      "partialManuals": [
+        "sklearn"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 2,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 13,
+      "foundationExamplesWithLocalEngine": 6,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "ai-prompts",
+      "name": "AI Prompts",
+      "registeredLessons": 110,
+      "guidedLessons": 20,
+      "supplementaryLessons": 90,
+      "foundationLessons": 7,
+      "guidedQuizQuestions": 40,
+      "guidedWorkspaces": 20,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "openai-cookbook",
+        "openai-prompting"
+      ],
+      "originalSections": 60,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 7,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "terminal",
+      "name": "Terminal",
+      "registeredLessons": 111,
+      "guidedLessons": 21,
+      "supplementaryLessons": 90,
+      "foundationLessons": 8,
+      "guidedQuizQuestions": 41,
+      "guidedWorkspaces": 21,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "bash-manual"
+      ],
+      "originalSections": 155,
+      "partialManuals": [],
+      "referenceOnly": [
+        "swcarpentry-shell"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 8,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "registeredLessons": 113,
+      "guidedLessons": 23,
+      "supplementaryLessons": 90,
+      "foundationLessons": 10,
+      "guidedQuizQuestions": 43,
+      "guidedWorkspaces": 23,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "git-manual"
+      ],
+      "originalSections": 29305,
+      "partialManuals": [],
+      "referenceOnly": [
+        "pro-git"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 10,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "registeredLessons": 113,
+      "guidedLessons": 23,
+      "supplementaryLessons": 90,
+      "foundationLessons": 10,
+      "guidedQuizQuestions": 43,
+      "guidedWorkspaces": 23,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "docker-manual",
+        "docker-start"
+      ],
+      "originalSections": 292,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 10,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "registeredLessons": 114,
+      "guidedLessons": 24,
+      "supplementaryLessons": 90,
+      "foundationLessons": 11,
+      "guidedQuizQuestions": 44,
+      "guidedWorkspaces": 24,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "kubernetes-manual"
+      ],
+      "originalSections": 2214,
+      "partialManuals": [
+        "kubernetes-manual"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 11,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "ai-engineering",
+      "name": "AI Engineering",
+      "registeredLessons": 118,
+      "guidedLessons": 28,
+      "supplementaryLessons": 90,
+      "foundationLessons": 12,
+      "guidedQuizQuestions": 48,
+      "guidedWorkspaces": 28,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "openai-cookbook"
+      ],
+      "originalSections": 35,
+      "partialManuals": [],
+      "referenceOnly": [
+        "openai-quickstart"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 12,
+      "foundationExamplesWithLocalEngine": 9,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "angular",
+      "name": "Angular",
+      "registeredLessons": 117,
+      "guidedLessons": 27,
+      "supplementaryLessons": 90,
+      "foundationLessons": 11,
+      "guidedQuizQuestions": 47,
+      "guidedWorkspaces": 27,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "angular-homes-project",
+        "angular-manual"
+      ],
+      "originalSections": 1284,
+      "partialManuals": [
+        "angular-manual"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 11,
+      "foundationExamplesWithLocalEngine": 2,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "arduino",
+      "name": "Arduino",
+      "registeredLessons": 116,
+      "guidedLessons": 26,
+      "supplementaryLessons": 90,
+      "foundationLessons": 10,
+      "guidedQuizQuestions": 46,
+      "guidedWorkspaces": 26,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "arduino-blink-source",
+        "arduino-manual",
+        "arduino-start"
+      ],
+      "originalSections": 1771,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 10,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "aspnet-core",
+      "name": "ASP.NET Core",
+      "registeredLessons": 115,
+      "guidedLessons": 25,
+      "supplementaryLessons": 90,
+      "foundationLessons": 9,
+      "guidedQuizQuestions": 45,
+      "guidedWorkspaces": 25,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "aspnet-manual",
+        "aspnet-start"
+      ],
+      "originalSections": 645,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 9,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "registeredLessons": 118,
+      "guidedLessons": 28,
+      "supplementaryLessons": 90,
+      "foundationLessons": 12,
+      "guidedQuizQuestions": 48,
+      "guidedWorkspaces": 28,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "chemistry-book"
+      ],
+      "originalSections": 2064,
+      "partialManuals": [],
+      "referenceOnly": [
+        "rsc-chemistry-experiments"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 12,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "cobol",
+      "name": "COBOL Programming",
+      "registeredLessons": 119,
+      "guidedLessons": 29,
+      "supplementaryLessons": 90,
+      "foundationLessons": 13,
+      "guidedQuizQuestions": 49,
+      "guidedWorkspaces": 29,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "gnucobol-manual"
+      ],
+      "originalSections": 115,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 13,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity",
+      "registeredLessons": 115,
+      "guidedLessons": 25,
+      "supplementaryLessons": 90,
+      "foundationLessons": 9,
+      "guidedQuizQuestions": 45,
+      "guidedWorkspaces": 25,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "owasp-web"
+      ],
+      "originalSections": 1599,
+      "partialManuals": [],
+      "referenceOnly": [
+        "nist-csf",
+        "owasp-juice-shop-guide"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 9,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "django",
+      "name": "Django",
+      "registeredLessons": 133,
+      "guidedLessons": 43,
+      "supplementaryLessons": 90,
+      "foundationLessons": 27,
+      "guidedQuizQuestions": 63,
+      "guidedWorkspaces": 43,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "django-manual"
+      ],
+      "originalSections": 4522,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 27,
+      "foundationExamplesWithLocalEngine": 7,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter",
+      "registeredLessons": 119,
+      "guidedLessons": 29,
+      "supplementaryLessons": 90,
+      "foundationLessons": 13,
+      "guidedQuizQuestions": 49,
+      "guidedWorkspaces": 29,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "flutter-manual"
+      ],
+      "originalSections": 1112,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 13,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "registeredLessons": 116,
+      "guidedLessons": 26,
+      "supplementaryLessons": 90,
+      "foundationLessons": 10,
+      "guidedQuizQuestions": 46,
+      "guidedWorkspaces": 26,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "nodejs-manual"
+      ],
+      "originalSections": 5164,
+      "partialManuals": [
+        "nodejs-manual"
+      ],
+      "referenceOnly": [
+        "nodejs-start"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 10,
+      "foundationExamplesWithLocalEngine": 2,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "physics",
+      "name": "Physics",
+      "registeredLessons": 120,
+      "guidedLessons": 30,
+      "supplementaryLessons": 90,
+      "foundationLessons": 14,
+      "guidedQuizQuestions": 50,
+      "guidedWorkspaces": 30,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "physics-book"
+      ],
+      "originalSections": 1684,
+      "partialManuals": [],
+      "referenceOnly": [
+        "openstax-physics-lab"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 14,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "plc",
+      "name": "PLC Programming",
+      "registeredLessons": 114,
+      "guidedLessons": 24,
+      "supplementaryLessons": 90,
+      "foundationLessons": 8,
+      "guidedQuizQuestions": 44,
+      "guidedWorkspaces": 24,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "plc-manual"
+      ],
+      "originalSections": 113,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 8,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "registeredLessons": 119,
+      "guidedLessons": 29,
+      "supplementaryLessons": 90,
+      "foundationLessons": 13,
+      "guidedQuizQuestions": 49,
+      "guidedWorkspaces": 29,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "postgresql-manual"
+      ],
+      "originalSections": 7188,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 13,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "power-bi",
+      "name": "Power BI",
+      "registeredLessons": 116,
+      "guidedLessons": 26,
+      "supplementaryLessons": 90,
+      "foundationLessons": 10,
+      "guidedQuizQuestions": 46,
+      "guidedWorkspaces": 26,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "powerbi-manual",
+        "powerbi-start"
+      ],
+      "originalSections": 287,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 10,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell",
+      "registeredLessons": 117,
+      "guidedLessons": 27,
+      "supplementaryLessons": 90,
+      "foundationLessons": 11,
+      "guidedQuizQuestions": 47,
+      "guidedWorkspaces": 27,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "powershell-manual"
+      ],
+      "originalSections": 5095,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 11,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "pyspark",
+      "name": "PySpark",
+      "registeredLessons": 120,
+      "guidedLessons": 30,
+      "supplementaryLessons": 90,
+      "foundationLessons": 14,
+      "guidedQuizQuestions": 50,
+      "guidedWorkspaces": 30,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "pyspark-manual"
+      ],
+      "originalSections": 612,
+      "partialManuals": [
+        "pyspark-manual"
+      ],
+      "referenceOnly": [],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 14,
+      "foundationExamplesWithLocalEngine": 3,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established",
+        "partial_manuals"
+      ]
+    },
+    {
+      "id": "tailwindcss",
+      "name": "Tailwind CSS",
+      "registeredLessons": 114,
+      "guidedLessons": 24,
+      "supplementaryLessons": 90,
+      "foundationLessons": 8,
+      "guidedQuizQuestions": 44,
+      "guidedWorkspaces": 24,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "flowbite-tailwind"
+      ],
+      "originalSections": 115,
+      "partialManuals": [],
+      "referenceOnly": [
+        "tailwind-manual",
+        "tailwind-workcation-v1"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 8,
+      "foundationExamplesWithLocalEngine": 0,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    },
+    {
+      "id": "vue",
+      "name": "Vue",
+      "registeredLessons": 115,
+      "guidedLessons": 25,
+      "supplementaryLessons": 90,
+      "foundationLessons": 9,
+      "guidedQuizQuestions": 45,
+      "guidedWorkspaces": 25,
+      "guidedWorkshopContracts": 0,
+      "offlineManuals": [
+        "vue-manual"
+      ],
+      "originalSections": 950,
+      "partialManuals": [],
+      "referenceOnly": [
+        "vue-tutorial"
+      ],
+      "sourcedProjects": 1,
+      "projectAvailabilityWarnings": [],
+      "foundationsWithoutDeclaredReference": [],
+      "foundationExamples": 9,
+      "foundationExamplesWithLocalEngine": 1,
+      "executionVerification": "not_assessed_by_this_report",
+      "referenceSupportReview": "not_assessed_by_this_report",
+      "pedagogicalReview": "not_established_by_this_report",
+      "completionStatus": "not_established",
+      "openItems": [
+        "complete_curriculum_review_not_established",
+        "independent_project_assessment_not_established"
+      ]
+    }
+  ],
+  "totals": {
+    "courses": 56,
+    "coursesWithOfflineManual": 56,
+    "uniqueOfflineManuals": 75,
+    "originalSections": 261733,
+    "guidedLessons": 2048,
+    "supplementaryLessons": 4500,
+    "foundationLessons": 715,
+    "sourcedProjects": 64,
+    "coursesWhoseCompletionIsEstablished": 0
+  },
+  "inputHashes": {
+    "app/lib/data/assessment.dart": "82e03bcbf6e67a134093bff1cc3238a3bc8669edd692b6176445c92df30d8fda",
+    "app/lib/data/beginner_courses.dart": "83a22d783996ac9364faee09ca2b039abf9e2e2379399cdfe0e44e14350b1b51",
+    "app/lib/data/browser_curriculum.dart": "b00f545686562230ef7c5ceb62b34b22519e6fdfe73be73c822293c64150e3e0",
+    "app/lib/data/catalog.dart": "d9f4290e9d2e166b477432d9742d4461dd5f0ac0f95475fbd1667808742e7e2a",
+    "app/lib/data/course_foundations.dart": "bb4996a73d1b5f3f452d4acc38d84cc2baf16fd332aa7ac66e9e9337cc269e1c",
+    "app/lib/data/curricula/css_workshops.dart": "dbd55f5aea24595d06c12a1fd068e6450abf4ca7ae3a473734de7d711162ac63",
+    "app/lib/data/curricula/html_workshops.dart": "2eb587fd1ca89619c946ae4960c6dfed89021ff923b9e37d1d9874acbe9536d0",
+    "app/lib/data/curricula/javascript.dart": "6d08fbc1a6720027984526422e6dc14365ceae1ef4e1eea118cfdfebf90e65cd",
+    "app/lib/data/curricula/professional_data.dart": "595a839bed547ce21be741ad7379ea6a8768e0ca412b0bae99050db70f11e9fc",
+    "app/lib/data/curricula/professional_languages.dart": "03514ea24f7cf2d74b869342f70ac167e8777b5a281f3b74aa4977d09da2b775",
+    "app/lib/data/curricula/professional_mobile.dart": "ef596e601c837589f9bda7e12d5c4880438f9725575ce8eae2620bcc33cfc74d",
+    "app/lib/data/curricula/professional_operations.dart": "f23ded02c9edae1abbb0c50640fcf56ecd841cb68e8447b79bc8030572ae5dd4",
+    "app/lib/data/curricula/professional_sciences.dart": "990e771f9a7dcfd8a10e6334d4b56aba22a09f4edb4d8599e3bf0e2dbcceea84",
+    "app/lib/data/curricula/professional_systems.dart": "fc5b3e40097bc878b232c823e51436af8c2fddf95d5327e1d07df9c156ac3b85",
+    "app/lib/data/curricula/professional_web.dart": "0bcaa2c5fdb465d084f16b5aa2a6ca7b0ec0086eb84d207a5d53fd6a47e98b83",
+    "app/lib/data/curricula/python.dart": "2120d35084a62bc7a3c53c1560408c10b651eed1195b1d9de6d4eec636f25530",
+    "app/lib/data/curricula/react_workshops.dart": "05604282bdf362b42f73aa1c312c642dd4f1fac64836f01fa7c5d6864fe2e805",
+    "app/lib/data/curricula/typescript.dart": "ead12880bd8cb024c4e752fa5ce3e3194b454ffd8822d735e2f794bd23622d5a",
+    "app/lib/data/curriculum.dart": "3af8120a0a0e6dd865e2d1368c43bd9728215d472873bc9fe41a58e2af2180dd",
+    "app/lib/data/discovery_lessons.dart": "570aef0785884251c19acf13dbb256c1200ea1f9a64f217ac15bc6488522e4de",
+    "app/lib/data/documentary.dart": "fe7e4efbbc81dc731d4e3cc5ca8f7de15e3be1320c7f9d7cae5258807197ecd2",
+    "app/lib/data/domain_acceptance.dart": "f7e06a9effac897e7cf87b4a1d6b09afd689496affa11a540dea66cf97b4864c",
+    "app/lib/data/example_environment.dart": "19171f3596b80eac48e09032bd23533c85f95ce76a3629597d920cc3ebc6270c",
+    "app/lib/data/font_licenses.dart": "2bf80dce6229b956e831d1391f368969f142203720796cd37913cbba263fb450",
+    "app/lib/data/foundation_courses.dart": "c1d42fd2c084c6beee3d94a8856b9cc2dbc9f54f3536b7345d9a8c242dfc2c38",
+    "app/lib/data/foundation_references.dart": "c4acc800709d74e033b6bcb20ea9038fe023772aa586fb767174f9a3e9d5b81a",
+    "app/lib/data/foundations_applied.dart": "d0fe3ae09baeb45420d214a9ee6a2226c62a067ede89151dbd2194ba96f4792c",
+    "app/lib/data/foundations_frameworks.dart": "8f9daa560e7576648963573f2f689132adc6e4f792aa09cc65052802224794a4",
+    "app/lib/data/foundations_language_extensions_systems.dart": "218432d154ec53484fa6d9dc4510df4c70ea843f0204aca595745bf796456788",
+    "app/lib/data/foundations_languages.dart": "28710348b56eb9c05c23743c048870e753c842e2744cd0439babca01cffb9ebf",
+    "app/lib/data/inert_preview.dart": "257d0436eb536a82de7c7d7411448f82166f8ae1b7dfa3f2d2e6664051509a61",
+    "app/lib/data/language_practice.dart": "a00c91aee72b734a417c4139c0f71f0a994666407713d7b9aa41c9f4f65f242c",
+    "app/lib/data/learning_paths.dart": "1405ecdf87d6a67b764880bf3d855e4e71b7e3df76a5b0ce3f8c60c29db7dc6b",
+    "app/lib/data/learning_route.dart": "392ebcb3f4e36f7d9bd33bfe6afc2598274b38def0f260c578fbb190cdf0771e",
+    "app/lib/data/manual_project_preparation.dart": "52219de922ab837e853040e387accc526cc614f21e9b5ab9178795e297a41b95",
+    "app/lib/data/manuals.dart": "30ac4530eeadb99c2069a2d7e9edf532c7943be8a2a14729546e51028796ec58",
+    "app/lib/data/professional_curriculum.dart": "0c895c03217ad0c87c06a76c9ddea618464225a4848ce8a400d0c70589e259ca",
+    "app/lib/data/progress.dart": "f4e39b84cc3d284630f5b51c2302bd745c8bce9a31bfa3b09db188644eb25e6c",
+    "app/lib/data/supplied_documents.dart": "61b2873befc90d26aa996045f202cf502205d391aa806e26f121130e2327ca75",
+    "app/lib/platform/code_runner_types.dart": "91dcef087223115f5ffc80e622dc78adf2e55ec46307d4cdaa0f3bd3b4cabf75",
+    "app/pubspec.lock": "2dd14cff3c3db031d31ffaeb7ad1920a6b936167e45ac2e1dc5e655150081df9",
+    "app/tool/export_course_completion.dart": "49173537cab752684a4b501d503a4e47e97366a639263b6fac3daf288545792f",
+    "app/assets/manuals/index.json": "b4c5aa1da398b6e1823dfb7239c2a67834593a13cc6a1bbb218e29dd5202b4e2",
+    "docs/manuals/sources.json": "9cf8e56e2b9a4a92d4718c84422be81c327081f5ca480f6dd73392addac2e4e3"
+  },
+  "compiledExportSha256": "1efe881759ffc3ba74f1ef3dfe444df5ad8996abb82a5e886efdfaaab760b0f7"
+}

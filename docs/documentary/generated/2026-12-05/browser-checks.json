@@ -1,0 +1,2809 @@
+{
+  "browser": "C:\\Users\\Eudes Johnson\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1255\\chrome-headless-shell-win64\\chrome-headless-shell.exe",
+  "react": "18.3.1",
+  "references": 300,
+  "checks": 400,
+  "failed": 0,
+  "results": [
+    {
+      "id": "html-pro-1-1",
+      "strict": false,
+      "expected": "fr",
+      "actual": "fr",
+      "passed": true
+    },
+    {
+      "id": "html-pro-1-2",
+      "strict": false,
+      "expected": "fr",
+      "actual": "fr",
+      "passed": true
+    },
+    {
+      "id": "html-pro-1-3",
+      "strict": false,
+      "expected": "Programme — Atelier web",
+      "actual": "Programme — Atelier web",
+      "passed": true
+    },
+    {
+      "id": "html-pro-1-4",
+      "strict": false,
+      "expected": "utf-8",
+      "actual": "utf-8",
+      "passed": true
+    },
+    {
+      "id": "html-pro-1-5",
+      "strict": false,
+      "expected": "width=device-width, initial-scale=1",
+      "actual": "width=device-width, initial-scale=1",
+      "passed": true
+    },
+    {
+      "id": "html-pro-1-6",
+      "strict": false,
+      "expected": "Horaires et inscriptions aux ateliers web.",
+      "actual": "Horaires et inscriptions aux ateliers web.",
+      "passed": true
+    },
+    {
+      "id": "html-pro-1-7",
+      "strict": false,
+      "expected": "/assets/site.css",
+      "actual": "/assets/site.css",
+      "passed": true
+    },
+    {
+      "id": "html-pro-1-8",
+      "strict": false,
+      "expected": "image/svg+xml",
+      "actual": "image/svg+xml",
+      "passed": true
+    },
+    {
+      "id": "html-pro-1-9",
+      "strict": false,
+      "expected": "https://example.org/cours/html",
+      "actual": "https://example.org/cours/html",
+      "passed": true
+    },
+    {
+      "id": "html-pro-1-10",
+      "strict": false,
+      "expected": "Welcome",
+      "actual": "Welcome",
+      "passed": true
+    },
+    {
+      "id": "html-pro-2-1",
+      "strict": false,
+      "expected": "Préparation",
+      "actual": "Préparation",
+      "passed": true
+    },
+    {
+      "id": "html-pro-2-2",
+      "strict": false,
+      "expected": "Ouvre ensuite le navigateur.",
+      "actual": "Ouvre ensuite le navigateur.",
+      "passed": true
+    },
+    {
+      "id": "html-pro-2-3",
+      "strict": false,
+      "expected": "Attention",
+      "actual": "Attention",
+      "passed": true
+    },
+    {
+      "id": "html-pro-2-4",
+      "strict": false,
+      "expected": "3",
+      "actual": "3",
+      "passed": true
+    },
+    {
+      "id": "html-pro-2-5",
+      "strict": false,
+      "expected": "Souris",
+      "actual": "Souris",
+      "passed": true
+    },
+    {
+      "id": "html-pro-2-6",
+      "strict": false,
+      "expected": "Arbre du document",
+      "actual": "Arbre du document",
+      "passed": true
+    },
+    {
+      "id": "html-pro-2-7",
+      "strict": false,
+      "expected": "https://example.org/source",
+      "actual": "https://example.org/source",
+      "passed": true
+    },
+    {
+      "id": "html-pro-2-8",
+      "strict": false,
+      "expected": "<h1>Titre</h1>",
+      "actual": "<h1>Titre</h1>",
+      "passed": true
+    },
+    {
+      "id": "html-pro-2-9",
+      "strict": false,
+      "expected": "Document Object Model",
+      "actual": "Document Object Model",
+      "passed": true
+    },
+    {
+      "id": "html-pro-2-10",
+      "strict": false,
+      "expected": "2026-12-05",
+      "actual": "2026-12-05",
+      "passed": true
+    },
+    {
+      "id": "html-pro-3-1",
+      "strict": false,
+      "expected": "Consulter le programme",
+      "actual": "Consulter le programme",
+      "passed": true
+    },
+    {
+      "id": "html-pro-3-2",
+      "strict": false,
+      "expected": "#programme",
+      "actual": "#programme",
+      "passed": true
+    },
+    {
+      "id": "html-pro-3-3",
+      "strict": false,
+      "expected": "-1",
+      "actual": "-1",
+      "passed": true
+    },
+    {
+      "id": "html-pro-3-4",
+      "strict": false,
+      "expected": "page",
+      "actual": "page",
+      "passed": true
+    },
+    {
+      "id": "html-pro-3-5",
+      "strict": false,
+      "expected": "Dans cette page",
+      "actual": "Dans cette page",
+      "passed": true
+    },
+    {
+      "id": "html-pro-3-6",
+      "strict": false,
+      "expected": "noopener",
+      "actual": "noopener",
+      "passed": true
+    },
+    {
+      "id": "html-pro-3-7",
+      "strict": false,
+      "expected": "programme-ateliers.pdf",
+      "actual": "programme-ateliers.pdf",
+      "passed": true
+    },
+    {
+      "id": "html-pro-3-8",
+      "strict": false,
+      "expected": "mailto:contact@example.org?subject=Atelier%20web",
+      "actual": "mailto:contact@example.org?subject=Atelier%20web",
+      "passed": true
+    },
+    {
+      "id": "html-pro-3-9",
+      "strict": false,
+      "expected": "button",
+      "actual": "button",
+      "passed": true
+    },
+    {
+      "id": "html-pro-3-10",
+      "strict": false,
+      "expected": "en",
+      "actual": "en",
+      "passed": true
+    },
+    {
+      "id": "html-pro-4-1",
+      "strict": false,
+      "expected": "Deux personnes construisent un circuit",
+      "actual": "Deux personnes construisent un circuit",
+      "passed": true
+    },
+    {
+      "id": "html-pro-4-2",
+      "strict": false,
+      "expected": "",
+      "actual": "",
+      "passed": true
+    },
+    {
+      "id": "html-pro-4-3",
+      "strict": false,
+      "expected": "800",
+      "actual": "800",
+      "passed": true
+    },
+    {
+      "id": "html-pro-4-4",
+      "strict": false,
+      "expected": "Plan des ateliers",
+      "actual": "Plan des ateliers",
+      "passed": true
+    },
+    {
+      "id": "html-pro-4-5",
+      "strict": false,
+      "expected": "photo-400.jpg 400w, photo-800.jpg 800w",
+      "actual": "photo-400.jpg 400w, photo-800.jpg 800w",
+      "passed": true
+    },
+    {
+      "id": "html-pro-4-6",
+      "strict": false,
+      "expected": "(max-width: 600px)",
+      "actual": "(max-width: 600px)",
+      "passed": true
+    },
+    {
+      "id": "html-pro-4-7",
+      "strict": false,
+      "expected": "lazy",
+      "actual": "lazy",
+      "passed": true
+    },
+    {
+      "id": "html-pro-4-8",
+      "strict": false,
+      "expected": "metadata",
+      "actual": "metadata",
+      "passed": true
+    },
+    {
+      "id": "html-pro-4-9",
+      "strict": false,
+      "expected": "captions",
+      "actual": "captions",
+      "passed": true
+    },
+    {
+      "id": "html-pro-4-10",
+      "strict": false,
+      "expected": "graph-titre",
+      "actual": "graph-titre",
+      "passed": true
+    },
+    {
+      "id": "html-pro-5-1",
+      "strict": false,
+      "expected": "Programme",
+      "actual": "Programme",
+      "passed": true
+    },
+    {
+      "id": "html-pro-5-2",
+      "strict": false,
+      "expected": "titre-projet",
+      "actual": "titre-projet",
+      "passed": true
+    },
+    {
+      "id": "html-pro-5-3",
+      "strict": false,
+      "expected": "tarifs",
+      "actual": "tarifs",
+      "passed": true
+    },
+    {
+      "id": "html-pro-5-4",
+      "strict": false,
+      "expected": "Ressources",
+      "actual": "Ressources",
+      "passed": true
+    },
+    {
+      "id": "html-pro-5-5",
+      "strict": false,
+      "expected": "Auteur : Ada",
+      "actual": "Auteur : Ada",
+      "passed": true
+    },
+    {
+      "id": "html-pro-5-6",
+      "strict": false,
+      "expected": "",
+      "actual": "",
+      "passed": true
+    },
+    {
+      "id": "html-pro-5-7",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "html-pro-5-8",
+      "strict": false,
+      "expected": "titre-dialogue",
+      "actual": "titre-dialogue",
+      "passed": true
+    },
+    {
+      "id": "html-pro-5-9",
+      "strict": false,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "html-pro-5-10",
+      "strict": false,
+      "expected": "3",
+      "actual": "3",
+      "passed": true
+    },
+    {
+      "id": "html-pro-6-1",
+      "strict": false,
+      "expected": "nom",
+      "actual": "nom",
+      "passed": true
+    },
+    {
+      "id": "html-pro-6-2",
+      "strict": false,
+      "expected": "ville",
+      "actual": "ville",
+      "passed": true
+    },
+    {
+      "id": "html-pro-6-3",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "html-pro-6-4",
+      "strict": false,
+      "expected": "oui",
+      "actual": "oui",
+      "passed": true
+    },
+    {
+      "id": "html-pro-6-5",
+      "strict": false,
+      "expected": "avance",
+      "actual": "avance",
+      "passed": true
+    },
+    {
+      "id": "html-pro-6-6",
+      "strict": false,
+      "expected": "Mon projet",
+      "actual": "Mon projet",
+      "passed": true
+    },
+    {
+      "id": "html-pro-6-7",
+      "strict": false,
+      "expected": "email",
+      "actual": "email",
+      "passed": true
+    },
+    {
+      "id": "html-pro-6-8",
+      "strict": false,
+      "expected": "aide-code",
+      "actual": "aide-code",
+      "passed": true
+    },
+    {
+      "id": "html-pro-6-9",
+      "strict": false,
+      "expected": "image/png,image/jpeg",
+      "actual": "image/png,image/jpeg",
+      "passed": true
+    },
+    {
+      "id": "html-pro-6-10",
+      "strict": false,
+      "expected": "post",
+      "actual": "post",
+      "passed": true
+    },
+    {
+      "id": "html-pro-7-1",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "html-pro-7-2",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "html-pro-7-3",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "html-pro-7-4",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "html-pro-7-5",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "html-pro-7-6",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "html-pro-7-7",
+      "strict": false,
+      "expected": "commande",
+      "actual": "commande",
+      "passed": true
+    },
+    {
+      "id": "html-pro-7-8",
+      "strict": false,
+      "expected": "multipart/form-data",
+      "actual": "multipart/form-data",
+      "passed": true
+    },
+    {
+      "id": "html-pro-7-9",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "html-pro-7-10",
+      "strict": false,
+      "expected": "action",
+      "actual": "action",
+      "passed": true
+    },
+    {
+      "id": "html-pro-8-1",
+      "strict": false,
+      "expected": "Places disponibles",
+      "actual": "Places disponibles",
+      "passed": true
+    },
+    {
+      "id": "html-pro-8-2",
+      "strict": false,
+      "expected": "col",
+      "actual": "col",
+      "passed": true
+    },
+    {
+      "id": "html-pro-8-3",
+      "strict": false,
+      "expected": "Mobile",
+      "actual": "Mobile",
+      "passed": true
+    },
+    {
+      "id": "html-pro-8-4",
+      "strict": false,
+      "expected": "12",
+      "actual": "12",
+      "passed": true
+    },
+    {
+      "id": "html-pro-8-5",
+      "strict": false,
+      "expected": "2",
+      "actual": "2",
+      "passed": true
+    },
+    {
+      "id": "html-pro-8-6",
+      "strict": false,
+      "expected": "2",
+      "actual": "2",
+      "passed": true
+    },
+    {
+      "id": "html-pro-8-7",
+      "strict": false,
+      "expected": "web prix",
+      "actual": "web prix",
+      "passed": true
+    },
+    {
+      "id": "html-pro-8-8",
+      "strict": false,
+      "expected": "atelier-web-42",
+      "actual": "atelier-web-42",
+      "passed": true
+    },
+    {
+      "id": "html-pro-8-9",
+      "strict": false,
+      "expected": "65",
+      "actual": "65",
+      "passed": true
+    },
+    {
+      "id": "html-pro-8-10",
+      "strict": false,
+      "expected": "a",
+      "actual": "a",
+      "passed": true
+    },
+    {
+      "id": "html-pro-9-1",
+      "strict": false,
+      "expected": "",
+      "actual": "",
+      "passed": true
+    },
+    {
+      "id": "html-pro-9-2",
+      "strict": false,
+      "expected": "module",
+      "actual": "module",
+      "passed": true
+    },
+    {
+      "id": "html-pro-9-3",
+      "strict": false,
+      "expected": "",
+      "actual": "",
+      "passed": true
+    },
+    {
+      "id": "html-pro-9-4",
+      "strict": false,
+      "expected": "<script> & texte",
+      "actual": "<script> & texte",
+      "passed": true
+    },
+    {
+      "id": "html-pro-9-5",
+      "strict": false,
+      "expected": "/liste",
+      "actual": "/liste",
+      "passed": true
+    },
+    {
+      "id": "html-pro-9-6",
+      "strict": false,
+      "expected": "",
+      "actual": "",
+      "passed": true
+    },
+    {
+      "id": "html-pro-9-7",
+      "strict": false,
+      "expected": "no-referrer",
+      "actual": "no-referrer",
+      "passed": true
+    },
+    {
+      "id": "html-pro-9-8",
+      "strict": false,
+      "expected": "anonymous",
+      "actual": "anonymous",
+      "passed": true
+    },
+    {
+      "id": "html-pro-9-9",
+      "strict": false,
+      "expected": "Content-Security-Policy",
+      "actual": "Content-Security-Policy",
+      "passed": true
+    },
+    {
+      "id": "html-pro-9-10",
+      "strict": false,
+      "expected": "image",
+      "actual": "image",
+      "passed": true
+    },
+    {
+      "id": "html-pro-10-1",
+      "strict": false,
+      "expected": "Résultat",
+      "actual": "Résultat",
+      "passed": true
+    },
+    {
+      "id": "html-pro-10-2",
+      "strict": false,
+      "expected": "invite-email",
+      "actual": "invite-email",
+      "passed": true
+    },
+    {
+      "id": "html-pro-10-3",
+      "strict": false,
+      "expected": "Cours",
+      "actual": "Cours",
+      "passed": true
+    },
+    {
+      "id": "html-pro-10-4",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "html-pro-10-5",
+      "strict": false,
+      "expected": "Trois ateliers trouvés",
+      "actual": "Trois ateliers trouvés",
+      "passed": true
+    },
+    {
+      "id": "html-pro-10-6",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "html-pro-10-7",
+      "strict": false,
+      "expected": "auto",
+      "actual": "auto",
+      "passed": true
+    },
+    {
+      "id": "html-pro-10-8",
+      "strict": false,
+      "expected": "42",
+      "actual": "42",
+      "passed": true
+    },
+    {
+      "id": "html-pro-10-9",
+      "strict": false,
+      "expected": "email",
+      "actual": "email",
+      "passed": true
+    },
+    {
+      "id": "html-pro-10-10",
+      "strict": false,
+      "expected": "Atelier final",
+      "actual": "Atelier final",
+      "passed": true
+    },
+    {
+      "id": "css-pro-1-1",
+      "strict": false,
+      "expected": "rgb(20, 40, 60)",
+      "actual": "rgb(20, 40, 60)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-1-2",
+      "strict": false,
+      "expected": "12px",
+      "actual": "12px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-1-3",
+      "strict": false,
+      "expected": "8px",
+      "actual": "8px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-1-4",
+      "strict": false,
+      "expected": "9px",
+      "actual": "9px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-1-5",
+      "strict": false,
+      "expected": "0.8",
+      "actual": "0.8",
+      "passed": true
+    },
+    {
+      "id": "css-pro-1-6",
+      "strict": false,
+      "expected": "rgb(0, 0, 255)",
+      "actual": "rgb(0, 0, 255)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-1-7",
+      "strict": false,
+      "expected": "rgb(0, 128, 0)",
+      "actual": "rgb(0, 128, 0)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-1-8",
+      "strict": false,
+      "expected": "rgb(30, 60, 90)",
+      "actual": "rgb(30, 60, 90)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-1-9",
+      "strict": false,
+      "expected": "rgb(0, 0, 255)",
+      "actual": "rgb(0, 0, 255)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-1-10",
+      "strict": false,
+      "expected": "3px",
+      "actual": "3px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-2-1",
+      "strict": false,
+      "expected": "200px",
+      "actual": "200px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-2-2",
+      "strict": false,
+      "expected": "content-box",
+      "actual": "content-box",
+      "passed": true
+    },
+    {
+      "id": "css-pro-2-3",
+      "strict": false,
+      "expected": "16px",
+      "actual": "16px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-2-4",
+      "strict": false,
+      "expected": "flow-root",
+      "actual": "flow-root",
+      "passed": true
+    },
+    {
+      "id": "css-pro-2-5",
+      "strict": false,
+      "expected": "320px",
+      "actual": "320px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-2-6",
+      "strict": false,
+      "expected": "100px",
+      "actual": "100px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-2-7",
+      "strict": false,
+      "expected": "auto",
+      "actual": "auto",
+      "passed": true
+    },
+    {
+      "id": "css-pro-2-8",
+      "strict": false,
+      "expected": "anywhere",
+      "actual": "anywhere",
+      "passed": true
+    },
+    {
+      "id": "css-pro-2-9",
+      "strict": false,
+      "expected": "100px",
+      "actual": "100px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-2-10",
+      "strict": false,
+      "expected": "cover",
+      "actual": "cover",
+      "passed": true
+    },
+    {
+      "id": "css-pro-3-1",
+      "strict": false,
+      "expected": "sans-serif",
+      "actual": "sans-serif",
+      "passed": true
+    },
+    {
+      "id": "css-pro-3-2",
+      "strict": false,
+      "expected": "24px",
+      "actual": "24px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-3-3",
+      "strict": false,
+      "expected": "30px",
+      "actual": "30px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-3-4",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "css-pro-3-5",
+      "strict": false,
+      "expected": "32px",
+      "actual": "32px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-3-6",
+      "strict": false,
+      "expected": "700",
+      "actual": "700",
+      "passed": true
+    },
+    {
+      "id": "css-pro-3-7",
+      "strict": false,
+      "expected": "underline",
+      "actual": "underline",
+      "passed": true
+    },
+    {
+      "id": "css-pro-3-8",
+      "strict": false,
+      "expected": "rgba(20, 40, 60, 0.8)",
+      "actual": "rgba(20, 40, 60, 0.8)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-3-9",
+      "strict": false,
+      "expected": "rgb(240, 245, 250)",
+      "actual": "rgb(240, 245, 250)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-3-10",
+      "strict": false,
+      "expected": "pre-wrap",
+      "actual": "pre-wrap",
+      "passed": true
+    },
+    {
+      "id": "css-pro-4-1",
+      "strict": false,
+      "expected": "flex",
+      "actual": "flex",
+      "passed": true
+    },
+    {
+      "id": "css-pro-4-2",
+      "strict": false,
+      "expected": "column",
+      "actual": "column",
+      "passed": true
+    },
+    {
+      "id": "css-pro-4-3",
+      "strict": false,
+      "expected": "wrap",
+      "actual": "wrap",
+      "passed": true
+    },
+    {
+      "id": "css-pro-4-4",
+      "strict": false,
+      "expected": "space-between",
+      "actual": "space-between",
+      "passed": true
+    },
+    {
+      "id": "css-pro-4-5",
+      "strict": false,
+      "expected": "center",
+      "actual": "center",
+      "passed": true
+    },
+    {
+      "id": "css-pro-4-6",
+      "strict": false,
+      "expected": "12px",
+      "actual": "12px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-4-7",
+      "strict": false,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "css-pro-4-8",
+      "strict": false,
+      "expected": "200px",
+      "actual": "200px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-4-9",
+      "strict": false,
+      "expected": "0px",
+      "actual": "0px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-4-10",
+      "strict": false,
+      "expected": "center",
+      "actual": "center",
+      "passed": true
+    },
+    {
+      "id": "css-pro-5-1",
+      "strict": false,
+      "expected": "100px 200px",
+      "actual": "100px 200px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-5-2",
+      "strict": false,
+      "expected": "200px 400px",
+      "actual": "200px 400px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-5-3",
+      "strict": false,
+      "expected": "200px 200px",
+      "actual": "200px 200px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-5-4",
+      "strict": false,
+      "expected": "100px 100px 100px",
+      "actual": "100px 100px 100px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-5-5",
+      "strict": false,
+      "expected": "span 2",
+      "actual": "span 2",
+      "passed": true
+    },
+    {
+      "id": "css-pro-5-6",
+      "strict": false,
+      "expected": "contenu",
+      "actual": "contenu",
+      "passed": true
+    },
+    {
+      "id": "css-pro-5-7",
+      "strict": false,
+      "expected": "minmax(80px, auto)",
+      "actual": "minmax(80px, auto)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-5-8",
+      "strict": false,
+      "expected": "200px 200px",
+      "actual": "200px 200px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-5-9",
+      "strict": false,
+      "expected": "center",
+      "actual": "center",
+      "passed": true
+    },
+    {
+      "id": "css-pro-5-10",
+      "strict": false,
+      "expected": "grid",
+      "actual": "grid",
+      "passed": true
+    },
+    {
+      "id": "css-pro-6-1",
+      "strict": false,
+      "expected": "8px",
+      "actual": "8px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-6-2",
+      "strict": false,
+      "expected": "24px",
+      "actual": "24px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-6-3",
+      "strict": false,
+      "expected": "inline-size",
+      "actual": "inline-size",
+      "passed": true
+    },
+    {
+      "id": "css-pro-6-4",
+      "strict": false,
+      "expected": "20px",
+      "actual": "20px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-6-5",
+      "strict": false,
+      "expected": "catalogue",
+      "actual": "catalogue",
+      "passed": true
+    },
+    {
+      "id": "css-pro-6-6",
+      "strict": false,
+      "expected": "18px",
+      "actual": "18px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-6-7",
+      "strict": false,
+      "expected": "240px",
+      "actual": "240px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-6-8",
+      "strict": false,
+      "expected": "rgb(0, 0, 128)",
+      "actual": "rgb(0, 0, 128)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-6-9",
+      "strict": false,
+      "expected": "grid",
+      "actual": "grid",
+      "passed": true
+    },
+    {
+      "id": "css-pro-6-10",
+      "strict": false,
+      "expected": "400px",
+      "actual": "400px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-7-1",
+      "strict": false,
+      "expected": "relative",
+      "actual": "relative",
+      "passed": true
+    },
+    {
+      "id": "css-pro-7-2",
+      "strict": false,
+      "expected": "12px",
+      "actual": "12px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-7-3",
+      "strict": false,
+      "expected": "fixed",
+      "actual": "fixed",
+      "passed": true
+    },
+    {
+      "id": "css-pro-7-4",
+      "strict": false,
+      "expected": "0px",
+      "actual": "0px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-7-5",
+      "strict": false,
+      "expected": "5",
+      "actual": "5",
+      "passed": true
+    },
+    {
+      "id": "css-pro-7-6",
+      "strict": false,
+      "expected": "isolate",
+      "actual": "isolate",
+      "passed": true
+    },
+    {
+      "id": "css-pro-7-7",
+      "strict": false,
+      "expected": "matrix(1, 0, 0, 1, 10, 0)",
+      "actual": "matrix(1, 0, 0, 1, 10, 0)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-7-8",
+      "strict": false,
+      "expected": "0px 0px",
+      "actual": "0px 0px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-7-9",
+      "strict": false,
+      "expected": "\"★\"",
+      "actual": "\"★\"",
+      "passed": true
+    },
+    {
+      "id": "css-pro-7-10",
+      "strict": false,
+      "expected": "64px",
+      "actual": "64px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-8-1",
+      "strict": false,
+      "expected": "3px",
+      "actual": "3px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-8-2",
+      "strict": false,
+      "expected": "4px",
+      "actual": "4px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-8-3",
+      "strict": false,
+      "expected": "rgb(255, 0, 0)",
+      "actual": "rgb(255, 0, 0)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-8-4",
+      "strict": false,
+      "expected": "0.6",
+      "actual": "0.6",
+      "passed": true
+    },
+    {
+      "id": "css-pro-8-5",
+      "strict": false,
+      "expected": "700",
+      "actual": "700",
+      "passed": true
+    },
+    {
+      "id": "css-pro-8-6",
+      "strict": false,
+      "expected": "3px",
+      "actual": "3px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-8-7",
+      "strict": false,
+      "expected": "44px",
+      "actual": "44px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-8-8",
+      "strict": false,
+      "expected": "pointer",
+      "actual": "pointer",
+      "passed": true
+    },
+    {
+      "id": "css-pro-8-9",
+      "strict": false,
+      "expected": "pan-y",
+      "actual": "pan-y",
+      "passed": true
+    },
+    {
+      "id": "css-pro-8-10",
+      "strict": false,
+      "expected": "auto",
+      "actual": "auto",
+      "passed": true
+    },
+    {
+      "id": "css-pro-9-1",
+      "strict": false,
+      "expected": "opacity",
+      "actual": "opacity",
+      "passed": true
+    },
+    {
+      "id": "css-pro-9-2",
+      "strict": false,
+      "expected": "0.12s",
+      "actual": "0.12s",
+      "passed": true
+    },
+    {
+      "id": "css-pro-9-3",
+      "strict": false,
+      "expected": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "actual": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-9-4",
+      "strict": false,
+      "expected": "none",
+      "actual": "none",
+      "passed": true
+    },
+    {
+      "id": "css-pro-9-5",
+      "strict": false,
+      "expected": "apparition",
+      "actual": "apparition",
+      "passed": true
+    },
+    {
+      "id": "css-pro-9-6",
+      "strict": false,
+      "expected": "rgba(0, 0, 0, 0.2) 0px 2px 8px 0px",
+      "actual": "rgba(0, 0, 0, 0.2) 0px 2px 8px 0px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-9-7",
+      "strict": false,
+      "expected": "paint",
+      "actual": "paint",
+      "passed": true
+    },
+    {
+      "id": "css-pro-9-8",
+      "strict": false,
+      "expected": "brightness(1.1)",
+      "actual": "brightness(1.1)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-9-9",
+      "strict": false,
+      "expected": "opacity",
+      "actual": "opacity",
+      "passed": true
+    },
+    {
+      "id": "css-pro-9-10",
+      "strict": false,
+      "expected": "paused",
+      "actual": "paused",
+      "passed": true
+    },
+    {
+      "id": "css-pro-10-1",
+      "strict": false,
+      "expected": "rgb(25, 35, 45)",
+      "actual": "rgb(25, 35, 45)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-10-2",
+      "strict": false,
+      "expected": "rgb(10, 20, 30)",
+      "actual": "rgb(10, 20, 30)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-10-3",
+      "strict": false,
+      "expected": "20px",
+      "actual": "20px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-10-4",
+      "strict": false,
+      "expected": "280px",
+      "actual": "280px",
+      "passed": true
+    },
+    {
+      "id": "css-pro-10-5",
+      "strict": false,
+      "expected": "rgb(70, 80, 90)",
+      "actual": "rgb(70, 80, 90)",
+      "passed": true
+    },
+    {
+      "id": "css-pro-10-6",
+      "strict": false,
+      "expected": "square",
+      "actual": "square",
+      "passed": true
+    },
+    {
+      "id": "css-pro-10-7",
+      "strict": false,
+      "expected": "fixed",
+      "actual": "fixed",
+      "passed": true
+    },
+    {
+      "id": "css-pro-10-8",
+      "strict": false,
+      "expected": "hidden",
+      "actual": "hidden",
+      "passed": true
+    },
+    {
+      "id": "css-pro-10-9",
+      "strict": false,
+      "expected": "normal",
+      "actual": "normal",
+      "passed": true
+    },
+    {
+      "id": "css-pro-10-10",
+      "strict": false,
+      "expected": "12px",
+      "actual": "12px",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-1",
+      "strict": false,
+      "expected": "Ateliers",
+      "actual": "Ateliers",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-1",
+      "strict": true,
+      "expected": "Ateliers",
+      "actual": "Ateliers",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-2",
+      "strict": false,
+      "expected": "Bonjour Ada",
+      "actual": "Bonjour Ada",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-2",
+      "strict": true,
+      "expected": "Bonjour Ada",
+      "actual": "Bonjour Ada",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-3",
+      "strict": false,
+      "expected": "carte",
+      "actual": "carte",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-3",
+      "strict": true,
+      "expected": "carte",
+      "actual": "carte",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-4",
+      "strict": false,
+      "expected": "8px",
+      "actual": "8px",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-4",
+      "strict": true,
+      "expected": "8px",
+      "actual": "8px",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-5",
+      "strict": false,
+      "expected": "root",
+      "actual": "root",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-5",
+      "strict": true,
+      "expected": "root",
+      "actual": "root",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-6",
+      "strict": false,
+      "expected": "Mon atelier",
+      "actual": "Mon atelier",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-6",
+      "strict": true,
+      "expected": "Mon atelier",
+      "actual": "Mon atelier",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-7",
+      "strict": false,
+      "expected": "AvantAprès",
+      "actual": "AvantAprès",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-7",
+      "strict": true,
+      "expected": "AvantAprès",
+      "actual": "AvantAprès",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-8",
+      "strict": false,
+      "expected": "36",
+      "actual": "36",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-8",
+      "strict": true,
+      "expected": "36",
+      "actual": "36",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-9",
+      "strict": false,
+      "expected": "Fermé",
+      "actual": "Fermé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-9",
+      "strict": true,
+      "expected": "Fermé",
+      "actual": "Fermé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-10",
+      "strict": false,
+      "expected": "Contenu",
+      "actual": "Contenu",
+      "passed": true
+    },
+    {
+      "id": "react-pro-1-10",
+      "strict": true,
+      "expected": "Contenu",
+      "actual": "Contenu",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-1",
+      "strict": false,
+      "expected": "Robotique",
+      "actual": "Robotique",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-1",
+      "strict": true,
+      "expected": "Robotique",
+      "actual": "Robotique",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-2",
+      "strict": false,
+      "expected": "Sans titre",
+      "actual": "Sans titre",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-2",
+      "strict": true,
+      "expected": "Sans titre",
+      "actual": "Sans titre",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-3",
+      "strict": false,
+      "expected": "Projet libre",
+      "actual": "Projet libre",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-3",
+      "strict": true,
+      "expected": "Projet libre",
+      "actual": "Projet libre",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-4",
+      "strict": false,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-4",
+      "strict": true,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-5",
+      "strict": false,
+      "expected": "AdaLin",
+      "actual": "AdaLin",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-5",
+      "strict": true,
+      "expected": "AdaLin",
+      "actual": "AdaLin",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-6",
+      "strict": false,
+      "expected": "#1",
+      "actual": "#1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-6",
+      "strict": true,
+      "expected": "#1",
+      "actual": "#1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-7",
+      "strict": false,
+      "expected": "Aucun atelier",
+      "actual": "Aucun atelier",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-7",
+      "strict": true,
+      "expected": "Aucun atelier",
+      "actual": "Aucun atelier",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-8",
+      "strict": false,
+      "expected": "Ada:7",
+      "actual": "Ada:7",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-8",
+      "strict": true,
+      "expected": "Ada:7",
+      "actual": "Ada:7",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-9",
+      "strict": false,
+      "expected": "Lin",
+      "actual": "Lin",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-9",
+      "strict": true,
+      "expected": "Lin",
+      "actual": "Lin",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-10",
+      "strict": false,
+      "expected": "0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "id": "react-pro-2-10",
+      "strict": true,
+      "expected": "0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-1",
+      "strict": false,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-1",
+      "strict": true,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-2",
+      "strict": false,
+      "expected": "2",
+      "actual": "2",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-2",
+      "strict": true,
+      "expected": "2",
+      "actual": "2",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-3",
+      "strict": false,
+      "expected": "1:0",
+      "actual": "1:0",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-3",
+      "strict": true,
+      "expected": "1:0",
+      "actual": "1:0",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-4",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-4",
+      "strict": true,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-5",
+      "strict": false,
+      "expected": "36",
+      "actual": "36",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-5",
+      "strict": true,
+      "expected": "36",
+      "actual": "36",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-6",
+      "strict": false,
+      "expected": "Ada:2",
+      "actual": "Ada:2",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-6",
+      "strict": true,
+      "expected": "Ada:2",
+      "actual": "Ada:2",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-7",
+      "strict": false,
+      "expected": "a,b",
+      "actual": "a,b",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-7",
+      "strict": true,
+      "expected": "a,b",
+      "actual": "a,b",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-8",
+      "strict": false,
+      "expected": "2,5",
+      "actual": "2,5",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-8",
+      "strict": true,
+      "expected": "2,5",
+      "actual": "2,5",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-9",
+      "strict": false,
+      "expected": "1,3",
+      "actual": "1,3",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-9",
+      "strict": true,
+      "expected": "1,3",
+      "actual": "1,3",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-10",
+      "strict": false,
+      "expected": "9",
+      "actual": "9",
+      "passed": true
+    },
+    {
+      "id": "react-pro-3-10",
+      "strict": true,
+      "expected": "9",
+      "actual": "9",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-1",
+      "strict": false,
+      "expected": "Ada",
+      "actual": "Ada",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-1",
+      "strict": true,
+      "expected": "Ada",
+      "actual": "Ada",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-2",
+      "strict": false,
+      "expected": "mobile",
+      "actual": "mobile",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-2",
+      "strict": true,
+      "expected": "mobile",
+      "actual": "mobile",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-3",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-3",
+      "strict": true,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-4",
+      "strict": false,
+      "expected": "b",
+      "actual": "b",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-4",
+      "strict": true,
+      "expected": "b",
+      "actual": "b",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-5",
+      "strict": false,
+      "expected": "4",
+      "actual": "4",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-5",
+      "strict": true,
+      "expected": "4",
+      "actual": "4",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-6",
+      "strict": false,
+      "expected": "envoyé",
+      "actual": "envoyé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-6",
+      "strict": true,
+      "expected": "envoyé",
+      "actual": "envoyé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-7",
+      "strict": false,
+      "expected": "Nom requis",
+      "actual": "Nom requis",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-7",
+      "strict": true,
+      "expected": "Nom requis",
+      "actual": "Nom requis",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-8",
+      "strict": false,
+      "expected": "INPUT",
+      "actual": "INPUT",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-8",
+      "strict": true,
+      "expected": "INPUT",
+      "actual": "INPUT",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-9",
+      "strict": false,
+      "expected": "Ada",
+      "actual": "Ada",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-9",
+      "strict": true,
+      "expected": "Ada",
+      "actual": "Ada",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-10",
+      "strict": false,
+      "expected": "Lin",
+      "actual": "Lin",
+      "passed": true
+    },
+    {
+      "id": "react-pro-4-10",
+      "strict": true,
+      "expected": "Lin",
+      "actual": "Lin",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-1",
+      "strict": false,
+      "expected": "Atelier React",
+      "actual": "Atelier React",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-1",
+      "strict": true,
+      "expected": "Atelier React",
+      "actual": "Atelier React",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-2",
+      "strict": false,
+      "expected": "Choix 2",
+      "actual": "Choix 2",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-2",
+      "strict": true,
+      "expected": "Choix 2",
+      "actual": "Choix 2",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-3",
+      "strict": false,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-3",
+      "strict": true,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-4",
+      "strict": false,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-4",
+      "strict": true,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-5",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-5",
+      "strict": true,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-6",
+      "strict": false,
+      "expected": "2:1",
+      "actual": "2:1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-6",
+      "strict": true,
+      "expected": "2:1",
+      "actual": "2:1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-7",
+      "strict": false,
+      "expected": "non",
+      "actual": "non",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-7",
+      "strict": true,
+      "expected": "non",
+      "actual": "non",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-8",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-8",
+      "strict": true,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-9",
+      "strict": false,
+      "expected": "2",
+      "actual": "2",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-9",
+      "strict": true,
+      "expected": "2",
+      "actual": "2",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-10",
+      "strict": false,
+      "expected": "Installé",
+      "actual": "Installé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-5-10",
+      "strict": true,
+      "expected": "Installé",
+      "actual": "Installé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-1",
+      "strict": false,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-1",
+      "strict": true,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-2",
+      "strict": false,
+      "expected": "5",
+      "actual": "5",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-2",
+      "strict": true,
+      "expected": "5",
+      "actual": "5",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-3",
+      "strict": false,
+      "expected": "0:null",
+      "actual": "0:null",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-3",
+      "strict": true,
+      "expected": "0:null",
+      "actual": "0:null",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-4",
+      "strict": false,
+      "expected": "3",
+      "actual": "3",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-4",
+      "strict": true,
+      "expected": "3",
+      "actual": "3",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-5",
+      "strict": false,
+      "expected": "sombre",
+      "actual": "sombre",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-5",
+      "strict": true,
+      "expected": "sombre",
+      "actual": "sombre",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-6",
+      "strict": false,
+      "expected": "fr",
+      "actual": "fr",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-6",
+      "strict": true,
+      "expected": "fr",
+      "actual": "fr",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-7",
+      "strict": false,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-7",
+      "strict": true,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-8",
+      "strict": false,
+      "expected": "1:0",
+      "actual": "1:0",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-8",
+      "strict": true,
+      "expected": "1:0",
+      "actual": "1:0",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-9",
+      "strict": false,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-9",
+      "strict": true,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-10",
+      "strict": false,
+      "expected": "36",
+      "actual": "36",
+      "passed": true
+    },
+    {
+      "id": "react-pro-6-10",
+      "strict": true,
+      "expected": "36",
+      "actual": "36",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-1",
+      "strict": false,
+      "expected": "chargé",
+      "actual": "chargé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-1",
+      "strict": true,
+      "expected": "chargé",
+      "actual": "chargé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-2",
+      "strict": false,
+      "expected": "hors ligne",
+      "actual": "hors ligne",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-2",
+      "strict": true,
+      "expected": "hors ligne",
+      "actual": "hors ligne",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-3",
+      "strict": false,
+      "expected": "Aucun résultat",
+      "actual": "Aucun résultat",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-3",
+      "strict": true,
+      "expected": "Aucun résultat",
+      "actual": "Aucun résultat",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-4",
+      "strict": false,
+      "expected": "id=2",
+      "actual": "id=2",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-4",
+      "strict": true,
+      "expected": "id=2",
+      "actual": "id=2",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-5",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-5",
+      "strict": true,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-6",
+      "strict": false,
+      "expected": "réussi",
+      "actual": "réussi",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-6",
+      "strict": true,
+      "expected": "réussi",
+      "actual": "réussi",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-7",
+      "strict": false,
+      "expected": "Réponse invalide",
+      "actual": "Réponse invalide",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-7",
+      "strict": true,
+      "expected": "Réponse invalide",
+      "actual": "Réponse invalide",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-8",
+      "strict": false,
+      "expected": "HTTP 503",
+      "actual": "HTTP 503",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-8",
+      "strict": true,
+      "expected": "HTTP 503",
+      "actual": "HTTP 503",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-9",
+      "strict": false,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-9",
+      "strict": true,
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-10",
+      "strict": false,
+      "expected": "1:refus",
+      "actual": "1:refus",
+      "passed": true
+    },
+    {
+      "id": "react-pro-7-10",
+      "strict": true,
+      "expected": "1:refus",
+      "actual": "1:refus",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-1",
+      "strict": false,
+      "expected": "BUTTON",
+      "actual": "BUTTON",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-1",
+      "strict": true,
+      "expected": "BUTTON",
+      "actual": "BUTTON",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-2",
+      "strict": false,
+      "expected": "Ajouter une dépense",
+      "actual": "Ajouter une dépense",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-2",
+      "strict": true,
+      "expected": "Ajouter une dépense",
+      "actual": "Ajouter une dépense",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-3",
+      "strict": false,
+      "expected": "Enregistré",
+      "actual": "Enregistré",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-3",
+      "strict": true,
+      "expected": "Enregistré",
+      "actual": "Enregistré",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-4",
+      "strict": false,
+      "expected": "cible",
+      "actual": "cible",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-4",
+      "strict": true,
+      "expected": "cible",
+      "actual": "cible",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-5",
+      "strict": false,
+      "expected": "Repli",
+      "actual": "Repli",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-5",
+      "strict": true,
+      "expected": "Repli",
+      "actual": "Repli",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-6",
+      "strict": false,
+      "expected": "#programme",
+      "actual": "#programme",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-6",
+      "strict": true,
+      "expected": "#programme",
+      "actual": "#programme",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-7",
+      "strict": false,
+      "expected": "page",
+      "actual": "page",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-7",
+      "strict": true,
+      "expected": "page",
+      "actual": "page",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-8",
+      "strict": false,
+      "expected": "Enregistrement…",
+      "actual": "Enregistrement…",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-8",
+      "strict": true,
+      "expected": "Enregistrement…",
+      "actual": "Enregistrement…",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-9",
+      "strict": false,
+      "expected": "<img src=x onerror=alert(1)>",
+      "actual": "<img src=x onerror=alert(1)>",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-9",
+      "strict": true,
+      "expected": "<img src=x onerror=alert(1)>",
+      "actual": "<img src=x onerror=alert(1)>",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-10",
+      "strict": false,
+      "expected": "Accès refusé",
+      "actual": "Accès refusé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-8-10",
+      "strict": true,
+      "expected": "Accès refusé",
+      "actual": "Accès refusé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-1",
+      "strict": false,
+      "expected": "36",
+      "actual": "36",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-1",
+      "strict": true,
+      "expected": "36",
+      "actual": "36",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-2",
+      "strict": false,
+      "expected": "Ada",
+      "actual": "Ada",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-2",
+      "strict": true,
+      "expected": "Ada",
+      "actual": "Ada",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-3",
+      "strict": false,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-3",
+      "strict": true,
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-4",
+      "strict": false,
+      "expected": "suivant",
+      "actual": "suivant",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-4",
+      "strict": true,
+      "expected": "suivant",
+      "actual": "suivant",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-5",
+      "strict": false,
+      "expected": "b",
+      "actual": "b",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-5",
+      "strict": true,
+      "expected": "b",
+      "actual": "b",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-6",
+      "strict": false,
+      "expected": "Chargé",
+      "actual": "Chargé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-6",
+      "strict": true,
+      "expected": "Chargé",
+      "actual": "Chargé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-7",
+      "strict": false,
+      "expected": "oui",
+      "actual": "oui",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-7",
+      "strict": true,
+      "expected": "oui",
+      "actual": "oui",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-8",
+      "strict": false,
+      "expected": "0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-8",
+      "strict": true,
+      "expected": "0",
+      "actual": "0",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-9",
+      "strict": false,
+      "expected": "Invité:0",
+      "actual": "Invité:0",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-9",
+      "strict": true,
+      "expected": "Invité:0",
+      "actual": "Invité:0",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-10",
+      "strict": false,
+      "expected": "Ada",
+      "actual": "Ada",
+      "passed": true
+    },
+    {
+      "id": "react-pro-9-10",
+      "strict": true,
+      "expected": "Ada",
+      "actual": "Ada",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-1",
+      "strict": false,
+      "expected": "2:20",
+      "actual": "2:20",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-1",
+      "strict": true,
+      "expected": "2:20",
+      "actual": "2:20",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-2",
+      "strict": false,
+      "expected": "37.50",
+      "actual": "37.50",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-2",
+      "strict": true,
+      "expected": "37.50",
+      "actual": "37.50",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-3",
+      "strict": false,
+      "expected": "Web",
+      "actual": "Web",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-3",
+      "strict": true,
+      "expected": "Web",
+      "actual": "Web",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-4",
+      "strict": false,
+      "expected": "Liste",
+      "actual": "Liste",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-4",
+      "strict": true,
+      "expected": "Liste",
+      "actual": "Liste",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-5",
+      "strict": false,
+      "expected": "Web",
+      "actual": "Web",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-5",
+      "strict": true,
+      "expected": "Web",
+      "actual": "Web",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-6",
+      "strict": false,
+      "expected": "Places insuffisantes",
+      "actual": "Places insuffisantes",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-6",
+      "strict": true,
+      "expected": "Places insuffisantes",
+      "actual": "Places insuffisantes",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-7",
+      "strict": false,
+      "expected": "Mobile",
+      "actual": "Mobile",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-7",
+      "strict": true,
+      "expected": "Mobile",
+      "actual": "Mobile",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-8",
+      "strict": false,
+      "expected": "Mobile",
+      "actual": "Mobile",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-8",
+      "strict": true,
+      "expected": "Mobile",
+      "actual": "Mobile",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-9",
+      "strict": false,
+      "expected": "React",
+      "actual": "React",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-9",
+      "strict": true,
+      "expected": "React",
+      "actual": "React",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-10",
+      "strict": false,
+      "expected": "1:Confirmé",
+      "actual": "1:Confirmé",
+      "passed": true
+    },
+    {
+      "id": "react-pro-10-10",
+      "strict": true,
+      "expected": "1:Confirmé",
+      "actual": "1:Confirmé",
+      "passed": true
+    }
+  ]
+}

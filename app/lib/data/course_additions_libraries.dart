@@ -1,0 +1,60 @@
+part of 'catalog.dart';
+
+final _libraryLessonInsertions = <String, List<_LessonInsertion>>{
+  "java": [
+    _LessonInsertion.after("java-pro-6-1", _languageLibraryLessons["java"]![0],
+      prerequisites: ["java-pro-5-1", "java-pro-6-1"]),
+    _LessonInsertion.after("java-library-unicode-units", _languageLibraryLessons["java"]![1],
+      prerequisites: ["java-pro-3-1", "java-pro-6-1"]),
+    _LessonInsertion.after("java-library-decimal-rounding", _languageLibraryLessons["java"]![2],
+      prerequisites: ["java-pro-4-1", "java-pro-6-1"]),
+  ],
+  "csharp": [
+    _LessonInsertion.after("csharp-pro-7-1", _languageLibraryLessons["csharp"]![0],
+      prerequisites: ["csharp-pro-1-1", "csharp-pro-7-1"]),
+    _LessonInsertion.after("csharp-library-decimal-culture", _languageLibraryLessons["csharp"]![1],
+      prerequisites: ["csharp-pro-1-1", "csharp-pro-7-1"]),
+  ],
+  "go": [
+    _LessonInsertion.after("go-pro-3-1", _languageLibraryLessons["go"]![0],
+      prerequisites: ["go-zero-functions", "go-pro-3-1"]),
+    _LessonInsertion.after("go-library-utf8-runes", _languageLibraryLessons["go"]![1],
+      prerequisites: ["go-zero-functions", "go-pro-2-1"]),
+    _LessonInsertion.after("go-pro-5-1", _languageLibraryLessons["go"]![2],
+      prerequisites: ["go-pro-2-1", "go-pro-5-1"]),
+  ],
+  "ruby": [
+    _LessonInsertion.after("ruby-pro-5-1", _languageLibraryLessons["ruby"]![0],
+      prerequisites: ["ruby-pro-5-1", "ruby-deep-proc-lambda"]),
+    _LessonInsertion.after("ruby-pro-7-1", _languageLibraryLessons["ruby"]![1],
+      prerequisites: ["ruby-pro-4-1", "ruby-pro-7-1"]),
+    _LessonInsertion.after("ruby-library-mixin-lookup", _languageLibraryLessons["ruby"]![2],
+      prerequisites: ["ruby-deep-proc-lambda", "ruby-pro-2-1"]),
+  ],
+  "kotlin": [
+    _LessonInsertion.after("kotlin-pro-7-1", _languageLibraryLessons["kotlin"]![0],
+      prerequisites: ["kotlin-pro-2-1", "kotlin-pro-7-1"]),
+    _LessonInsertion.after("kotlin-pro-8-1", _languageLibraryLessons["kotlin"]![1],
+      prerequisites: ["kotlin-pro-7-1", "kotlin-pro-8-1", "kotlin-deep-scope-functions"]),
+    _LessonInsertion.after("kotlin-pro-9-1", _languageLibraryLessons["kotlin"]![2],
+      prerequisites: ["kotlin-pro-9-1", "kotlin-library-supervision-failures", "kotlin-deep-variance-projections"]),
+    _LessonInsertion.after("kotlin-library-stateflow-state", _languageLibraryLessons["kotlin"]![3],
+      prerequisites: ["kotlin-library-supervision-failures", "kotlin-pro-9-1"]),
+  ],
+  "lua": [
+    _LessonInsertion.after("lua-pro-6-1", _languageLibraryLessons["lua"]![0],
+      prerequisites: ["lua-pro-2-1", "lua-pro-3-1", "lua-pro-6-1"]),
+    _LessonInsertion.after("lua-pro-9-1", _languageLibraryLessons["lua"]![1],
+      prerequisites: ["lua-pro-3-1", "lua-pro-5-1", "lua-pro-9-1", "lua-deep-close-lifetime"]),
+    _LessonInsertion.after("lua-pro-3-1", _languageLibraryLessons["lua"]![2],
+      prerequisites: ["lua-pro-1-1", "lua-pro-2-1", "lua-pro-3-1"]),
+  ],
+  "cobol": [
+    _LessonInsertion.after("cobol-deep-redefines-validation", _languageLibraryLessons["cobol"]![0],
+      prerequisites: ["cobol-pro-2-1", "cobol-pro-4-1", "cobol-deep-redefines-validation"]),
+    _LessonInsertion.after("cobol-library-numval-capacity", _languageLibraryLessons["cobol"]![1],
+      prerequisites: ["cobol-library-numval-capacity", "cobol-pro-4-1"]),
+    _LessonInsertion.after("cobol-pro-8-1", _languageLibraryLessons["cobol"]![2],
+      prerequisites: ["cobol-pro-5-1", "cobol-pro-6-1", "cobol-pro-8-1"]),
+  ],
+};

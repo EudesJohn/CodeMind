@@ -1,0 +1,319 @@
+[
+  {
+    "id": "devops",
+    "title": "DevOps",
+    "courseIds": [
+      "terminal",
+      "git",
+      "python",
+      "docker",
+      "kubernetes",
+      "cybersecurity"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "backend",
+    "title": "Développeur Backend",
+    "courseIds": [
+      "python",
+      "git",
+      "sqlite",
+      "postgresql",
+      "nodejs",
+      "django",
+      "docker",
+      "cybersecurity"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "software",
+    "title": "Ingénieur logiciel",
+    "courseIds": [
+      "python",
+      "git",
+      "java",
+      "csharp",
+      "go",
+      "cpp",
+      "rust",
+      "sqlite"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "analyst",
+    "title": "Analyste de données",
+    "courseIds": [
+      "excel",
+      "sqlite",
+      "postgresql",
+      "python",
+      "r",
+      "power-bi"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "frontend",
+    "title": "Développeur front end",
+    "courseIds": [
+      "html",
+      "css",
+      "javascript",
+      "typescript",
+      "git",
+      "react",
+      "nextjs",
+      "tailwindcss"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "networks",
+    "title": "Réseaux informatiques",
+    "courseIds": [
+      "terminal",
+      "python",
+      "docker",
+      "kubernetes",
+      "cybersecurity"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "algorithms",
+    "title": "Structures et algorithmes",
+    "courseIds": [
+      "python",
+      "javascript",
+      "java",
+      "c",
+      "cpp",
+      "rust"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "fullstack",
+    "title": "Développeur Full Stack",
+    "courseIds": [
+      "html",
+      "css",
+      "javascript",
+      "typescript",
+      "react",
+      "nextjs",
+      "nodejs",
+      "sqlite",
+      "postgresql",
+      "terminal",
+      "git",
+      "docker"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "roblox-dev",
+    "title": "Développeur de jeux Roblox",
+    "courseIds": [
+      "lua",
+      "luau",
+      "roblox",
+      "git"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "unity-dev",
+    "title": "Développeur Unity",
+    "courseIds": [
+      "csharp",
+      "unity",
+      "physics",
+      "git"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "data-scientist",
+    "title": "Data Scientist",
+    "courseIds": [
+      "python",
+      "r",
+      "sqlite",
+      "postgresql",
+      "machine-learning",
+      "pyspark",
+      "ai-engineering",
+      "git"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "mobile-dev",
+    "title": "Développeur mobile Flutter",
+    "courseIds": [
+      "dart",
+      "flutter",
+      "sqlite",
+      "git"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "apple-dev",
+    "title": "Développeur Apple",
+    "courseIds": [
+      "swift",
+      "swiftui",
+      "sqlite",
+      "git"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "android-dev",
+    "title": "Développeur Kotlin et Java",
+    "courseIds": [
+      "kotlin",
+      "java",
+      "sqlite",
+      "git"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "game-2d",
+    "title": "Développeur de jeux 2D",
+    "courseIds": [
+      "physics",
+      "gdscript",
+      "godot",
+      "python",
+      "pygame",
+      "git"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "systems-dev",
+    "title": "Programmation système",
+    "courseIds": [
+      "c",
+      "cpp",
+      "rust",
+      "assembly",
+      "terminal",
+      "git"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "embedded-dev",
+    "title": "Électronique et automatisation industrielle",
+    "courseIds": [
+      "physics",
+      "c",
+      "cpp",
+      "arduino",
+      "verilog",
+      "plc",
+      "git"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "blockchain-dev",
+    "title": "Développeur de contrats Solidity",
+    "courseIds": [
+      "javascript",
+      "typescript",
+      "solidity",
+      "cybersecurity",
+      "git"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "security",
+    "title": "Sécurité des applications",
+    "courseIds": [
+      "terminal",
+      "python",
+      "git",
+      "docker",
+      "cybersecurity"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "scientific",
+    "title": "Calcul et sciences appliquées",
+    "courseIds": [
+      "physics",
+      "chemistry",
+      "python",
+      "r",
+      "excel"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "automation",
+    "title": "Automatisation et scripts",
+    "courseIds": [
+      "powershell",
+      "terminal",
+      "python",
+      "git",
+      "docker"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "enterprise",
+    "title": "Applications de gestion",
+    "courseIds": [
+      "java",
+      "csharp",
+      "aspnet-core",
+      "cobol",
+      "postgresql",
+      "git"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "web-frameworks",
+    "title": "Écosystèmes web",
+    "courseIds": [
+      "html",
+      "css",
+      "javascript",
+      "typescript",
+      "angular",
+      "vue",
+      "php",
+      "ruby",
+      "python",
+      "django"
+    ],
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "ai-systems",
+    "title": "Applications et évaluation IA",
+    "courseIds": [
+      "python",
+      "ai-prompts",
+      "r",
+      "machine-learning",
+      "pyspark",
+      "ai-engineering",
+      "git"
+    ],
+    "documentaryStatus": "unmapped"
+  }
+]

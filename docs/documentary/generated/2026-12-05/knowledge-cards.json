@@ -1,0 +1,41 @@
+[
+  {
+    "id": "semantic",
+    "title": "Le sens avant l’apparence",
+    "body": "HTML structure le sens du contenu. CSS en règle la présentation. Une page reste plus facile à comprendre lorsque ses titres, listes et liens utilisent les bonnes balises.",
+    "question": "Quel langage décrit la structure d’une page ?",
+    "answers": [
+      "HTML",
+      "CSS",
+      "SQL"
+    ],
+    "correct": 0,
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "index",
+    "title": "Le premier élément est zéro",
+    "body": "En Python et en JavaScript, les tableaux et les listes sont indexés à partir de zéro. Une collection de trois éléments possède les indices 0, 1 et 2.",
+    "question": "Quel indice désigne le deuxième élément ?",
+    "answers": [
+      "0",
+      "1",
+      "2"
+    ],
+    "correct": 1,
+    "documentaryStatus": "unmapped"
+  },
+  {
+    "id": "debug",
+    "title": "Réduire avant de corriger",
+    "body": "Pour comprendre un bug, conserve le plus petit exemple qui le reproduit. Compare ensuite le résultat obtenu au résultat attendu en ne changeant qu’une chose à la fois.",
+    "question": "Quel premier pas aide à analyser un bug ?",
+    "answers": [
+      "Tout réécrire",
+      "Reproduire un exemple minimal",
+      "Changer toutes les variables"
+    ],
+    "correct": 1,
+    "documentaryStatus": "unmapped"
+  }
+]

@@ -1,0 +1,8941 @@
+[
+  {
+    "path": "Les cours en pdf/0740-programmation-avec-le-langage-python.pdf",
+    "bytes": 1464136,
+    "sha256": "43b01b926b2bfb143a5b5c9521da3cbe1056c79b504195bff4a49109fdc19635",
+    "status": "a_confirmer",
+    "original_url": null,
+    "rights": "unknown",
+    "publication_allowed": false,
+    "scope": "Metadata, outline and textual signals only; not a scientific or rights review.",
+    "pages": 363,
+    "metadata_declared_in_file": {
+      "format": "PDF 1.5",
+      "title": "",
+      "author": "",
+      "subject": "",
+      "keywords": "",
+      "creator": "",
+      "producer": "",
+      "creationDate": "",
+      "modDate": "",
+      "trapped": "",
+      "encryption": null
+    },
+    "encrypted": false,
+    "outline": [
+      [
+        1,
+        "Introduction",
+        5
+      ],
+      [
+        1,
+        "Variables et fonctions",
+        7
+      ],
+      [
+        2,
+        "Types et variables du langage python",
+        7
+      ],
+      [
+        3,
+        "Variables",
+        8
+      ],
+      [
+        3,
+        "Types immuables (ou immutable)",
+        9
+      ],
+      [
+        4,
+        "Type « rien \" ou None",
+        10
+      ],
+      [
+        3,
+        "Nombres réels et entiers",
+        10
+      ],
+      [
+        4,
+        "Booléen",
+        12
+      ],
+      [
+        3,
+        "Chaîne de caractères",
+        13
+      ],
+      [
+        4,
+        "Création d'une chaîne de caractères - str",
+        13
+      ],
+      [
+        4,
+        "Manipulation d'une chaîne de caractères",
+        14
+      ],
+      [
+        4,
+        "Formatage d'une chaîne de caractères",
+        16
+      ],
+      [
+        5,
+        "Syntaxe %",
+        16
+      ],
+      [
+        5,
+        "Méthode format",
+        17
+      ],
+      [
+        5,
+        "Notation f{}",
+        19
+      ],
+      [
+        5,
+        "Un cas particuler %r ou {!r}",
+        20
+      ],
+      [
+        4,
+        "tuple",
+        20
+      ],
+      [
+        4,
+        "Nombres complexes",
+        21
+      ],
+      [
+        4,
+        "bytes",
+        22
+      ],
+      [
+        3,
+        "Types modifiables ou mutable",
+        23
+      ],
+      [
+        4,
+        "bytearray",
+        23
+      ],
+      [
+        4,
+        "Liste",
+        24
+      ],
+      [
+        5,
+        "Définition et fonctions",
+        24
+      ],
+      [
+        5,
+        "Exemples",
+        26
+      ],
+      [
+        5,
+        "Fonction range",
+        27
+      ],
+      [
+        5,
+        "Boucles et listes",
+        28
+      ],
+      [
+        5,
+        "Collage de séquences, fonction zip",
+        29
+      ],
+      [
+        5,
+        "Concaténation de chaîne de caractères",
+        29
+      ],
+      [
+        4,
+        "Copie",
+        30
+      ],
+      [
+        4,
+        "Dictionnaire",
+        32
+      ],
+      [
+        5,
+        "Définition et fonctions",
+        32
+      ],
+      [
+        5,
+        "Exemples",
+        34
+      ],
+      [
+        5,
+        "Copie",
+        35
+      ],
+      [
+        5,
+        "Clés de type modifiable",
+        36
+      ],
+      [
+        4,
+        "Ensemble ou set",
+        37
+      ],
+      [
+        3,
+        "Matrices et DataFrames",
+        38
+      ],
+      [
+        3,
+        "Extensions",
+        38
+      ],
+      [
+        4,
+        "Fonction print, repr et conversion en chaîne de caractères",
+        38
+      ],
+      [
+        4,
+        "Fonction eval",
+        39
+      ],
+      [
+        4,
+        "Informations fournies par python",
+        39
+      ],
+      [
+        4,
+        "Affectations multiples",
+        40
+      ],
+      [
+        4,
+        "Hiérarchie des objets",
+        41
+      ],
+      [
+        4,
+        "Objets internes",
+        41
+      ],
+      [
+        3,
+        "Commentaires accentués",
+        41
+      ],
+      [
+        2,
+        "Syntaxe du langage Python (boucles, tests, fonctions)",
+        42
+      ],
+      [
+        3,
+        "Les trois concepts des algorithmes",
+        43
+      ],
+      [
+        3,
+        "Tests",
+        45
+      ],
+      [
+        4,
+        "Définition et syntaxe",
+        45
+      ],
+      [
+        4,
+        "Comparaisons possibles",
+        47
+      ],
+      [
+        4,
+        "Opérateurs logiques",
+        47
+      ],
+      [
+        4,
+        "Ecriture condensée",
+        48
+      ],
+      [
+        4,
+        "Exemple",
+        48
+      ],
+      [
+        4,
+        "None, True et 1",
+        50
+      ],
+      [
+        4,
+        "Passer, instruction pass",
+        50
+      ],
+      [
+        3,
+        "Boucles",
+        50
+      ],
+      [
+        4,
+        "Boucle while",
+        51
+      ],
+      [
+        4,
+        "Boucle for",
+        52
+      ],
+      [
+        4,
+        "Listes, boucle for, liste en extension",
+        54
+      ],
+      [
+        4,
+        "Itérateurs",
+        54
+      ],
+      [
+        4,
+        "Plusieurs variables de boucles",
+        55
+      ],
+      [
+        4,
+        "Ecriture condensée",
+        57
+      ],
+      [
+        4,
+        "Pilotage d'une boucle : continue",
+        57
+      ],
+      [
+        4,
+        "Pilotage d'une boucle : break",
+        59
+      ],
+      [
+        4,
+        "Fin normale d'une boucle : else",
+        60
+      ],
+      [
+        4,
+        "Suppression ou ajout d'éléments lors d'une boucle",
+        61
+      ],
+      [
+        3,
+        "Fonctions",
+        62
+      ],
+      [
+        4,
+        "Définition, syntaxe",
+        63
+      ],
+      [
+        4,
+        "Exemple",
+        64
+      ],
+      [
+        4,
+        "Paramètres avec des valeurs par défaut",
+        64
+      ],
+      [
+        4,
+        "Ordre des paramètres",
+        66
+      ],
+      [
+        4,
+        "Surcharge de fonction",
+        67
+      ],
+      [
+        4,
+        "Commentaires",
+        67
+      ],
+      [
+        4,
+        "Paramètres modifiables",
+        69
+      ],
+      [
+        4,
+        "Fonction récursive",
+        71
+      ],
+      [
+        4,
+        "Portée des variables, des paramètres",
+        71
+      ],
+      [
+        4,
+        "Portée des fonctions",
+        74
+      ],
+      [
+        4,
+        "Nombre de paramètres variable",
+        75
+      ],
+      [
+        4,
+        "Ecriture simplifiée pour des fonctions simples : lambda",
+        76
+      ],
+      [
+        4,
+        "Fonctions générateur",
+        78
+      ],
+      [
+        4,
+        "Identificateur appelable",
+        79
+      ],
+      [
+        4,
+        "Compilation dynamique (eval)",
+        79
+      ],
+      [
+        4,
+        "Compilation dynamique (compile, exec)",
+        80
+      ],
+      [
+        3,
+        "Indentation",
+        81
+      ],
+      [
+        3,
+        "Fonctions usuelles",
+        81
+      ],
+      [
+        3,
+        "Constructions classiques",
+        84
+      ],
+      [
+        2,
+        "Constructions classiques",
+        85
+      ],
+      [
+        3,
+        "Constructions classiques",
+        85
+      ],
+      [
+        3,
+        "Constructions négatives",
+        94
+      ],
+      [
+        2,
+        "Constructions classiques",
+        95
+      ],
+      [
+        3,
+        "OrderedDict",
+        95
+      ],
+      [
+        3,
+        "namedtuple",
+        96
+      ],
+      [
+        3,
+        "Counter",
+        97
+      ],
+      [
+        3,
+        "deque",
+        97
+      ],
+      [
+        2,
+        "Dates",
+        98
+      ],
+      [
+        3,
+        "datetime",
+        98
+      ],
+      [
+        3,
+        "Autres formats de date",
+        100
+      ],
+      [
+        2,
+        "Encoding et jeux de caractères",
+        100
+      ],
+      [
+        3,
+        "Jeux de caractères",
+        100
+      ],
+      [
+        3,
+        "Fichiers",
+        102
+      ],
+      [
+        3,
+        "Méthodes",
+        102
+      ],
+      [
+        3,
+        "Encodings par défaut",
+        102
+      ],
+      [
+        2,
+        "FAQ",
+        103
+      ],
+      [
+        3,
+        "FAQ",
+        103
+      ],
+      [
+        1,
+        "Classes",
+        111
+      ],
+      [
+        2,
+        "Classes",
+        111
+      ],
+      [
+        3,
+        "Présentation des classes : méthodes et attributs",
+        112
+      ],
+      [
+        4,
+        "Définition, déclaration",
+        112
+      ],
+      [
+        4,
+        "Méthodes",
+        114
+      ],
+      [
+        4,
+        "Attributs",
+        116
+      ],
+      [
+        3,
+        "Constructeur",
+        118
+      ],
+      [
+        3,
+        "Apport du langage python",
+        119
+      ],
+      [
+        4,
+        "Liste des attributs",
+        119
+      ],
+      [
+        4,
+        "Attributs implicites",
+        120
+      ],
+      [
+        4,
+        "Commentaires, aide",
+        121
+      ],
+      [
+        4,
+        "Classe incluse",
+        124
+      ],
+      [
+        3,
+        "Opérateurs",
+        124
+      ],
+      [
+        3,
+        "Itérateurs",
+        132
+      ],
+      [
+        3,
+        "Méthodes, attributs statiques et ajout de méthodes",
+        135
+      ],
+      [
+        4,
+        "Méthode statique",
+        135
+      ],
+      [
+        4,
+        "Attributs statiques",
+        137
+      ],
+      [
+        4,
+        "Ajout de méthodes",
+        139
+      ],
+      [
+        4,
+        "Propriétés",
+        140
+      ],
+      [
+        3,
+        "Copie d'instances",
+        142
+      ],
+      [
+        4,
+        "Copie d'instance de classe simple",
+        142
+      ],
+      [
+        4,
+        "Copie d'instance de classes incluant d'autres classes",
+        145
+      ],
+      [
+        4,
+        "Listes et dictionnaires",
+        148
+      ],
+      [
+        4,
+        "copy et deepcopy",
+        149
+      ],
+      [
+        3,
+        "Attributs figés",
+        153
+      ],
+      [
+        3,
+        "Héritage",
+        155
+      ],
+      [
+        4,
+        "Exemple autour de pièces de monnaie",
+        155
+      ],
+      [
+        4,
+        "Syntaxe",
+        160
+      ],
+      [
+        4,
+        "Sens de l'héritage",
+        163
+      ],
+      [
+        4,
+        "Héritage multiple",
+        165
+      ],
+      [
+        4,
+        "Fonctions issubclass et isinstance",
+        167
+      ],
+      [
+        3,
+        "Compilation de classes",
+        170
+      ],
+      [
+        3,
+        "Surcharge d'opérateur sur des types",
+        173
+      ],
+      [
+        3,
+        "Constructions classiques",
+        174
+      ],
+      [
+        4,
+        "Héritage",
+        174
+      ],
+      [
+        4,
+        "Deux lignées d'héritages",
+        175
+      ],
+      [
+        1,
+        "Exceptions",
+        179
+      ],
+      [
+        2,
+        "Exceptions",
+        179
+      ],
+      [
+        3,
+        "Principe des exceptions",
+        180
+      ],
+      [
+        4,
+        "Attraper toutes les erreurs",
+        180
+      ],
+      [
+        4,
+        "Obtenir le type d'erreur, attraper un type d'exception",
+        182
+      ],
+      [
+        4,
+        "Lancer une exception",
+        185
+      ],
+      [
+        4,
+        "Héritage et exception",
+        186
+      ],
+      [
+        4,
+        "Instructions try, except imbriquées",
+        186
+      ],
+      [
+        3,
+        "Définir ses propres exceptions",
+        188
+      ],
+      [
+        4,
+        "Dériver une classe d'exception",
+        188
+      ],
+      [
+        4,
+        "Personnalisation d'une classe d'exception",
+        189
+      ],
+      [
+        3,
+        "Exemples d'utilisation des exceptions",
+        190
+      ],
+      [
+        4,
+        "Les itérateurs",
+        190
+      ],
+      [
+        4,
+        "Exception ou valeur aberrante",
+        191
+      ],
+      [
+        4,
+        "Le piège des exceptions",
+        192
+      ],
+      [
+        2,
+        "Usage",
+        193
+      ],
+      [
+        3,
+        "Pile d'appel",
+        193
+      ],
+      [
+        4,
+        "Récupération de la pile d'appel",
+        197
+      ],
+      [
+        4,
+        "Message d'erreur plus explicite",
+        198
+      ],
+      [
+        3,
+        "Conventions",
+        199
+      ],
+      [
+        4,
+        "Erreur ou code d'erreur",
+        199
+      ],
+      [
+        2,
+        "Warning",
+        199
+      ],
+      [
+        3,
+        "Générer un warning",
+        199
+      ],
+      [
+        3,
+        "Intercepter un warning",
+        200
+      ],
+      [
+        3,
+        "Warning personnalisé",
+        201
+      ],
+      [
+        1,
+        "Entrées, Sorties, Modules",
+        203
+      ],
+      [
+        2,
+        "Fichiers",
+        203
+      ],
+      [
+        3,
+        "Format texte",
+        204
+      ],
+      [
+        4,
+        "Ecriture",
+        204
+      ],
+      [
+        4,
+        "Ecriture en mode « ajout \"",
+        206
+      ],
+      [
+        4,
+        "Lecture",
+        207
+      ],
+      [
+        4,
+        "Encoding et les accents",
+        208
+      ],
+      [
+        3,
+        "Fichiers zip",
+        208
+      ],
+      [
+        4,
+        "Lecture",
+        209
+      ],
+      [
+        4,
+        "Ecriture",
+        209
+      ],
+      [
+        3,
+        "Manipulation de fichiers",
+        210
+      ],
+      [
+        4,
+        "Gestion des noms de chemins",
+        211
+      ],
+      [
+        4,
+        "Copie, suppression",
+        211
+      ],
+      [
+        4,
+        "Liste de fichiers",
+        212
+      ],
+      [
+        3,
+        "Format binaire",
+        214
+      ],
+      [
+        4,
+        "Ecriture dans un fichier binaire",
+        215
+      ],
+      [
+        4,
+        "Lecture d'un fichier binaire",
+        215
+      ],
+      [
+        4,
+        "Exemple fichier binaire",
+        215
+      ],
+      [
+        4,
+        "Objets plus complexes",
+        217
+      ],
+      [
+        2,
+        "Sérialisation",
+        219
+      ],
+      [
+        3,
+        "JSON",
+        220
+      ],
+      [
+        3,
+        "Binaire",
+        223
+      ],
+      [
+        3,
+        "Optimisation",
+        225
+      ],
+      [
+        4,
+        "Sérialisation avec protobuf",
+        226
+      ],
+      [
+        5,
+        "Schéma",
+        226
+      ],
+      [
+        5,
+        "Compilation",
+        227
+      ],
+      [
+        5,
+        "Import du module créé",
+        229
+      ],
+      [
+        5,
+        "Sérialisation en chaîne de caractères",
+        229
+      ],
+      [
+        5,
+        "Plusieurs chaînes de caractères",
+        230
+      ],
+      [
+        5,
+        "Sérialisation JSON",
+        231
+      ],
+      [
+        3,
+        "Sérialiser autre chose que des données",
+        232
+      ],
+      [
+        4,
+        "Sérialisation",
+        232
+      ],
+      [
+        5,
+        "JSON",
+        233
+      ],
+      [
+        6,
+        "Ecriture",
+        233
+      ],
+      [
+        6,
+        "Lecture",
+        233
+      ],
+      [
+        6,
+        "Limite",
+        234
+      ],
+      [
+        6,
+        "Sérialisation rapide",
+        235
+      ],
+      [
+        5,
+        "Pickle",
+        236
+      ],
+      [
+        6,
+        "Ecriture",
+        236
+      ],
+      [
+        6,
+        "Lecture",
+        236
+      ],
+      [
+        6,
+        "Les classes",
+        236
+      ],
+      [
+        6,
+        "Réduire la taille",
+        237
+      ],
+      [
+        5,
+        "Cas des fonctions",
+        238
+      ],
+      [
+        6,
+        "Binaire",
+        238
+      ],
+      [
+        6,
+        "JSON",
+        240
+      ],
+      [
+        5,
+        "Cas des itérateurs",
+        240
+      ],
+      [
+        5,
+        "Cas des générateurs",
+        241
+      ],
+      [
+        2,
+        "Modules",
+        241
+      ],
+      [
+        3,
+        "Modules",
+        242
+      ],
+      [
+        4,
+        "Exemple",
+        242
+      ],
+      [
+        4,
+        "Importer un module",
+        244
+      ],
+      [
+        4,
+        "Nom d'un module",
+        245
+      ],
+      [
+        3,
+        "Modules et fichiers",
+        245
+      ],
+      [
+        4,
+        "Emplacement d'un module",
+        245
+      ],
+      [
+        4,
+        "Attributs communs à tout module",
+        246
+      ],
+      [
+        3,
+        "Cas pratiques",
+        247
+      ],
+      [
+        4,
+        "Ce qui ne marche pas : les import cycliques",
+        247
+      ],
+      [
+        4,
+        "Ajouter un module en cours d'exécution",
+        247
+      ],
+      [
+        4,
+        "Liste des modules importés",
+        248
+      ],
+      [
+        3,
+        "Plusieurs modules et fichiers",
+        249
+      ],
+      [
+        4,
+        "Arborescence de modules, paquetage",
+        249
+      ],
+      [
+        4,
+        "Import relatif",
+        250
+      ],
+      [
+        3,
+        "Modules internes",
+        250
+      ],
+      [
+        3,
+        "Modules externes",
+        253
+      ],
+      [
+        2,
+        "FAQ",
+        254
+      ],
+      [
+        1,
+        "Expression régulières",
+        257
+      ],
+      [
+        2,
+        "Expressions régulières",
+        257
+      ],
+      [
+        3,
+        "A quoi ça sert ?",
+        257
+      ],
+      [
+        3,
+        "Syntaxe",
+        259
+      ],
+      [
+        4,
+        "Les ensembles de caractères",
+        259
+      ],
+      [
+        4,
+        "Les multiplicateurs",
+        260
+      ],
+      [
+        4,
+        "Groupes",
+        260
+      ],
+      [
+        4,
+        "Assembler les caractères",
+        260
+      ],
+      [
+        4,
+        "Fonctions",
+        260
+      ],
+      [
+        4,
+        "Exemple plus complet",
+        262
+      ],
+      [
+        4,
+        "Groupes nommés",
+        264
+      ],
+      [
+        1,
+        "Parallélisation",
+        267
+      ],
+      [
+        2,
+        "Threads",
+        267
+      ],
+      [
+        3,
+        "Premier thread",
+        268
+      ],
+      [
+        3,
+        "Synchronisation",
+        271
+      ],
+      [
+        4,
+        "Attente",
+        271
+      ],
+      [
+        4,
+        "Partage d'informations",
+        274
+      ],
+      [
+        3,
+        "Interface graphique",
+        275
+      ],
+      [
+        3,
+        "Files de messages",
+        277
+      ],
+      [
+        3,
+        "Multithreading plus simple",
+        278
+      ],
+      [
+        4,
+        "concurrent.futures",
+        278
+      ],
+      [
+        4,
+        "Notion de futures",
+        283
+      ],
+      [
+        4,
+        "Un problème de blocage",
+        283
+      ],
+      [
+        4,
+        "async - await - asyncio",
+        284
+      ],
+      [
+        3,
+        "GIL - Global Interpreter Lock",
+        285
+      ],
+      [
+        4,
+        "cython",
+        285
+      ],
+      [
+        4,
+        "C#, Java",
+        286
+      ],
+      [
+        3,
+        "Bibliographie",
+        286
+      ],
+      [
+        1,
+        "Interfaces graphiques",
+        287
+      ],
+      [
+        2,
+        "tkinter",
+        287
+      ],
+      [
+        3,
+        "Introduction",
+        289
+      ],
+      [
+        3,
+        "Les objets",
+        289
+      ],
+      [
+        4,
+        "Zone de texte",
+        290
+      ],
+      [
+        4,
+        "Bouton",
+        290
+      ],
+      [
+        4,
+        "Zone de saisie",
+        291
+      ],
+      [
+        4,
+        "Zone de saisie à plusieurs lignes",
+        292
+      ],
+      [
+        4,
+        "Case à cocher",
+        293
+      ],
+      [
+        4,
+        "Case ronde ou bouton radio",
+        294
+      ],
+      [
+        4,
+        "Liste",
+        295
+      ],
+      [
+        4,
+        "Liste avec barre de défilement, Combobox",
+        296
+      ],
+      [
+        4,
+        "Canevas",
+        297
+      ],
+      [
+        4,
+        "Menus",
+        298
+      ],
+      [
+        4,
+        "Méthodes communes",
+        298
+      ],
+      [
+        3,
+        "Disposition des objets dans une fenêtre",
+        299
+      ],
+      [
+        4,
+        "Emplacements",
+        299
+      ],
+      [
+        5,
+        "Méthode pack",
+        300
+      ],
+      [
+        5,
+        "Méthode grid",
+        301
+      ],
+      [
+        5,
+        "Méthode place",
+        301
+      ],
+      [
+        4,
+        "Sous-fenêtre",
+        302
+      ],
+      [
+        3,
+        "Evénements",
+        302
+      ],
+      [
+        4,
+        "Fenêtre principale",
+        302
+      ],
+      [
+        4,
+        "Focus",
+        303
+      ],
+      [
+        4,
+        "Lancer une fonction lorsqu'un bouton est pressé",
+        303
+      ],
+      [
+        4,
+        "Associer n'importe quel événement à un objet",
+        304
+      ],
+      [
+        4,
+        "Menu",
+        309
+      ],
+      [
+        4,
+        "Fonctions prédéfinies",
+        311
+      ],
+      [
+        4,
+        "D'autres fenêtres et contrôles",
+        312
+      ],
+      [
+        4,
+        "Créer une seconde boîte de dialogues",
+        313
+      ],
+      [
+        4,
+        "Fenêtres standard",
+        314
+      ],
+      [
+        3,
+        "Constructions classiques",
+        318
+      ],
+      [
+        4,
+        "Compte à rebours",
+        319
+      ],
+      [
+        4,
+        "Contrôles personnalisés : utilisation des classes",
+        319
+      ],
+      [
+        4,
+        "Fenêtres personnalisées : utilisation des classes",
+        321
+      ],
+      [
+        4,
+        "Séquence d'événements",
+        322
+      ],
+      [
+        4,
+        "Communiquer un résultat par message",
+        325
+      ],
+      [
+        1,
+        "Matrices et DataFrames",
+        327
+      ],
+      [
+        1,
+        "Exemples",
+        329
+      ],
+      [
+        1,
+        "Précis",
+        331
+      ],
+      [
+        2,
+        "Cheat sheet: Python",
+        331
+      ],
+      [
+        3,
+        "Le langage",
+        333
+      ],
+      [
+        3,
+        "Les variables",
+        334
+      ],
+      [
+        4,
+        "Les types immuables",
+        334
+      ],
+      [
+        3,
+        "Les types modifiables",
+        336
+      ],
+      [
+        4,
+        "Liste",
+        336
+      ],
+      [
+        4,
+        "Dictionnaire",
+        338
+      ],
+      [
+        4,
+        "Tableaux numériques",
+        339
+      ],
+      [
+        3,
+        "Tests et boucles",
+        339
+      ],
+      [
+        4,
+        "Tests",
+        339
+      ],
+      [
+        4,
+        "Boucles",
+        340
+      ],
+      [
+        4,
+        "Fonction enumerate",
+        341
+      ],
+      [
+        4,
+        "Fonction zip",
+        341
+      ],
+      [
+        4,
+        "Fonction map",
+        341
+      ],
+      [
+        4,
+        "Autres mot-clés",
+        342
+      ],
+      [
+        3,
+        "Fonctions",
+        342
+      ],
+      [
+        4,
+        "Définition, paramètres",
+        342
+      ],
+      [
+        4,
+        "mot-clé lambda",
+        344
+      ],
+      [
+        4,
+        "mot-clé yield",
+        344
+      ],
+      [
+        3,
+        "Classes",
+        345
+      ],
+      [
+        4,
+        "Déclaration d'une classe",
+        345
+      ],
+      [
+        4,
+        "Attributs et méthodes",
+        346
+      ],
+      [
+        4,
+        "Méthodes statiques",
+        347
+      ],
+      [
+        4,
+        "Opérateurs",
+        347
+      ],
+      [
+        4,
+        "Copie d'instances",
+        348
+      ],
+      [
+        4,
+        "Héritage",
+        349
+      ],
+      [
+        4,
+        "Décorateur",
+        350
+      ],
+      [
+        3,
+        "Fichiers",
+        351
+      ],
+      [
+        4,
+        "Ecriture dans un fichier texte",
+        351
+      ],
+      [
+        4,
+        "Lecture dans un fichier texte",
+        352
+      ],
+      [
+        3,
+        "Modules",
+        353
+      ],
+      [
+        3,
+        "Exceptions",
+        354
+      ],
+      [
+        3,
+        "Erreurs, confusions fréquentes",
+        356
+      ],
+      [
+        4,
+        "Variables",
+        356
+      ],
+      [
+        5,
+        "Chaîne de caractères = tableau de caractères",
+        356
+      ],
+      [
+        5,
+        "Guillemets ou pas",
+        356
+      ],
+      [
+        4,
+        "Boucles",
+        357
+      ],
+      [
+        5,
+        "range ou pas range",
+        357
+      ],
+      [
+        5,
+        "Initialisation",
+        357
+      ],
+      [
+        4,
+        "Fonctions",
+        357
+      ],
+      [
+        5,
+        "Différence entre print et return",
+        357
+      ],
+      [
+        3,
+        "Trois conseils pour écrire un programme",
+        358
+      ],
+      [
+        4,
+        "Des petites fonctions",
+        358
+      ],
+      [
+        4,
+        "Séparer les calculs, le chargement des données, l'interface graphique",
+        359
+      ],
+      [
+        4,
+        "Utiliser des tests unitaires",
+        359
+      ],
+      [
+        3,
+        "Trucs et astuces",
+        359
+      ],
+      [
+        4,
+        "Partager du code",
+        359
+      ],
+      [
+        4,
+        "Moteurs de recherche",
+        360
+      ],
+      [
+        2,
+        "Quelques conseils pour écrire un programme",
+        360
+      ],
+      [
+        3,
+        "Des petites fonctions",
+        360
+      ],
+      [
+        3,
+        "Pas de variables globales",
+        360
+      ],
+      [
+        3,
+        "Séparer les calculs, le chargement des données, l'interface graphique",
+        360
+      ],
+      [
+        3,
+        "Utiliser des fonctions de tests",
+        360
+      ],
+      [
+        3,
+        "Trucs et astuces",
+        361
+      ],
+      [
+        1,
+        "Index",
+        363
+      ]
+    ],
+    "metadata_dates_are_not_publication_dates": true,
+    "pages_without_extracted_text": [
+      2
+    ],
+    "urls_declared_in_document": [
+      "http://astropy.readthedocs.org/en/stable/development/workﬂow/virtual_pythons.html",
+      "http://continuum.io/downloads#py34",
+      "http://cs231n.github.io/python-numpy-tutorial/",
+      "http://cython.org/",
+      "http://cython.readthedocs.io/en/latest/src/userguide/external_C_code.html#releasing-the-gil",
+      "http://cython.readthedocs.io/en/latest/src/userguide/parallelism.html?highlight=nogil#using-parallelism",
+      "http://en.cppreference.com/w/cpp/thread/async",
+      "http://en.wikipedia.org/wiki/Timsort",
+      "http://eﬀbot.org/tkinterbook/Toplevel.htm",
+      "http://eﬀbot.org/tkinterbook/button.htm",
+      "http://eﬀbot.org/tkinterbook/button.htm#Tkinter.Button.conﬁg-method",
+      "http://eﬀbot.org/tkinterbook/canvas.htm",
+      "http://eﬀbot.org/tkinterbook/canvas.htm#Tkinter.Canvas.create_line-method",
+      "http://eﬀbot.org/tkinterbook/canvas.htm#Tkinter.Canvas.create_rectangle-method",
+      "http://eﬀbot.org/tkinterbook/canvas.htm#Tkinter.Canvas.create_text-method",
+      "http://eﬀbot.org/tkinterbook/checkbutton.htm",
+      "http://eﬀbot.org/tkinterbook/checkbutton.htm#Tkinter.Checkbutton.conﬁg-method",
+      "http://eﬀbot.org/tkinterbook/entry.htm",
+      "http://eﬀbot.org/tkinterbook/entry.htm#Tkinter.Entry.conﬁg-method",
+      "http://eﬀbot.org/tkinterbook/entry.htm#Tkinter.Entry.delete-method",
+      "http://eﬀbot.org/tkinterbook/entry.htm#Tkinter.Entry.get-method",
+      "http://eﬀbot.org/tkinterbook/entry.htm#Tkinter.Entry.insert-method",
+      "http://eﬀbot.org/tkinterbook/frame.htm",
+      "http://eﬀbot.org/tkinterbook/grid.htm",
+      "http://eﬀbot.org/tkinterbook/grid.htm#Tkinter.Grid.grid_forget-method",
+      "http://eﬀbot.org/tkinterbook/label.htm",
+      "http://eﬀbot.org/tkinterbook/listbox.htm",
+      "http://eﬀbot.org/tkinterbook/listbox.htm#Tkinter.Listbox.conﬁg-method",
+      "http://eﬀbot.org/tkinterbook/listbox.htm#Tkinter.Listbox.curselection-method",
+      "http://eﬀbot.org/tkinterbook/listbox.htm#Tkinter.Listbox.delete-method",
+      "http://eﬀbot.org/tkinterbook/listbox.htm#Tkinter.Listbox.get-method",
+      "http://eﬀbot.org/tkinterbook/listbox.htm#Tkinter.Listbox.insert-method",
+      "http://eﬀbot.org/tkinterbook/listbox.htm#Tkinter.Listbox.itemconﬁg-method",
+      "http://eﬀbot.org/tkinterbook/listbox.htm#Tkinter.Listbox.select_clear-method",
+      "http://eﬀbot.org/tkinterbook/listbox.htm#Tkinter.Listbox.select_set-method",
+      "http://eﬀbot.org/tkinterbook/menu.htm",
+      "http://eﬀbot.org/tkinterbook/menu.htm#Tkinter.Menu.add_cascade-method",
+      "http://eﬀbot.org/tkinterbook/menu.htm#Tkinter.Menu.add_command-method",
+      "http://eﬀbot.org/tkinterbook/menu.htm#Tkinter.Menu.delete-method",
+      "http://eﬀbot.org/tkinterbook/pack.htm#Tkinter.Pack.pack-method",
+      "http://eﬀbot.org/tkinterbook/pack.htm#Tkinter.Pack.pack_forget-method",
+      "http://eﬀbot.org/tkinterbook/place.htm",
+      "http://eﬀbot.org/tkinterbook/place.htm#Tkinter.Place.place_forget-method",
+      "http://eﬀbot.org/tkinterbook/radiobutton.htm",
+      "http://eﬀbot.org/tkinterbook/text.htm",
+      "http://eﬀbot.org/tkinterbook/text.htm#Tkinter.Text.conﬁg-method",
+      "http://eﬀbot.org/tkinterbook/text.htm#Tkinter.Text.delete-method",
+      "http://eﬀbot.org/tkinterbook/text.htm#Tkinter.Text.get-method",
+      "http://eﬀbot.org/tkinterbook/text.htm#Tkinter.Text.insert-method",
+      "http://eﬀbot.org/tkinterbook/tkinter-events-and-bindings.htm",
+      "http://eﬀbot.org/tkinterbook/tkinter-events-and-bindings.htm#events",
+      "http://eﬀbot.org/tkinterbook/variable.htm",
+      "http://eﬀbot.org/tkinterbook/widget.htm",
+      "http://eﬀbot.org/tkinterbook/wm.htm#Tkinter.Wm.deiconify-method",
+      "http://eﬀbot.org/tkinterbook/wm.htm#Tkinter.Wm.geometry-method",
+      "http://eﬀbot.org/tkinterbook/wm.htm#Tkinter.Wm.iconify-method",
+      "http://eﬀbot.org/tkinterbook/wm.htm#Tkinter.Wm.resizable-method",
+      "http://eﬀbot.org/tkinterbook/wm.htm#Tkinter.Wm.title-method",
+      "http://eﬀbot.org/tkinterbook/wm.htm#Tkinter.Wm.withdraw-method",
+      "http://fr.wikipedia.org/wiki/Dichotomie",
+      "http://fr.wikipedia.org/wiki/Tri_rapide",
+      "http://fr.wikipedia.org/wiki/Variable_d’environnement",
+      "http://gmpy2.readthedocs.org/en/latest/",
+      "http://matplotlib.org/",
+      "http://pandas.pydata.org",
+      "http://pandas.pydata.org/",
+      "http://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.to_csv.html",
+      "http://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.to_excel.html",
+      "http://pandas.pydata.org/pandas-docs/stable/generated/pandas.io.excel.read_excel.html",
+      "http://pandas.pydata.org/pandas-docs/stable/generated/pandas.io.parsers.read_csv.html",
+      "http://pyqt.sourceforge.net/Docs/PyQt4/",
+      "http://pyqt.sourceforge.net/Docs/PyQt5/",
+      "http://python.org/dev/peps/pep-0263/",
+      "http://sametmax.com/ecrire-des-logs-en-python/",
+      "http://sametmax.com/les-context-managers-et-le-mot-cle-with-en-python/",
+      "http://sametmax.com/python-love-les-listes-en-intention-partie/",
+      "http://sanic.readthedocs.io/en/latest/",
+      "http://scikit-learn.org/stable/",
+      "http://stackoverﬂow.com/questions/14037975/how-do-i-write-ﬂasks-excellent-debug-log-message-to-a-ﬁle-in-production",
+      "http://stackoverﬂow.com/questions/14132789/relative-imports-for-the-billionth-time",
+      "http://stackoverﬂow.com/questions/37748729/how-to-use-tkinter-after-method",
+      "http://stackoverﬂow.com/questions/4996815/ways-to-make-a-class-immutable-in-python",
+      "http://stackoverﬂow.com/questions/tagged/tkinter",
+      "http://stevedower.id.au/blog/async-api-for-python/",
+      "http://www.7-zip.org/",
+      "http://www.blog.pythonlibrary.org/2014/01/17/how-to-create-immutable-classes-in-python/",
+      "http://www.cplusplus.com/reference/future/async/",
+      "http://www.editions-ellipses.fr/product_info.php?products_id=6891",
+      "http://www.gevent.org/",
+      "http://www.labri.fr/perso/nrougier/teaching/c++-crash-course/index.html",
+      "http://www.labri.fr/perso/nrougier/teaching/matplotlib/matplotlib.html",
+      "http://www.labri.fr/perso/nrougier/teaching/numpy.100/",
+      "http://www.lfd.uci.edu/~gohlke/pythonlibs/",
+      "http://www.numpy.org/",
+      "http://www.perrygeo.com/parallelizing-numpy-array-loops-with-cython-and-mpi.html",
+      "http://www.python.org/peps/pep-0263.html",
+      "http://www.scintilla.org/SciTE.html",
+      "http://www.scipy-lectures.org/",
+      "http://www.scipy.org/",
+      "http://www.sphinx-doc.org/en/",
+      "http://www.xavierdupre.fr/app/ensae_projects/helpsphinx/cheat_sheets.html",
+      "http://www.xavierdupre.fr/app/ensae_teaching_cs/helpsphinx/td_2a.html#rappels-de-programmation",
+      "http://www.xavierdupre.fr/site2013/index_documents.html",
+      "http://ﬂask.pocoo.org/",
+      "https://developers.google.com/protocol-buﬀers/",
+      "https://developers.google.com/protocol-buﬀers/docs/pythontutorial",
+      "https://docs.micropython.org/en/latest/pyboard/library/ujson.html",
+      "https://docs.microsoft.com/en-us/dotnet/csharp/async",
+      "https://docs.python.org/3.1/whatsnew/3.0.html#integers",
+      "https://docs.python.org/3.5/library/queue.html?highlight=queu#queue.Empty",
+      "https://docs.python.org/3.5/library/queue.html?highlight=queu#queue.Full",
+      "https://docs.python.org/3.5/library/queue.html?highlight=queu#queue.Queue",
+      "https://docs.python.org/3.5/library/queue.html?highlight=queu#queue.Queue.get",
+      "https://docs.python.org/3.5/library/queue.html?highlight=queu#queue.Queue.put",
+      "https://docs.python.org/3.5/library/threading.html?highlight=condition#threading.Event.is_set",
+      "https://docs.python.org/3.5/library/threading.html?highlight=condition#threading.Event.wait",
+      "https://docs.python.org/3.5/library/threading.html?highlight=condition#threading.Lock.acquire",
+      "https://docs.python.org/3.5/library/threading.html?highlight=condition#threading.Lock.release",
+      "https://docs.python.org/3.5/library/threading.html?highlight=condition#threading.Semaphore",
+      "https://docs.python.org/3.5/library/tkinter.html?highlight=tkinter#module-tkinter",
+      "https://docs.python.org/3.6/library/functions.html#__import__",
+      "https://docs.python.org/3.6/library/io.html#io.IOBase.ﬂush",
+      "https://docs.python.org/3.6/library/io.html?highlight=readlines#io.BuﬀeredIOBase.read",
+      "https://docs.python.org/3.6/library/io.html?highlight=readlines#io.RawIOBase.write",
+      "https://docs.python.org/3.6/library/os.path.html?highlight=os.path#module-os.path",
+      "https://docs.python.org/3.6/library/stdtypes.html#str.split",
+      "https://docs.python.org/3.6/library/tkinter.ttk.html?highlight=combobox#tkinter.ttk.Combobox",
+      "https://docs.python.org/3/glossary.html#term-bytecode",
+      "https://docs.python.org/3/glossary.html#term-generator",
+      "https://docs.python.org/3/howto/sorting.html#sortinghowto",
+      "https://docs.python.org/3/library/asyncio-task.html",
+      "https://docs.python.org/3/library/asyncio-task.html#example-hello-world-coroutine",
+      "https://docs.python.org/3/library/asyncio-task.html#future",
+      "https://docs.python.org/3/library/asyncio.html",
+      "https://docs.python.org/3/library/calendar.html",
+      "https://docs.python.org/3/library/calendar.html?highlight=calendar#module-calendar",
+      "https://docs.python.org/3/library/cgi.html",
+      "https://docs.python.org/3/library/cmath.html",
+      "https://docs.python.org/3/library/collections.html#collections.OrderedDict",
+      "https://docs.python.org/3/library/collections.html#collections.namedtuple",
+      "https://docs.python.org/3/library/collections.html#module-collections",
+      "https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.Executor",
+      "https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.Executor.map",
+      "https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.Executor.submit",
+      "https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.Future",
+      "https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.ThreadPoolExecutor",
+      "https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.as_completed",
+      "https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.wait",
+      "https://docs.python.org/3/library/concurrent.futures.html#module-concurrent.futures",
+      "https://docs.python.org/3/library/concurrent.futures.html#processpoolexecutor-example",
+      "https://docs.python.org/3/library/constants.html?highlight=none#None",
+      "https://docs.python.org/3/library/copy.html",
+      "https://docs.python.org/3/library/copy.html?highlight=copy#copy.copy",
+      "https://docs.python.org/3/library/copy.html?highlight=copy#copy.deepcopy",
+      "https://docs.python.org/3/library/csv.html",
+      "https://docs.python.org/3/library/datetime.html",
+      "https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior",
+      "https://docs.python.org/3/library/datetime.html?highlight=datetime#datetime.datetime",
+      "https://docs.python.org/3/library/datetime.html?highlight=datetime#module-datetime",
+      "https://docs.python.org/3/library/datetime.html?highlight=fromtimestamp#datetime.datetime.fromtimestamp",
+      "https://docs.python.org/3/library/datetime.html?highlight=timedelta#datetime.timedelta",
+      "https://docs.python.org/3/library/exceptions.html",
+      "https://docs.python.org/3/library/exceptions.html#Exception",
+      "https://docs.python.org/3/library/exceptions.html#StopIteration",
+      "https://docs.python.org/3/library/exceptions.html#base-classes",
+      "https://docs.python.org/3/library/exceptions.html#concrete-exceptions",
+      "https://docs.python.org/3/library/exceptions.html?highlight=indentationerror#IndentationError",
+      "https://docs.python.org/3/library/functions.html#abs",
+      "https://docs.python.org/3/library/functions.html#bool",
+      "https://docs.python.org/3/library/functions.html#built-in-functions",
+      "https://docs.python.org/3/library/functions.html#bytearray",
+      "https://docs.python.org/3/library/functions.html#bytes",
+      "https://docs.python.org/3/library/functions.html#complex",
+      "https://docs.python.org/3/library/functions.html#enumerate",
+      "https://docs.python.org/3/library/functions.html#exec",
+      "https://docs.python.org/3/library/functions.html#func-dict",
+      "https://docs.python.org/3/library/functions.html#func-frozenset",
+      "https://docs.python.org/3/library/functions.html#func-list",
+      "https://docs.python.org/3/library/functions.html#func-range",
+      "https://docs.python.org/3/library/functions.html#func-set",
+      "https://docs.python.org/3/library/functions.html#func-str",
+      "https://docs.python.org/3/library/functions.html#func-tuple",
+      "https://docs.python.org/3/library/functions.html#input",
+      "https://docs.python.org/3/library/functions.html#int",
+      "https://docs.python.org/3/library/functions.html#len",
+      "https://docs.python.org/3/library/functions.html#map",
+      "https://docs.python.org/3/library/functions.html#min",
+      "https://docs.python.org/3/library/functions.html#property",
+      "https://docs.python.org/3/library/functions.html#sorted",
+      "https://docs.python.org/3/library/functions.html#sum",
+      "https://docs.python.org/3/library/functions.html#zip",
+      "https://docs.python.org/3/library/functions.html#ﬁlter",
+      "https://docs.python.org/3/library/functions.html#ﬂoat",
+      "https://docs.python.org/3/library/functions.html?highlight=bytes#bytes",
+      "https://docs.python.org/3/library/functions.html?highlight=classmethod#classmethod",
+      "https://docs.python.org/3/library/functions.html?highlight=compile#compile",
+      "https://docs.python.org/3/library/functions.html?highlight=dir#dir",
+      "https://docs.python.org/3/library/functions.html?highlight=divmod#divmod",
+      "https://docs.python.org/3/library/functions.html?highlight=eval#compile",
+      "https://docs.python.org/3/library/functions.html?highlight=eval#eval",
+      "https://docs.python.org/3/library/functions.html?highlight=eval#exec",
+      "https://docs.python.org/3/library/functions.html?highlight=id#dir",
+      "https://docs.python.org/3/library/functions.html?highlight=id#eval",
+      "https://docs.python.org/3/library/functions.html?highlight=id#func-str",
+      "https://docs.python.org/3/library/functions.html?highlight=id#hex",
+      "https://docs.python.org/3/library/functions.html?highlight=id#id",
+      "https://docs.python.org/3/library/functions.html?highlight=id#print",
+      "https://docs.python.org/3/library/functions.html?highlight=id#repr",
+      "https://docs.python.org/3/library/functions.html?highlight=id#type",
+      "https://docs.python.org/3/library/functions.html?highlight=isinstance#isinstance",
+      "https://docs.python.org/3/library/functions.html?highlight=issubclass#issubclass",
+      "https://docs.python.org/3/library/functions.html?highlight=len#len",
+      "https://docs.python.org/3/library/functions.html?highlight=map#enumerate",
+      "https://docs.python.org/3/library/functions.html?highlight=map#func-range",
+      "https://docs.python.org/3/library/functions.html?highlight=map#map",
+      "https://docs.python.org/3/library/functions.html?highlight=map#sorted",
+      "https://docs.python.org/3/library/functions.html?highlight=map#zip",
+      "https://docs.python.org/3/library/functions.html?highlight=open#open",
+      "https://docs.python.org/3/library/functions.html?highlight=staticmethod#staticmethod",
+      "https://docs.python.org/3/library/functools.html?highlight=reduce#module-functools",
+      "https://docs.python.org/3/library/gc.html",
+      "https://docs.python.org/3/library/getopt.html",
+      "https://docs.python.org/3/library/glob.html",
+      "https://docs.python.org/3/library/glob.html?highlight=glob#module-glob",
+      "https://docs.python.org/3/library/hashlib.html",
+      "https://docs.python.org/3/library/html.parser.html",
+      "https://docs.python.org/3/library/htmllib.html",
+      "https://docs.python.org/3/library/importlib.html",
+      "https://docs.python.org/3/library/importlib.html#importlib.reload",
+      "https://docs.python.org/3/library/importlib.html?highlight=reload#module-importlib",
+      "https://docs.python.org/3/library/io.html#io.StringIO",
+      "https://docs.python.org/3/library/io.html?highlight=readlines#io.IOBase.readlines",
+      "https://docs.python.org/3/library/json.html",
+      "https://docs.python.org/3/library/json.html#json.JSONDecoder",
+      "https://docs.python.org/3/library/json.html#json.JSONEncoder",
+      "https://docs.python.org/3/library/json.html#json.dump",
+      "https://docs.python.org/3/library/keyword.html#keyword.iskeyword",
+      "https://docs.python.org/3/library/logging.html#module-logging",
+      "https://docs.python.org/3/library/math.html",
+      "https://docs.python.org/3/library/math.html?highlight=cos#math.cos",
+      "https://docs.python.org/3/library/math.html?highlight=exp#math.exp",
+      "https://docs.python.org/3/library/math.html?highlight=exp#math.log",
+      "https://docs.python.org/3/library/operator.html",
+      "https://docs.python.org/3/library/os.html",
+      "https://docs.python.org/3/library/os.html?highlight=chdir#os.chdir",
+      "https://docs.python.org/3/library/os.html?highlight=chdir#os.getcwd",
+      "https://docs.python.org/3/library/os.html?highlight=chdir#os.listdir",
+      "https://docs.python.org/3/library/os.html?highlight=chdir#os.makedirs",
+      "https://docs.python.org/3/library/os.html?highlight=chdir#os.mkdir",
+      "https://docs.python.org/3/library/os.html?highlight=chdir#os.remove",
+      "https://docs.python.org/3/library/os.html?highlight=chdir#os.rename",
+      "https://docs.python.org/3/library/os.html?highlight=chdir#os.rmdir",
+      "https://docs.python.org/3/library/os.html?highlight=chdir#os.system",
+      "https://docs.python.org/3/library/os.html?highlight=walk#os.walk",
+      "https://docs.python.org/3/library/os.path.html",
+      "https://docs.python.org/3/library/os.path.html#os.path.abspath",
+      "https://docs.python.org/3/library/os.path.html#os.path.commonpreﬁx",
+      "https://docs.python.org/3/library/os.path.html#os.path.dirname",
+      "https://docs.python.org/3/library/os.path.html#os.path.exists",
+      "https://docs.python.org/3/library/os.path.html#os.path.getatime",
+      "https://docs.python.org/3/library/os.path.html#os.path.getctime",
+      "https://docs.python.org/3/library/os.path.html#os.path.getmtime",
+      "https://docs.python.org/3/library/os.path.html#os.path.getsize",
+      "https://docs.python.org/3/library/os.path.html#os.path.isabs",
+      "https://docs.python.org/3/library/os.path.html#os.path.isdir",
+      "https://docs.python.org/3/library/os.path.html#os.path.isﬁle",
+      "https://docs.python.org/3/library/os.path.html#os.path.join",
+      "https://docs.python.org/3/library/os.path.html#os.path.split",
+      "https://docs.python.org/3/library/os.path.html#os.path.splitext",
+      "https://docs.python.org/3/library/othergui.html#other-gui-packages",
+      "https://docs.python.org/3/library/pathlib.html",
+      "https://docs.python.org/3/library/pickle.html",
+      "https://docs.python.org/3/library/pickle.html#object.__getstate__",
+      "https://docs.python.org/3/library/pickle.html#object.__setstate__",
+      "https://docs.python.org/3/library/pickle.html?highlight=__getstate__#object.__getstate__",
+      "https://docs.python.org/3/library/pickle.html?highlight=__setstate__#object.__setstate__",
+      "https://docs.python.org/3/library/proﬁle.html",
+      "https://docs.python.org/3/library/pydoc.html",
+      "https://docs.python.org/3/library/random.html",
+      "https://docs.python.org/3/library/random.html#random.getrandbits",
+      "https://docs.python.org/3/library/re.html",
+      "https://docs.python.org/3/library/re.html?highlight=re#module-re",
+      "https://docs.python.org/3/library/re.html?highlight=re#re.Match",
+      "https://docs.python.org/3/library/re.html?highlight=re#re.compile",
+      "https://docs.python.org/3/library/re.html?highlight=re#re.match",
+      "https://docs.python.org/3/library/re.html?highlight=re#re.search",
+      "https://docs.python.org/3/library/re.html?highlight=re#re.sub",
+      "https://docs.python.org/3/library/re.html?highlight=re#regular-expression-syntax",
+      "https://docs.python.org/3/library/shutil.html",
+      "https://docs.python.org/3/library/shutil.html?highlight=shutil#shutil.copy",
+      "https://docs.python.org/3/library/sqlite3.html",
+      "https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not",
+      "https://docs.python.org/3/library/stdtypes.html#bytes",
+      "https://docs.python.org/3/library/stdtypes.html#bytes-methods",
+      "https://docs.python.org/3/library/stdtypes.html#comparisons",
+      "https://docs.python.org/3/library/stdtypes.html#frozenset",
+      "https://docs.python.org/3/library/stdtypes.html#internal-objects",
+      "https://docs.python.org/3/library/stdtypes.html#mutable-sequence-types",
+      "https://docs.python.org/3/library/stdtypes.html#numeric-types-int-ﬂoat-complex",
+      "https://docs.python.org/3/library/stdtypes.html#old-string-formatting",
+      "https://docs.python.org/3/library/stdtypes.html#set",
+      "https://docs.python.org/3/library/stdtypes.html#str.format",
+      "https://docs.python.org/3/library/stdtypes.html#str.join",
+      "https://docs.python.org/3/library/stdtypes.html#string-methods",
+      "https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str",
+      "https://docs.python.org/3/library/stdtypes.html#tuple",
+      "https://docs.python.org/3/library/stdtypes.html#typesseq-common",
+      "https://docs.python.org/3/library/stdtypes.html?highlight=__dict__#object.__dict__",
+      "https://docs.python.org/3/library/stdtypes.html?highlight=copy#dict.copy",
+      "https://docs.python.org/3/library/stdtypes.html?highlight=encode#bytes.decode",
+      "https://docs.python.org/3/library/stdtypes.html?highlight=encode#str.encode",
+      "https://docs.python.org/3/library/stdtypes.html?highlight=immutable#immutable-sequence-types",
+      "https://docs.python.org/3/library/stdtypes.html?highlight=split#str.split",
+      "https://docs.python.org/3/library/stdtypes.html?highlight=ﬁnd#str.ﬁnd",
+      "https://docs.python.org/3/library/string.html",
+      "https://docs.python.org/3/library/struct.html",
+      "https://docs.python.org/3/library/struct.html?highlight=pack#format-characters",
+      "https://docs.python.org/3/library/struct.html?highlight=pack#struct.pack",
+      "https://docs.python.org/3/library/struct.html?highlight=pack#struct.unpack",
+      "https://docs.python.org/3/library/sys.html",
+      "https://docs.python.org/3/library/sys.html#sys.path",
+      "https://docs.python.org/3/library/sys.html?highlight=modules#sys.modules",
+      "https://docs.python.org/3/library/sys.html?highlight=sys#module-sys",
+      "https://docs.python.org/3/library/threading.html",
+      "https://docs.python.org/3/library/threading.html?highlight=condition#threading.Condition",
+      "https://docs.python.org/3/library/threading.html?highlight=condition#threading.Lock",
+      "https://docs.python.org/3/library/threading.html?highlight=event#threading.Event",
+      "https://docs.python.org/3/library/time.html",
+      "https://docs.python.org/3/library/time.html#time.sleep",
+      "https://docs.python.org/3/library/tk.html",
+      "https://docs.python.org/3/library/tkinter.html",
+      "https://docs.python.org/3/library/tkinter.html#the-packer",
+      "https://docs.python.org/3/library/tkinter.tix.html",
+      "https://docs.python.org/3/library/tkinter.tix.html#tkinter.tix.DirTree",
+      "https://docs.python.org/3/library/tkinter.tix.html#tkinter.tix.FileSelectBox",
+      "https://docs.python.org/3/library/tkinter.ttk.html",
+      "https://docs.python.org/3/library/tkinter.ttk.html#treeview",
+      "https://docs.python.org/3/library/tkinter.ttk.html#ttk-combobox",
+      "https://docs.python.org/3/library/tkinter.ttk.html#ttk-notebook",
+      "https://docs.python.org/3/library/tkinter.ttk.html#ttk-progressbar",
+      "https://docs.python.org/3/library/traceback.html",
+      "https://docs.python.org/3/library/traceback.html#traceback.extract_tb",
+      "https://docs.python.org/3/library/unittest.html",
+      "https://docs.python.org/3/library/urllib.html",
+      "https://docs.python.org/3/library/warnings.html",
+      "https://docs.python.org/3/library/warnings.html#warning-categories",
+      "https://docs.python.org/3/library/warnings.html#warnings.catch_warnings",
+      "https://docs.python.org/3/library/xml.dom.html",
+      "https://docs.python.org/3/library/xml.html?highlight=xml#module-xml",
+      "https://docs.python.org/3/library/xml.sax.html",
+      "https://docs.python.org/3/library/zipﬁle.html",
+      "https://docs.python.org/3/library/zipﬁle.html#zipﬁle.ZIP_DEFLATED",
+      "https://docs.python.org/3/library/zipﬁle.html#zipﬁle.ZIP_STORED",
+      "https://docs.python.org/3/library/zipﬁle.html#zipﬁle.ZipFile",
+      "https://docs.python.org/3/library/zipﬁle.html#zipﬁle.ZipFile.write",
+      "https://docs.python.org/3/py-modindex.html",
+      "https://docs.python.org/3/reference/compound_stmts.html#except",
+      "https://docs.python.org/3/reference/compound_stmts.html#the-with-statement",
+      "https://docs.python.org/3/reference/compound_stmts.html#try",
+      "https://docs.python.org/3/reference/datamodel.html#object.__class_getitem__",
+      "https://docs.python.org/3/reference/datamodel.html#object.__radd__",
+      "https://docs.python.org/3/reference/datamodel.html#types",
+      "https://docs.python.org/3/reference/datamodel.html?highlight=_slots__#object.__slots__",
+      "https://docs.python.org/3/reference/expressions.html#operator-precedence",
+      "https://docs.python.org/3/reference/grammar.html",
+      "https://docs.python.org/3/reference/lexical_analysis.html",
+      "https://docs.python.org/3/reference/lexical_analysis.html#keywords",
+      "https://docs.python.org/3/reference/lexical_analysis.html#string-and-bytes-literals",
+      "https://docs.python.org/3/using/cmdline.html#envvar-PYTHONPATH",
+      "https://docs.python.org/3/using/windows.html#compiling-python-on-windows",
+      "https://docs.python.org/3/whatsnew/3.0.html#integers",
+      "https://docs.python.org/3/whatsnew/3.5.html?highlight=async#whatsnew-pep-492",
+      "https://en.wikipedia.org/wiki/C_(programming_language",
+      "https://en.wikipedia.org/wiki/Data_buﬀer",
+      "https://en.wikipedia.org/wiki/Global_interpreter_lock",
+      "https://en.wikipedia.org/wiki/Linux",
+      "https://en.wikipedia.org/wiki/Synchronous_programming_language",
+      "https://fr.wikipedia.org/wiki/Algorithme_de_Strassen",
+      "https://fr.wikipedia.org/wiki/American_Standard_Code_for_Information_Interchange",
+      "https://fr.wikipedia.org/wiki/Asynchronisme",
+      "https://fr.wikipedia.org/wiki/Boucle_inﬁnie",
+      "https://fr.wikipedia.org/wiki/C%2B%2B",
+      "https://fr.wikipedia.org/wiki/C_(langage",
+      "https://fr.wikipedia.org/wiki/C_sharp",
+      "https://fr.wikipedia.org/wiki/Calcul_distribu%C3%A9",
+      "https://fr.wikipedia.org/wiki/Codage_des_caract%C3%A8res",
+      "https://fr.wikipedia.org/wiki/Comma-separated_values",
+      "https://fr.wikipedia.org/wiki/Crible_d’%C3%89ratosth%C3%A8ne",
+      "https://fr.wikipedia.org/wiki/Expression_rationnelle",
+      "https://fr.wikipedia.org/wiki/Extensible_Markup_Language",
+      "https://fr.wikipedia.org/wiki/Fichier_binaire",
+      "https://fr.wikipedia.org/wiki/Fichier_texte",
+      "https://fr.wikipedia.org/wiki/Futures_(informatique",
+      "https://fr.wikipedia.org/wiki/Historique_(informatique",
+      "https://fr.wikipedia.org/wiki/Horodatage",
+      "https://fr.wikipedia.org/wiki/Hypertext_Markup_Language",
+      "https://fr.wikipedia.org/wiki/It%C3%A9rateur",
+      "https://fr.wikipedia.org/wiki/Java",
+      "https://fr.wikipedia.org/wiki/JavaScript_Object_Notation",
+      "https://fr.wikipedia.org/wiki/Liste_cha%C3%AEn%C3%A9e",
+      "https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Monte-Carlo",
+      "https://fr.wikipedia.org/wiki/MPEG-1/2_Audio_Layer_III",
+      "https://fr.wikipedia.org/wiki/Microsoft_Excel",
+      "https://fr.wikipedia.org/wiki/OpenMP",
+      "https://fr.wikipedia.org/wiki/Patron_de_conception",
+      "https://fr.wikipedia.org/wiki/Perl_(langage",
+      "https://fr.wikipedia.org/wiki/Pile_d%27ex%C3%A9cution",
+      "https://fr.wikipedia.org/wiki/Point_d%27entr%C3%A9e",
+      "https://fr.wikipedia.org/wiki/Port_(logiciel",
+      "https://fr.wikipedia.org/wiki/Portable_Document_Format",
+      "https://fr.wikipedia.org/wiki/Protocol_Buﬀers",
+      "https://fr.wikipedia.org/wiki/Ramasse-miettes_(informatique",
+      "https://fr.wikipedia.org/wiki/Representational_state_transfer",
+      "https://fr.wikipedia.org/wiki/Ressource_(informatique",
+      "https://fr.wikipedia.org/wiki/S%C3%A9rialisation",
+      "https://fr.wikipedia.org/wiki/Shebang",
+      "https://fr.wikipedia.org/wiki/Style_d%27indentation",
+      "https://fr.wikipedia.org/wiki/Tabulation-separated_values",
+      "https://fr.wikipedia.org/wiki/Thread_(informatique",
+      "https://fr.wikipedia.org/wiki/UTF-8",
+      "https://fr.wikipedia.org/wiki/Unicode",
+      "https://fr.wikipedia.org/wiki/Windows-1252",
+      "https://fr.wikipedia.org/wiki/ZIP_(format_de_ﬁchier",
+      "https://freeze.readthedocs.org/en/latest/",
+      "https://github.com/",
+      "https://github.com/cloudpipe/cloudpickle",
+      "https://github.com/esnme/ultrajson",
+      "https://github.com/etetoolkit/ete/commits/master",
+      "https://github.com/google/protobuf/releases",
+      "https://github.com/google/protobuf/releases/download/v{0",
+      "https://github.com/kivy/pyjnius",
+      "https://github.com/pyqt/python-qt5",
+      "https://github.com/pythonnet/pythonnet",
+      "https://github.com/wxWidgets/wxWidgets",
+      "https://gmpy2.readthedocs.org/en/latest/overview.html",
+      "https://homes.cs.washington.edu/~jmschr/lectures/Parallel_Processing_in_Python.html",
+      "https://magic.io/blog/uvloop-blazing-fast-python-networking/",
+      "https://msdn.microsoft.com/fr-fr/library/hh191443(v=vs.120",
+      "https://pandas.pydata.org/pandas-docs/stable/",
+      "https://pip.pypa.io/en/latest/reference/pip_freeze.html",
+      "https://pip.pypa.io/en/stable/",
+      "https://pyformat.info/",
+      "https://pypi.python.org/pypi/dill",
+      "https://pypi.python.org/pypi/mutagen",
+      "https://pypi.python.org/pypi/openpyxl",
+      "https://pypi.python.org/pypi/reportlab",
+      "https://pypi.python.org/pypi/scipy",
+      "https://pypi.python.org/pypi/tensorﬂow/",
+      "https://pythonhosted.org/joblib/",
+      "https://scikit-learn.org/",
+      "https://uvloop.readthedocs.io/user/index.html",
+      "https://wiki.python.org/moin/DictionaryKeys",
+      "https://www.numpy.org/",
+      "https://www.py4j.org/",
+      "https://www.python.org/",
+      "https://www.python.org/dev/peps/pep-0343/",
+      "https://www.python.org/dev/peps/pep-0498/",
+      "https://www.python.org/download/releases/2.3/mro/",
+      "https://wxpython.org/"
+    ],
+    "rights_signals_to_review": [
+      {
+        "pdf_page": 254,
+        "signals": 1,
+        "first_match_context": "p1 retourne des informations sur n’importe quel module installé, sa version, sa license\npip show pandas\nOn peut également l’obtenir depuis l’interpréteur python\nimport pip\npip.main([\"show\", \"pandas\"])\nExemple\n334 http://www.lfd.uci.edu/~gohlke/pythonlibs/\n1 http://fr.wikipedia.org/wiki/Variable_d’environne"
+      },
+      {
+        "pdf_page": 255,
+        "signals": 1,
+        "first_match_context": "a.org\nAuthor: The PyData Development Team\nAuthor-email: pydata@googlegroups.com\nLicense: BSD\nLocation: c:\\python35_x64\\lib\\site-packages\nRequires: python-dateutil, pytz, numpy\nOn utilise également pip freeze pour répliquer l’environnement dans lequel on a développé un programme. pip\nfreeze2 produit la list"
+      },
+      {
+        "pdf_page": 288,
+        "signals": 1,
+        "first_match_context": "leur code source avant d’en choisir une github/wxPython438 github/PyQt5439. La licence\nde wxPython440 est plus souple. D’autres alternatives sont disponibles à Other Graphical User Interface Packages441.\nLe fonctionnement des interfaces graphiques sous un module ou un autre est presque identique. C’est po"
+      }
+    ]
+  },
+  {
+    "path": "Les cours en pdf/Cours-Complet-HTML-et-CSS-2020-fdvhe8.pdf",
+    "bytes": 19651231,
+    "sha256": "9f01108dd90a01dc5b58a36d911b6c4c884a33a1b414720b91074b857903e5eb",
+    "status": "a_confirmer",
+    "original_url": null,
+    "rights": "unknown",
+    "publication_allowed": false,
+    "scope": "Metadata, outline and textual signals only; not a scientific or rights review.",
+    "pages": 837,
+    "metadata_declared_in_file": {
+      "format": "PDF 1.7",
+      "title": "",
+      "author": "Pierre GIRAUD",
+      "subject": "",
+      "keywords": "",
+      "creator": "Microsoft Word",
+      "producer": "",
+      "creationDate": "D:20191201155052+00'00'",
+      "modDate": "D:20191201155052+00'00'",
+      "trapped": "",
+      "encryption": null
+    },
+    "encrypted": false,
+    "outline": [
+      [
+        1,
+        "Sommaire",
+        2
+      ],
+      [
+        1,
+        "Préambule",
+        5
+      ],
+      [
+        2,
+        "De quoi traite ce cours ?",
+        5
+      ],
+      [
+        2,
+        "Quels sont les objectifs du cours et à qui s’adresse-t-il ?",
+        5
+      ],
+      [
+        2,
+        "Philosophie du cours (méthodologie / pédagogie)",
+        5
+      ],
+      [
+        2,
+        "Plan du cours",
+        6
+      ],
+      [
+        1,
+        "Introduction au HTML et au CSS",
+        8
+      ],
+      [
+        2,
+        "HTML et CSS : deux langages incontournables",
+        8
+      ],
+      [
+        2,
+        "Quelles alternatives à l’apprentissage des langages informatiques ?",
+        10
+      ],
+      [
+        3,
+        "Solution n 1 : faire appel à un développeur externe",
+        10
+      ],
+      [
+        3,
+        "Solution n 2 : Utiliser un CMS",
+        12
+      ],
+      [
+        3,
+        "Solution n 3 : la création avec un éditeur WYSIWIG",
+        12
+      ],
+      [
+        2,
+        "En résumé : apprendre à coder, ce n’est pas que pour les développeurs !",
+        13
+      ],
+      [
+        1,
+        "Définition et utilisation du HTML et du CSS",
+        15
+      ],
+      [
+        2,
+        "Le HTML : langage de balisage",
+        15
+      ],
+      [
+        2,
+        "Le CSS : langage de styles",
+        17
+      ],
+      [
+        2,
+        "A retenir : n’utilisez pas le HTML pour mettre en forme vos contenus !",
+        17
+      ],
+      [
+        1,
+        "Histoire et évolution de l’informatique et du web",
+        21
+      ],
+      [
+        2,
+        "L’informatique, un domaine en constante et rapide évolution",
+        21
+      ],
+      [
+        2,
+        "Langages de programmation : création et évolution",
+        21
+      ],
+      [
+        2,
+        "Les versions actuelles du HTML et CSS",
+        23
+      ],
+      [
+        1,
+        "Local, préproduction et production",
+        25
+      ],
+      [
+        2,
+        "Que signifie travailler en « local » ? Travailler en « production » ?",
+        25
+      ],
+      [
+        2,
+        "Quand travailler en local ou en production ?",
+        25
+      ],
+      [
+        2,
+        "Du local à la préprod, de la préprod à la prod, de la prod au local",
+        25
+      ],
+      [
+        1,
+        "Choix et installation de l’éditeur de texte",
+        27
+      ],
+      [
+        2,
+        "Qu’est-ce qu’un éditeur de texte ?",
+        27
+      ],
+      [
+        2,
+        "Comment bien choisir son éditeur de texte ?",
+        27
+      ],
+      [
+        2,
+        "Logiciel éditeur de texte contre éditeur en ligne",
+        28
+      ],
+      [
+        1,
+        "Éléments, balises et attributs HTML",
+        31
+      ],
+      [
+        2,
+        "Les éléments HTML",
+        31
+      ],
+      [
+        2,
+        "Les balises HTML",
+        31
+      ],
+      [
+        2,
+        "Les attributs HTML",
+        33
+      ],
+      [
+        1,
+        "Structure minimale d’une page HTML valide",
+        35
+      ],
+      [
+        2,
+        "La structure minimale d’une page HTML",
+        35
+      ],
+      [
+        2,
+        "Le DOCTYPE",
+        36
+      ],
+      [
+        2,
+        "L’élément HTML",
+        36
+      ],
+      [
+        2,
+        "Les éléments head et body",
+        36
+      ],
+      [
+        2,
+        "Les éléments title et meta",
+        37
+      ],
+      [
+        2,
+        "Un mot sur l’imbrication des balises et des éléments",
+        38
+      ],
+      [
+        1,
+        "Enregistrement et affichage d’une page HTML",
+        39
+      ],
+      [
+        2,
+        "L’enregistrement de notre fichier",
+        39
+      ],
+      [
+        2,
+        "Afficher le résultat d’un code HTML dans le navigateur",
+        40
+      ],
+      [
+        1,
+        "L’indentation et les commentaires en HTML",
+        41
+      ],
+      [
+        2,
+        "Retours à la ligne et indentation",
+        41
+      ],
+      [
+        2,
+        "Définition et utilité des commentaires en HTML",
+        42
+      ],
+      [
+        2,
+        "Syntaxe et écriture des commentaires en HTML",
+        43
+      ],
+      [
+        2,
+        "Mise en garde : ne placez pas d’informations sensibles en commentaire !",
+        44
+      ],
+      [
+        1,
+        "Titres et paragraphes en HTML",
+        46
+      ],
+      [
+        2,
+        "Pourquoi différencier titres et paragraphes en HTML ?",
+        46
+      ],
+      [
+        2,
+        "Définition de titres en HTML",
+        46
+      ],
+      [
+        2,
+        "Définition de paragraphes en HTML",
+        48
+      ],
+      [
+        1,
+        "Espaces et retours à la ligne en HTML",
+        50
+      ],
+      [
+        2,
+        "Les espaces et les retours à la ligne dans le code ne sont pas rendus",
+        50
+      ],
+      [
+        2,
+        "Les retours à la ligne en HTML",
+        51
+      ],
+      [
+        2,
+        "Les changements de thématique en HTML",
+        51
+      ],
+      [
+        2,
+        "La gestion des espaces en HTML",
+        52
+      ],
+      [
+        3,
+        "L’élément HTML pre",
+        53
+      ],
+      [
+        3,
+        "Les entités HTML",
+        54
+      ],
+      [
+        1,
+        "Définir le niveau d’importance des contenus textuels en HTML",
+        56
+      ],
+      [
+        2,
+        "La problématique des niveaux d’importance des textes",
+        56
+      ],
+      [
+        2,
+        "Indiquer qu’un texte est très important avec l’élément strong",
+        56
+      ],
+      [
+        2,
+        "Mettre un texte en emphase avec l’élément em",
+        57
+      ],
+      [
+        2,
+        "Mettre un contenu pertinent en relief avec l’élément mark",
+        58
+      ],
+      [
+        1,
+        "Créer des listes en HTML",
+        60
+      ],
+      [
+        2,
+        "Qu’est-ce qu’une liste HTML ? A quoi servent les listes ?",
+        60
+      ],
+      [
+        2,
+        "Les listes non ordonnées",
+        60
+      ],
+      [
+        2,
+        "Les listes ordonnées",
+        61
+      ],
+      [
+        3,
+        "Les attributs HTML des listes ordonnées",
+        63
+      ],
+      [
+        2,
+        "Les listes de définitions",
+        68
+      ],
+      [
+        2,
+        "L’imbrication de listes",
+        69
+      ],
+      [
+        1,
+        "Créer des liens en HTML",
+        71
+      ],
+      [
+        2,
+        "Définition d’un lien HTML",
+        71
+      ],
+      [
+        2,
+        "Création de liens : l’élément a et son attribut href",
+        71
+      ],
+      [
+        2,
+        "Créer des liens externes en HTML",
+        72
+      ],
+      [
+        2,
+        "Créer des liens internes en HTML",
+        73
+      ],
+      [
+        3,
+        "Explication du fonctionnement des liens internes",
+        73
+      ],
+      [
+        3,
+        "Exemples pratiques de création de liens internes",
+        76
+      ],
+      [
+        2,
+        "Ouvrir un lien dans un nouvel onglet grâce à l’attribut target",
+        79
+      ],
+      [
+        2,
+        "Créer des liens vers une autre partie d’une même page en HTML",
+        81
+      ],
+      [
+        2,
+        "Utiliser une image en ancre de lien HTML",
+        83
+      ],
+      [
+        1,
+        "Envoi de mails et téléchargement de fichiers",
+        84
+      ],
+      [
+        2,
+        "Utiliser l’élément a pour permettre l’envoi d’un mail",
+        84
+      ],
+      [
+        2,
+        "Utiliser l’élément a pour permettre le téléchargement d’un fichier",
+        85
+      ],
+      [
+        1,
+        "Compatibilité, support et validation du code",
+        87
+      ],
+      [
+        2,
+        "La comptabilité intra-navigateur, inter-navigateurs et relatives aux différents appareils du code",
+        87
+      ],
+      [
+        2,
+        "Les entités HTML",
+        88
+      ],
+      [
+        2,
+        "Tester la validité de son code",
+        89
+      ],
+      [
+        1,
+        "Sélecteurs et propriétés CSS",
+        91
+      ],
+      [
+        2,
+        "Les sélecteurs CSS : définition",
+        91
+      ],
+      [
+        2,
+        "Les propriétés CSS : définition",
+        91
+      ],
+      [
+        2,
+        "Les déclarations CSS : premier exemple pratique",
+        92
+      ],
+      [
+        1,
+        "Où écrire le code CSS ?",
+        94
+      ],
+      [
+        2,
+        "Méthode n 1 : écrire le CSS au sein du fichier HTML, dans un élément style",
+        94
+      ],
+      [
+        2,
+        "Méthode n 2 : déclarer le CSS au sein du fichier HTML, dans des attributs style",
+        96
+      ],
+      [
+        2,
+        "Méthode n 3 : écrire le CSS dans un fichier séparé",
+        97
+      ],
+      [
+        1,
+        "Commentaires et indentation en CSS",
+        100
+      ],
+      [
+        2,
+        "Commenter le code CSS",
+        100
+      ],
+      [
+        2,
+        "Indenter en CSS",
+        101
+      ],
+      [
+        1,
+        "Sélecteurs CSS simples et combinateurs",
+        102
+      ],
+      [
+        2,
+        "Les sélecteurs CSS éléments ou sélecteurs « simples »",
+        102
+      ],
+      [
+        2,
+        "Comprendre les limitations des sélecteurs CSS simples",
+        103
+      ],
+      [
+        2,
+        "Introduction aux sélecteurs CSS complexes et combinateurs",
+        103
+      ],
+      [
+        3,
+        "Sélectionner tous les éléments avec le sélecteur CSS universel ou sélecteur étoile (*)",
+        104
+      ],
+      [
+        3,
+        "Appliquer des styles à plusieurs éléments avec le caractère virgule (,)",
+        105
+      ],
+      [
+        3,
+        "Utiliser plusieurs sélecteurs CSS à la suite",
+        106
+      ],
+      [
+        3,
+        "Appliquer des styles aux enfants directs d’un autre élément",
+        107
+      ],
+      [
+        3,
+        "Sélectionner l’élément suivant directement un autre élément en CSS",
+        108
+      ],
+      [
+        3,
+        "Sélectionner tous les éléments suivant un autre élément en CSS",
+        109
+      ],
+      [
+        3,
+        "Résumé des caractères spéciaux permettant de combiner des sélecteurs et signification",
+        111
+      ],
+      [
+        1,
+        "Les attributs HTML class et id et les sélecteurs CSS associés",
+        112
+      ],
+      [
+        2,
+        "Présentation des attributs HTML class et id et cas d’utilisation",
+        112
+      ],
+      [
+        2,
+        "Premier exemple d’utilisation des attributs HTML class et id et des sélecteurs CSS associés",
+        112
+      ],
+      [
+        2,
+        "Class vs id : Quelles différences et quel attribut utiliser ?",
+        114
+      ],
+      [
+        3,
+        "Utilisation des classes en HTML et en CSS",
+        114
+      ],
+      [
+        3,
+        "Utilisation des id en HTML et en CSS",
+        114
+      ],
+      [
+        2,
+        "Plus d’exemples d’utilisation des attributs class et id en HTML et des sélecteurs CSS associés",
+        115
+      ],
+      [
+        3,
+        "Attribuer un attribut class et un attribut id à un élément HTML",
+        115
+      ],
+      [
+        3,
+        "Un point sur l’ordre de priorité d’application de styles CSS",
+        117
+      ],
+      [
+        3,
+        "Attribuer plusieurs attributs class à un élément HTML",
+        118
+      ],
+      [
+        1,
+        "Ordre d’application (cascade) et héritage des règles en CSS",
+        121
+      ],
+      [
+        2,
+        "Comprendre l’importance d’établir un ordre d’application des règles CSS : le problème des conflits",
+        121
+      ],
+      [
+        2,
+        "Le mécanisme de cascade CSS",
+        123
+      ],
+      [
+        3,
+        "Le mot clef !important",
+        123
+      ],
+      [
+        3,
+        "Le degré de précision du sélecteur",
+        125
+      ],
+      [
+        3,
+        "L’ordre d’écriture des règles",
+        127
+      ],
+      [
+        2,
+        "L’héritage en CSS",
+        131
+      ],
+      [
+        2,
+        "Conclusion sur les mécanismes de cascade et d’héritage en CSS",
+        136
+      ],
+      [
+        1,
+        "Les éléments HTML div et span",
+        137
+      ],
+      [
+        2,
+        "Le HTML et la valeur sémantique des éléments",
+        137
+      ],
+      [
+        2,
+        "Quels usages pour les éléments div et span ?",
+        137
+      ],
+      [
+        2,
+        "Exemple d’utilisation de l’élément div",
+        137
+      ],
+      [
+        2,
+        "Exemple d’utilisation de l’élément span",
+        139
+      ],
+      [
+        2,
+        "Les éléments div et span et les attributs class et id",
+        141
+      ],
+      [
+        2,
+        "Quelles différences entre les éléments div et span et quand utiliser l’un plutôt que l’autre ?",
+        144
+      ],
+      [
+        1,
+        "Les niveaux ou types d’éléments block et inline",
+        145
+      ],
+      [
+        2,
+        "Les niveaux ou « types » d’éléments HTML",
+        145
+      ],
+      [
+        2,
+        "Comprendre comment est défini le type d’affichage d’un élément HTML",
+        145
+      ],
+      [
+        2,
+        "Rapide introduction au modèle des boites",
+        146
+      ],
+      [
+        2,
+        "Les éléments de type inline",
+        147
+      ],
+      [
+        2,
+        "Les éléments de type block",
+        148
+      ],
+      [
+        2,
+        "Les autres valeurs de la propriété display",
+        150
+      ],
+      [
+        1,
+        "Notations complètes (longhand) et raccourcies (shorthand) en CSS",
+        152
+      ],
+      [
+        2,
+        "Définition d’une notation CSS raccourcie ou notation « short hand »",
+        152
+      ],
+      [
+        2,
+        "L’ordre de déclaration des valeurs des propriétés short hand",
+        153
+      ],
+      [
+        2,
+        "Que se passe-t-il en cas d’oubli de déclaration de certaines valeurs dans les notations raccourcies ?",
+        153
+      ],
+      [
+        2,
+        "Les limites des propriétés short hand par rapport aux notations long hand",
+        155
+      ],
+      [
+        2,
+        "Quelques notations short hand courantes et les propriétés long hand associées",
+        156
+      ],
+      [
+        1,
+        "La propriété CSS font-family et les Google Fonts",
+        159
+      ],
+      [
+        2,
+        "La propriété CSS font-family : définition et exemples d’utilisation",
+        159
+      ],
+      [
+        2,
+        "Les web safe fonts et les familles génériques",
+        160
+      ],
+      [
+        2,
+        "Définition, intégration et utilisation des Google Fonts",
+        162
+      ],
+      [
+        1,
+        "Autres propriétés CSS liées à la police",
+        169
+      ],
+      [
+        2,
+        "La propriété font-size",
+        169
+      ],
+      [
+        3,
+        "Les valeurs de type « mot clef »",
+        170
+      ],
+      [
+        3,
+        "Les valeurs de type « longueur »",
+        173
+      ],
+      [
+        3,
+        "Les valeurs de type « pourcentage »",
+        177
+      ],
+      [
+        3,
+        "Les valeurs universelles",
+        179
+      ],
+      [
+        2,
+        "La propriété font-weight",
+        180
+      ],
+      [
+        2,
+        "La propriété font-style",
+        181
+      ],
+      [
+        2,
+        "La notation raccourcie font",
+        183
+      ],
+      [
+        1,
+        "Les propriétés CSS liées au texte",
+        187
+      ],
+      [
+        2,
+        "La propriété text-align",
+        187
+      ],
+      [
+        2,
+        "La propriété text-transform",
+        189
+      ],
+      [
+        2,
+        "La propriété text-decoration",
+        190
+      ],
+      [
+        2,
+        "La propriété text-indent",
+        193
+      ],
+      [
+        2,
+        "La propriété text-shadow",
+        194
+      ],
+      [
+        1,
+        "Gestion des interlignes et des espaces",
+        198
+      ],
+      [
+        2,
+        "La propriété line-height",
+        198
+      ],
+      [
+        2,
+        "La propriété letter-spacing",
+        200
+      ],
+      [
+        2,
+        "La propriété word-spacing",
+        201
+      ],
+      [
+        1,
+        "Gestion de la couleur et de l’opacité des textes",
+        204
+      ],
+      [
+        2,
+        "Les valeurs de type « nom de couleur »",
+        204
+      ],
+      [
+        3,
+        "Les 16 premières couleurs normalisées",
+        204
+      ],
+      [
+        2,
+        "Avantages et limitations des valeurs de type « nom de couleur »",
+        212
+      ],
+      [
+        2,
+        "Les notations de type RGB",
+        213
+      ],
+      [
+        2,
+        "Les valeurs de type hexadécimales",
+        216
+      ],
+      [
+        2,
+        "Les notations de type HSL",
+        220
+      ],
+      [
+        2,
+        "L’opacité des éléments et des textes en CSS",
+        224
+      ],
+      [
+        3,
+        "Gérer l’opacité des éléments avec la propriété opacity",
+        225
+      ],
+      [
+        3,
+        "Gérer l’opacité des textes avec les notations RGBa ou HSLa",
+        227
+      ],
+      [
+        1,
+        "Le modèle des boites",
+        231
+      ],
+      [
+        2,
+        "Le concept de « boites » et le modèle des boites",
+        231
+      ],
+      [
+        2,
+        "Les propriétés CSS liées aux différentes boites",
+        231
+      ],
+      [
+        2,
+        "Le modèle des boites et le positionnement",
+        232
+      ],
+      [
+        1,
+        "Largeur (width) et hauteur (height) de la boite de contenu des éléments HTML",
+        233
+      ],
+      [
+        2,
+        "L’impact du type d’affichage d’un élément sur ses dimensions",
+        233
+      ],
+      [
+        2,
+        "Les types de valeur des propriétés width et height et les problèmes de dépassement",
+        235
+      ],
+      [
+        3,
+        "Problème de dépassement n 1 : l’élément dépasse de son parent",
+        235
+      ],
+      [
+        3,
+        "Problème de dépassement n 2 : le contenu dépasse de l’élément",
+        241
+      ],
+      [
+        3,
+        "Problème de dépassement n 3 : l’élément dépasse globalement de son parent",
+        243
+      ],
+      [
+        1,
+        "Gestion des marges internes (« padding ») en CSS",
+        246
+      ],
+      [
+        2,
+        "La propriété CSS padding",
+        246
+      ],
+      [
+        2,
+        "Ajouter une même marge interne de chaque côté d’un élément",
+        246
+      ],
+      [
+        2,
+        "Définir des marges internes différentes de chaque côté d’un élément",
+        248
+      ],
+      [
+        2,
+        "L’effet du padding sur les éléments environnants",
+        249
+      ],
+      [
+        1,
+        "Gestion des bordures en CSS",
+        252
+      ],
+      [
+        2,
+        "Les caractéristiques des bordures en CSS",
+        252
+      ],
+      [
+        3,
+        "Définir la largeur ou l’épaisseur d’une bordure",
+        252
+      ],
+      [
+        3,
+        "Choisir le style d’une bordure",
+        252
+      ],
+      [
+        3,
+        "Définir la couleur d’une bordure",
+        253
+      ],
+      [
+        2,
+        "Exemples de création de bordures en CSS",
+        254
+      ],
+      [
+        3,
+        "Définir des bordures différentes pour chaque côté d’un élément",
+        255
+      ],
+      [
+        3,
+        "Créer des bordures semi transparentes",
+        258
+      ],
+      [
+        2,
+        "Les bordures dans le modèle des boites",
+        260
+      ],
+      [
+        1,
+        "Gestion des marges externes en CSS",
+        261
+      ],
+      [
+        2,
+        "La propriété CSS margin",
+        261
+      ],
+      [
+        2,
+        "Ajouter une même marge externe de chaque côté d’un élément",
+        261
+      ],
+      [
+        2,
+        "Définir des marges externes différentes de chaque côté d’un élément",
+        263
+      ],
+      [
+        2,
+        "La fusion ou « collapsing » des marges externes verticales",
+        265
+      ],
+      [
+        3,
+        "La fusion des marges externes d’éléments consécutifs",
+        265
+      ],
+      [
+        3,
+        "La fusion des marges entre un élément parent et son premier et dernier enfant",
+        267
+      ],
+      [
+        3,
+        "Fusion des marges d’un bloc vide",
+        269
+      ],
+      [
+        2,
+        "Utiliser margin pour centrer un élément dans son parent",
+        270
+      ],
+      [
+        1,
+        "La propriété CSS box-sizing",
+        274
+      ],
+      [
+        2,
+        "Les interactions entre les différentes propriétés du modèle des boites",
+        274
+      ],
+      [
+        2,
+        "Le fonctionnement de la propriété box-sizing",
+        274
+      ],
+      [
+        2,
+        "Exemple d’utilisation de la propriété box-sizing",
+        274
+      ],
+      [
+        1,
+        "Créer des bordures arrondies en CSS",
+        277
+      ],
+      [
+        2,
+        "Comment sont définis les arrondis avec border-radius ?",
+        277
+      ],
+      [
+        2,
+        "La propriété border-radius et les valeurs en pourcentage (%)",
+        281
+      ],
+      [
+        2,
+        "Définir des bordures arrondies différentes",
+        283
+      ],
+      [
+        2,
+        "La gestion des valeurs d’arrondis trop grandes (valeurs aberrantes)",
+        287
+      ],
+      [
+        3,
+        "Définition d’une valeur aberrante pour border-radius",
+        287
+      ],
+      [
+        3,
+        "Trouver les valeurs corrigées automatiquement par le CSS à partir des valeurs aberrantes",
+        288
+      ],
+      [
+        1,
+        "Gérer l’affichage des éléments en CSS",
+        292
+      ],
+      [
+        2,
+        "Rappels sur la définition du type d’affichage d’un élément par défaut",
+        292
+      ],
+      [
+        2,
+        "Inner display et outer display",
+        293
+      ],
+      [
+        2,
+        "Les valeurs de display-outside de display",
+        294
+      ],
+      [
+        3,
+        "Display : inline",
+        295
+      ],
+      [
+        3,
+        "Display : block",
+        296
+      ],
+      [
+        3,
+        "Display : run-in",
+        297
+      ],
+      [
+        2,
+        "Les valeurs de display-inside de display",
+        297
+      ],
+      [
+        3,
+        "Inner display: table",
+        298
+      ],
+      [
+        3,
+        "Inner display: flex",
+        298
+      ],
+      [
+        3,
+        "Inner display: grid",
+        299
+      ],
+      [
+        3,
+        "Un cas particulier d’affichage : le display : list-item",
+        299
+      ],
+      [
+        2,
+        "Les valeurs de display composées héritées du CSS2 : inline-block, etc.",
+        300
+      ],
+      [
+        3,
+        "Display : inline-block",
+        300
+      ],
+      [
+        3,
+        "Display : inline-table",
+        302
+      ],
+      [
+        3,
+        "Display : inline-flex",
+        302
+      ],
+      [
+        3,
+        "Display : inline-grid",
+        302
+      ],
+      [
+        3,
+        "Display : inline list-item",
+        302
+      ],
+      [
+        2,
+        "Les valeurs de non-affichage display : none et display : contents",
+        302
+      ],
+      [
+        3,
+        "Display : none",
+        303
+      ],
+      [
+        3,
+        "Display : contents",
+        304
+      ],
+      [
+        1,
+        "Gérer le positionnement des éléments en CSS",
+        305
+      ],
+      [
+        2,
+        "Le fonctionnement et les valeurs de la propriété position",
+        305
+      ],
+      [
+        2,
+        "Les types de positionnement d’un élément HTML dans une page",
+        305
+      ],
+      [
+        2,
+        "Position : static",
+        306
+      ],
+      [
+        2,
+        "Position : relative",
+        307
+      ],
+      [
+        2,
+        "Position : absolute",
+        309
+      ],
+      [
+        2,
+        "Position : fixed",
+        311
+      ],
+      [
+        2,
+        "Position : sticky",
+        312
+      ],
+      [
+        2,
+        "Un mot sur l’accessibilité du contenu",
+        312
+      ],
+      [
+        2,
+        "Définir l’ordre d’affichage des éléments en cas de chevauchement avec la propriété z-index",
+        313
+      ],
+      [
+        1,
+        "La propriété CSS float",
+        315
+      ],
+      [
+        2,
+        "Définition et fonctionnement de la propriété float",
+        315
+      ],
+      [
+        2,
+        "Les valeurs de la propriété float",
+        316
+      ],
+      [
+        2,
+        "Float : none",
+        317
+      ],
+      [
+        2,
+        "Float : left et float : right",
+        319
+      ],
+      [
+        2,
+        "Contrôler le comportement des éléments autour d’un flottant avec la propriété clear",
+        323
+      ],
+      [
+        2,
+        "Cas pratiques d’utilisation de la propriété clear",
+        324
+      ],
+      [
+        3,
+        "Illustration du problème réglé par la propriété clear",
+        324
+      ],
+      [
+        3,
+        "Découverte et utilisation du « clearfix » CSS",
+        333
+      ],
+      [
+        2,
+        "La propriété float et la hauteur des conteneurs",
+        336
+      ],
+      [
+        1,
+        "Gestion des conflits entre display, position et float",
+        339
+      ],
+      [
+        2,
+        "Gestion des conflits et valeurs calculées",
+        339
+      ],
+      [
+        2,
+        "Illustration des règles de calcul des valeurs en cas de conflit",
+        340
+      ],
+      [
+        1,
+        "Créer des tableaux en HTML",
+        345
+      ],
+      [
+        2,
+        "Définition et utilité des tableaux HTML",
+        345
+      ],
+      [
+        2,
+        "Les éléments constitutifs essentiels d’un tableau HTML",
+        345
+      ],
+      [
+        2,
+        "Créer un tableau simple en HTML",
+        346
+      ],
+      [
+        1,
+        "Structurer un tableau HTML",
+        350
+      ],
+      [
+        2,
+        "Ajouter une ligne d’en-tête à un tableau HTML",
+        350
+      ],
+      [
+        2,
+        "Création d’un tableau structuré en HTML",
+        351
+      ],
+      [
+        2,
+        "Fusionner des cellules entre elles avec colspan et rowspan",
+        354
+      ],
+      [
+        2,
+        "Ajouter une légende à un tableau HTML avec caption",
+        356
+      ],
+      [
+        2,
+        "Utiliser les éléments col et colgroup pour préparer la mise en forme des colonnes d’un tableau",
+        357
+      ],
+      [
+        1,
+        "Mettre en forme un tableau HTML",
+        360
+      ],
+      [
+        2,
+        "Mettre en forme un tableau : attributs HTML ou CSS ?",
+        360
+      ],
+      [
+        2,
+        "Les propriétés border-collapse et border-spacing",
+        361
+      ],
+      [
+        2,
+        "Contrôler la largeur des colonnes avec table-layout",
+        365
+      ],
+      [
+        2,
+        "Définir l’affichage des cellules vides d’un tableau avec empty-cells",
+        367
+      ],
+      [
+        2,
+        "Choisir où s’affiche la légende d’un tableau avec caption-side",
+        369
+      ],
+      [
+        2,
+        "Aligner le contenu des cellules d’un tableau avec vertical-align",
+        371
+      ],
+      [
+        1,
+        "Insérer des images en HTML",
+        375
+      ],
+      [
+        2,
+        "Un point sur les différents formats d’image",
+        375
+      ],
+      [
+        2,
+        "Insérer des images en HTML",
+        375
+      ],
+      [
+        2,
+        "Insérer des images provenant d’autres sites en HTML",
+        377
+      ],
+      [
+        2,
+        "Redimensionner une image en HTML",
+        377
+      ],
+      [
+        2,
+        "Mettre en forme nos images en CSS",
+        379
+      ],
+      [
+        3,
+        "Redimensionner une image en CSS",
+        379
+      ],
+      [
+        3,
+        "Définir le type d’affichage et le positionnement des images en CSS",
+        381
+      ],
+      [
+        2,
+        "Poids des images et performances",
+        383
+      ],
+      [
+        2,
+        "Media et sémantique : les éléments figure et figcaption",
+        384
+      ],
+      [
+        1,
+        "Insérer de l’audio en HTML",
+        386
+      ],
+      [
+        2,
+        "Les formats d’audio et leur support",
+        386
+      ],
+      [
+        2,
+        "Insérer de l’audio dans un fichier HTML",
+        387
+      ],
+      [
+        2,
+        "Les attributs de l’élément audio",
+        389
+      ],
+      [
+        1,
+        "Insérer des vidéos en HTML",
+        391
+      ],
+      [
+        2,
+        "Les formats vidéo et leur support",
+        391
+      ],
+      [
+        2,
+        "Insérer de la vidéo dans un fichier HTML",
+        392
+      ],
+      [
+        2,
+        "Les attributs de l’élément video",
+        394
+      ],
+      [
+        2,
+        "Ajouter des sous-titres à une vidéo",
+        396
+      ],
+      [
+        3,
+        "L’importance de l’ajout de sous-titres",
+        396
+      ],
+      [
+        3,
+        "L’écriture des sous-titres au format WebVTT",
+        396
+      ],
+      [
+        3,
+        "L’intégration des sous-titres avec l’élément track et ses attributs",
+        397
+      ],
+      [
+        1,
+        "L’élément iframe",
+        400
+      ],
+      [
+        2,
+        "L’élément iframe et ses attributs",
+        400
+      ],
+      [
+        2,
+        "Intégrer une vidéo YouTube avec l’élément iframe",
+        401
+      ],
+      [
+        2,
+        "iframes et APIs : le cas de l’intégration de cartes Google Maps",
+        404
+      ],
+      [
+        2,
+        "iframe, sécurité et performance",
+        405
+      ],
+      [
+        2,
+        "Les autres éléments d’intégration",
+        407
+      ],
+      [
+        1,
+        "Gestion de la couleur de fond en CSS",
+        409
+      ],
+      [
+        2,
+        "Le champ d’application de background-color",
+        409
+      ],
+      [
+        2,
+        "Les valeurs de couleur de background-color",
+        409
+      ],
+      [
+        2,
+        "Exemples d’utilisation de background-color en CSS",
+        409
+      ],
+      [
+        3,
+        "Attribuer un background-color opaque à un élément",
+        409
+      ],
+      [
+        3,
+        "Ajouter un background-color semi transparent à un élément",
+        411
+      ],
+      [
+        3,
+        "Ajouter différentes couleurs de fond à un élément parent et à ses enfants",
+        412
+      ],
+      [
+        1,
+        "Ajouter des images de fond en CSS",
+        414
+      ],
+      [
+        2,
+        "Les couches ou « layers » constituant le fond d’un élément",
+        414
+      ],
+      [
+        2,
+        "Utilisation de la propriété background-image",
+        414
+      ],
+      [
+        3,
+        "Ajouter une image de fond avec background-image",
+        414
+      ],
+      [
+        3,
+        "Ajouter plusieurs images de fond avec background-image",
+        416
+      ],
+      [
+        3,
+        "Une bonne pratique : déclarer une couleur de fond avec une image de fond",
+        417
+      ],
+      [
+        3,
+        "Ajouter différentes images de fond à différents éléments",
+        418
+      ],
+      [
+        2,
+        "Les propriétés nous permettant de gérer le comportement du fond",
+        420
+      ],
+      [
+        2,
+        "Gérer la répétition d’une image de fond avec background-repeat",
+        421
+      ],
+      [
+        2,
+        "Gérer la taille des images de fond avec background-size",
+        426
+      ],
+      [
+        2,
+        "Gérer le défilement d’une image de fond avec background-attachment",
+        430
+      ],
+      [
+        2,
+        "Déterminer la position du fond avec background-origin",
+        432
+      ],
+      [
+        2,
+        "Positionner une image de fond avec background-position",
+        434
+      ],
+      [
+        2,
+        "Déterminer la surface que peut occuper notre fond avec background-clip",
+        437
+      ],
+      [
+        2,
+        "La propriété CSS raccourcie background",
+        440
+      ],
+      [
+        1,
+        "Créer des dégradés linéaires en CSS",
+        444
+      ],
+      [
+        2,
+        "Qu’est-ce qu’un dégradé linéaire ?",
+        444
+      ],
+      [
+        2,
+        "Direction et couleurs du dégradé",
+        444
+      ],
+      [
+        3,
+        "Définition de la direction d’un dégradé linéaire",
+        444
+      ],
+      [
+        3,
+        "Les “color stops” et l’avancement d’un dégradé",
+        445
+      ],
+      [
+        2,
+        "Exemples de création de dégradés linéaires",
+        446
+      ],
+      [
+        3,
+        "Création de dégradés linéaires simples",
+        446
+      ],
+      [
+        3,
+        "Création de dégradés avec direction et color stops",
+        449
+      ],
+      [
+        3,
+        "Création de dégradés semi-transparents",
+        450
+      ],
+      [
+        3,
+        "Créer plusieurs dégradés en fond d’un élément",
+        453
+      ],
+      [
+        2,
+        "La répétition des dégradés",
+        455
+      ],
+      [
+        1,
+        "Créer des dégradés radiaux en CSS",
+        458
+      ],
+      [
+        2,
+        "Qu’est-ce qu’un dégradé radial ?",
+        458
+      ],
+      [
+        2,
+        "Comment se construit un dégradé radial en CSS",
+        458
+      ],
+      [
+        3,
+        "Le point d’origine ou point central du dégradé",
+        458
+      ],
+      [
+        3,
+        "La forme finale du dégradé",
+        459
+      ],
+      [
+        3,
+        "La taille du dégradé",
+        459
+      ],
+      [
+        3,
+        "Couleurs et color stops du dégradé",
+        460
+      ],
+      [
+        2,
+        "Exemples de création de dégradés radiaux",
+        460
+      ],
+      [
+        3,
+        "Création de dégradés radiaux simples",
+        460
+      ],
+      [
+        3,
+        "Création de dégradés radiaux complexes",
+        463
+      ],
+      [
+        3,
+        "Dégradés radiaux multiples et semi-transparents",
+        466
+      ],
+      [
+        2,
+        "La répétition de dégradés",
+        468
+      ],
+      [
+        1,
+        "Ajouter des ombres autour des éléments",
+        471
+      ],
+      [
+        2,
+        "Définition d’une ombre avec box-shadow",
+        471
+      ],
+      [
+        2,
+        "Exemples d’utilisation de box-shadow et de création d’ombres en CSS",
+        472
+      ],
+      [
+        3,
+        "Création d’ombres simples",
+        472
+      ],
+      [
+        3,
+        "Ajout de la valeur inset pour créer une ombre interne",
+        475
+      ],
+      [
+        3,
+        "Création d’ombres colorées et / ou semi transparentes",
+        478
+      ],
+      [
+        3,
+        "Ajout d’un flou et ombre centrée autour de la boite",
+        481
+      ],
+      [
+        3,
+        "Une ombre plus grande ou plus petite que notre boite",
+        485
+      ],
+      [
+        2,
+        "Création d’ombres multiples autour d’un élément",
+        488
+      ],
+      [
+        1,
+        "Les sélecteurs CSS d’attributs",
+        492
+      ],
+      [
+        2,
+        "Sélectionner un élément selon qu’il possède un attribut",
+        492
+      ],
+      [
+        2,
+        "Sélectionner un élément selon qu’il possède un attribut avec une valeur précise",
+        493
+      ],
+      [
+        2,
+        "Sélectionner un élément selon qu’il possède un attribut contenant une sous valeur distincte (séparée du reste par un espace)",
+        494
+      ],
+      [
+        2,
+        "Sélectionner un élément selon qu’il possède un attribut commençant par une certaine sous valeur",
+        495
+      ],
+      [
+        2,
+        "Sélectionner un élément selon qu’il possède un attribut se finissant par une certaine sous valeur",
+        497
+      ],
+      [
+        2,
+        "Sélectionner un élément selon qu’il possède un attribut possédant une valeur parmi d’autres",
+        498
+      ],
+      [
+        2,
+        "Rendre ses sélecteurs d’attributs insensibles à la casse",
+        499
+      ],
+      [
+        2,
+        "Tableau récapitulatif des différents sélecteurs d’attributs",
+        500
+      ],
+      [
+        1,
+        "Les pseudo-classes CSS",
+        502
+      ],
+      [
+        2,
+        "Définition et syntaxe des pseudo-classes",
+        502
+      ],
+      [
+        2,
+        "Les pseudo-classes :hover, :visited, :active et :link",
+        502
+      ],
+      [
+        2,
+        "Les pseudo-classes :first-child, :first-of-type, :last-child et :last-of-type",
+        504
+      ],
+      [
+        2,
+        "Les pseudo-classes :nth-child() et :nth-of-type()",
+        506
+      ],
+      [
+        2,
+        "Liste complète des pseudo-classes et définition",
+        508
+      ],
+      [
+        1,
+        "Les pseudo-éléments CSS",
+        512
+      ],
+      [
+        2,
+        "Insérer du contenu avant ou après le contenu d’un élément HTML",
+        512
+      ],
+      [
+        2,
+        "Sélectionner la première lettre d’un élément en CSS",
+        514
+      ],
+      [
+        2,
+        "Sélectionner la première ligne d’un élément en CSS",
+        515
+      ],
+      [
+        2,
+        "Cibler la partie d’un élément déjà sélectionnée par l’utilisateur",
+        516
+      ],
+      [
+        1,
+        "EXERCICE #1  : Création d’un menu horizontal sticky",
+        518
+      ],
+      [
+        2,
+        "Squelette HTML du menu",
+        518
+      ],
+      [
+        2,
+        "Mise en forme du menu en CSS",
+        519
+      ],
+      [
+        1,
+        "EXERCICE #2 : Création d’un menu déroulant",
+        523
+      ],
+      [
+        2,
+        "Squelette HTML du menu déroulant",
+        523
+      ],
+      [
+        2,
+        "Mise en forme du menu déroulant en CSS",
+        524
+      ],
+      [
+        1,
+        "Présentation des formulaires HTML",
+        529
+      ],
+      [
+        2,
+        "Définition et rôle des formulaires HTML",
+        529
+      ],
+      [
+        2,
+        "L’élément form et ses attributs",
+        529
+      ],
+      [
+        2,
+        "Création d’un premier formulaire simple en HTML",
+        530
+      ],
+      [
+        3,
+        "Création des champs de formulaire avec l’élément input",
+        530
+      ],
+      [
+        3,
+        "Ajout d’indications sur les données attendues avec l’élément label",
+        532
+      ],
+      [
+        3,
+        "Ajout du bouton d’envoi de données",
+        533
+      ],
+      [
+        3,
+        "Identification des données du formulaire",
+        534
+      ],
+      [
+        1,
+        "Les éléments des formulaires",
+        537
+      ],
+      [
+        2,
+        "Les éléments de formulaires HTML",
+        537
+      ],
+      [
+        3,
+        "L’élément input et les valeurs de l’attribut type",
+        537
+      ],
+      [
+        3,
+        "L’élément textarea",
+        538
+      ],
+      [
+        3,
+        "Les éléments select, option et optgroup",
+        538
+      ],
+      [
+        3,
+        "Les éléments fieldset et legend",
+        539
+      ],
+      [
+        2,
+        "Création d’un formulaire HTML complet",
+        539
+      ],
+      [
+        1,
+        "Attributs des formulaires et sécurité",
+        545
+      ],
+      [
+        2,
+        "Le problème des données utilisateurs",
+        545
+      ],
+      [
+        2,
+        "Quelles solutions pour sécuriser nos formulaires ?",
+        545
+      ],
+      [
+        2,
+        "Vérification et validation des données de formulaire dans le navigateur",
+        546
+      ],
+      [
+        1,
+        "Créer des transitions en CSS",
+        552
+      ],
+      [
+        2,
+        "Le fonctionnement d’une transition",
+        552
+      ],
+      [
+        2,
+        "La propriété CSS transition-property",
+        555
+      ],
+      [
+        2,
+        "La propriété CSS transition-duration",
+        558
+      ],
+      [
+        2,
+        "La propriété CSS transition-timing-function",
+        559
+      ],
+      [
+        2,
+        "La propriété CSS transition-delay",
+        560
+      ],
+      [
+        2,
+        "La propriété CSS transition",
+        560
+      ],
+      [
+        2,
+        "Transition et reverse transition",
+        561
+      ],
+      [
+        1,
+        "Créer des animations en CSS",
+        564
+      ],
+      [
+        2,
+        "Différence entre animations et transitions en CSS",
+        564
+      ],
+      [
+        2,
+        "La règle CSS @keyframes",
+        564
+      ],
+      [
+        2,
+        "La propriété animation-name",
+        569
+      ],
+      [
+        2,
+        "La propriété animation-duration",
+        570
+      ],
+      [
+        2,
+        "La propriété animation-timing-function",
+        572
+      ],
+      [
+        2,
+        "La propriété animation-iteration-count",
+        573
+      ],
+      [
+        2,
+        "La propriété animation-direction",
+        574
+      ],
+      [
+        2,
+        "La propriété animation-play-state",
+        576
+      ],
+      [
+        2,
+        "La propriété animation-delay",
+        576
+      ],
+      [
+        2,
+        "La propriété animation-fill-mode",
+        576
+      ],
+      [
+        2,
+        "La propriété animation",
+        577
+      ],
+      [
+        1,
+        "Créer des transformations en CSS",
+        580
+      ],
+      [
+        2,
+        "Définir une transformation en CSS",
+        580
+      ],
+      [
+        2,
+        "Exemples de transformations 2D",
+        582
+      ],
+      [
+        3,
+        "Modifier la taille ou l’échelle d’un élément avec scale()",
+        583
+      ],
+      [
+        3,
+        "Déformer un élément avec skewX() et skewY()",
+        585
+      ],
+      [
+        3,
+        "Effectuer une translation avec translate(X,Y)",
+        586
+      ],
+      [
+        3,
+        "Effectuer une rotation avec rotate()",
+        587
+      ],
+      [
+        3,
+        "Définir une matrice de transformation avec matrix()",
+        589
+      ],
+      [
+        3,
+        "Appliquer plusieurs transformations d’un coup",
+        589
+      ],
+      [
+        3,
+        "Animer des transformations",
+        591
+      ],
+      [
+        2,
+        "Les transformations 3D",
+        591
+      ],
+      [
+        1,
+        "EXERCICE #3 : Créer un diaporama en HTML et CSS",
+        594
+      ],
+      [
+        2,
+        "Création d’un diaporama avec effet de fondu",
+        594
+      ],
+      [
+        3,
+        "Le code HTML du diaporama",
+        594
+      ],
+      [
+        3,
+        "Mise en forme des cadres en CSS",
+        595
+      ],
+      [
+        3,
+        "Cadre de diaporama avec dimensions fixes",
+        595
+      ],
+      [
+        3,
+        "Cadre de diaporama avec des dimensions en %",
+        596
+      ],
+      [
+        3,
+        "Création de l’animation de fondu du diaporama",
+        597
+      ],
+      [
+        2,
+        "Création d’un diaporama avec défilement des images",
+        598
+      ],
+      [
+        3,
+        "Code HTML du diaporama avec effet de défilement",
+        599
+      ],
+      [
+        3,
+        "Diaporama de dimensions fixes avec effet de défilement",
+        599
+      ],
+      [
+        3,
+        "Diaporama avec effet de défilement aux dimensions adaptables",
+        601
+      ],
+      [
+        1,
+        "Introduction au modèle des boites flexibles ou flexbox",
+        604
+      ],
+      [
+        2,
+        "Définition du modèle des boites flexibles ou flexbox",
+        604
+      ],
+      [
+        2,
+        "Conteneur et éléments flexibles",
+        605
+      ],
+      [
+        2,
+        "Axe principal et axe secondaire des boites flexibles",
+        606
+      ],
+      [
+        1,
+        "Gérer la direction des éléments flexibles (« flex-items »)",
+        610
+      ],
+      [
+        2,
+        "L’axe principal et la propriété flex-direction",
+        610
+      ],
+      [
+        2,
+        "Gérer les dépassements des éléments flexibles du conteneur",
+        614
+      ],
+      [
+        2,
+        "La notation raccourcie flex-flow",
+        621
+      ],
+      [
+        2,
+        "L’ordre d’affichage des éléments flexibles dans le conteneur",
+        623
+      ],
+      [
+        1,
+        "Gérer l’alignement des éléments flexibles",
+        627
+      ],
+      [
+        2,
+        "Gérer l’alignement des éléments selon l’axe principal avec justify-content",
+        627
+      ],
+      [
+        2,
+        "Gérer l’alignement des éléments selon l’axe secondaire",
+        637
+      ],
+      [
+        3,
+        "Gérer l’alignement des éléments dans une ligne ou dans une colonne selon l’axe secondaire avec align-items",
+        637
+      ],
+      [
+        3,
+        "Les propriétés flex-wrap et align-items",
+        647
+      ],
+      [
+        3,
+        "Gérer l’alignement des lignes ou des colonnes les unes par rapport aux autres selon l’axe secondaire avec align-content",
+        648
+      ],
+      [
+        3,
+        "Gérer l’alignement d’un élément en particulier dans son axe secondaire avec align-self",
+        653
+      ],
+      [
+        1,
+        "Gérer la taille et la flexibilité des éléments flexibles",
+        656
+      ],
+      [
+        2,
+        "Définir une taille de départ pour nos éléments flexibles avec flex-basis",
+        656
+      ],
+      [
+        2,
+        "Gérer la capacité des éléments flexibles à grossir avec flex-grow",
+        660
+      ],
+      [
+        2,
+        "Gérer la capacité des éléments flexibles à rétrécir avec flex-shrink",
+        664
+      ],
+      [
+        2,
+        "La notation raccourcie flex",
+        668
+      ],
+      [
+        1,
+        "Cas d’utilisation et limites du flexbox",
+        671
+      ],
+      [
+        2,
+        "Exemples concrets d’utilisation du flexbox",
+        671
+      ],
+      [
+        3,
+        "Effectuer un centrage parfait",
+        671
+      ],
+      [
+        3,
+        "Créer un menu avec le flexbox",
+        673
+      ],
+      [
+        3,
+        "Grouper des éléments",
+        675
+      ],
+      [
+        3,
+        "Styliser les formulaires",
+        676
+      ],
+      [
+        2,
+        "Les limites du flexbox",
+        677
+      ],
+      [
+        1,
+        "EXERCICE #4 : Création d’un menu flex",
+        681
+      ],
+      [
+        2,
+        "Création d’un menu horizontal en utilisant le flexbox",
+        683
+      ],
+      [
+        1,
+        "Introduction au responsive design",
+        686
+      ],
+      [
+        2,
+        "Comprendre les défis apportés par la multiplication des écrans",
+        686
+      ],
+      [
+        2,
+        "Une définition rapide du responsive design",
+        686
+      ],
+      [
+        2,
+        "Une première définition des Media Queries",
+        686
+      ],
+      [
+        1,
+        "La balise meta viewport",
+        690
+      ],
+      [
+        2,
+        "L’élément HTML meta",
+        690
+      ],
+      [
+        2,
+        "Le viewport et les problèmes d’affichage sur mobile",
+        690
+      ],
+      [
+        2,
+        "La balise meta name= »viewport »",
+        691
+      ],
+      [
+        2,
+        "Définir le meta viewport : quelles valeurs choisir ?",
+        692
+      ],
+      [
+        1,
+        "Les media queries",
+        693
+      ],
+      [
+        2,
+        "Définition des Media Queries",
+        693
+      ],
+      [
+        2,
+        "Le fonctionnement des Media Queries (syntaxe)",
+        693
+      ],
+      [
+        2,
+        "Utilisation pratique des Media Queries",
+        694
+      ],
+      [
+        1,
+        "Images responsives",
+        699
+      ],
+      [
+        2,
+        "Pixels physiques, pixels CSS et écrans retina",
+        699
+      ],
+      [
+        2,
+        "Une première solution : utiliser des images SVG",
+        699
+      ],
+      [
+        2,
+        "Proposer plusieurs versions d’une image en utilisant les attributs HTML srcset et sizes",
+        700
+      ],
+      [
+        1,
+        "EXERCICE #5 : Création d’un menu déroulant responsive",
+        704
+      ],
+      [
+        2,
+        "Choix esthétiques pour la version mobile",
+        707
+      ],
+      [
+        2,
+        "Squelette HTML du menu responsive",
+        707
+      ],
+      [
+        2,
+        "Styles CSS du menu responsive",
+        708
+      ],
+      [
+        1,
+        "Sémantique et éléments structurants du HTML",
+        715
+      ],
+      [
+        2,
+        "Le HTML et la sémantique",
+        715
+      ],
+      [
+        2,
+        "Liste et description des éléments structurants",
+        715
+      ],
+      [
+        3,
+        "L’élément header",
+        716
+      ],
+      [
+        3,
+        "L’élément nav",
+        716
+      ],
+      [
+        3,
+        "L’élément main",
+        716
+      ],
+      [
+        3,
+        "L’élément article",
+        716
+      ],
+      [
+        3,
+        "L’élément section",
+        717
+      ],
+      [
+        3,
+        "L’élément aside",
+        717
+      ],
+      [
+        3,
+        "L’élément footer",
+        717
+      ],
+      [
+        3,
+        "Utilisation des éléments HTML structurants",
+        718
+      ],
+      [
+        2,
+        "Autres éléments utilisés pour renforcer la sémantique d’une page",
+        719
+      ],
+      [
+        3,
+        "L’élément time",
+        720
+      ],
+      [
+        3,
+        "L’élément address",
+        720
+      ],
+      [
+        3,
+        "Les éléments figure et figcaption",
+        720
+      ],
+      [
+        1,
+        "EXERCICE #6 : Création d’un site personnel monopage",
+        721
+      ],
+      [
+        2,
+        "Réalisation d’un projet en HTML et CSS : par où commencer ?",
+        721
+      ],
+      [
+        2,
+        "Structure HTML de notre page de CV",
+        724
+      ],
+      [
+        2,
+        "Styles CSS de la version mobile de notre CV",
+        731
+      ],
+      [
+        2,
+        "Styles CSS de la version bureau de notre CV",
+        739
+      ],
+      [
+        1,
+        "Introduction aux grilles CSS",
+        743
+      ],
+      [
+        2,
+        "Première définition du modèle des grilles et différences avec le flexbox",
+        743
+      ],
+      [
+        2,
+        "Élément grille conteneur et éléments de grille",
+        745
+      ],
+      [
+        2,
+        "Le vocabulaire des grilles",
+        747
+      ],
+      [
+        1,
+        "Créer une grille et définir des pistes",
+        750
+      ],
+      [
+        2,
+        "Définir explicitement les colonnes et les rangées d’une grille",
+        750
+      ],
+      [
+        2,
+        "Règles de création et taille des pistes implicites",
+        755
+      ],
+      [
+        2,
+        "Définir un intervalle de tailles valides pour les pistes d’une grille",
+        757
+      ],
+      [
+        1,
+        "Positionner des éléments dans une grille",
+        759
+      ],
+      [
+        2,
+        "Les fondamentaux du positionnement des éléments de grille",
+        759
+      ],
+      [
+        2,
+        "Positionner des éléments de grille en pratique",
+        760
+      ],
+      [
+        3,
+        "Positionner les éléments de grille en utilisant les lignes des grilles",
+        760
+      ],
+      [
+        4,
+        "Utiliser la numérotation des lignes pour placer les éléments",
+        760
+      ],
+      [
+        4,
+        "Nommer les lignes pour positionner les éléments",
+        765
+      ],
+      [
+        4,
+        "Utiliser les propriétés raccourcies grid-column et grid-row pour positionner les éléments dans la grille en fonction des lignes",
+        767
+      ],
+      [
+        3,
+        "Positionner les éléments en utilisant les zones des grilles",
+        769
+      ],
+      [
+        4,
+        "Utiliser la numérotation des lignes pour définir des zones et placer les éléments",
+        769
+      ],
+      [
+        4,
+        "Nommer des zones pour positionner les éléments",
+        771
+      ],
+      [
+        3,
+        "Lignes nommées et zones implicites, zones nommées et lignes implicites",
+        773
+      ],
+      [
+        3,
+        "Les propriétés raccourcies grid-template et grid",
+        777
+      ],
+      [
+        2,
+        "Contrôler le positionnement automatique des éléments dans la grille",
+        777
+      ],
+      [
+        3,
+        "Mélange de positionnement explicite et implicite",
+        777
+      ],
+      [
+        3,
+        "Placer les éléments automatiquement en colonne",
+        779
+      ],
+      [
+        2,
+        "Contrôler le chevauchement des éléments dans une grille",
+        781
+      ],
+      [
+        1,
+        "Aligner et espacer les éléments de grille",
+        785
+      ],
+      [
+        2,
+        "Les axes des grilles",
+        785
+      ],
+      [
+        2,
+        "Aligner les éléments ou les pistes d’une grille par rapport à l’axe de bloc",
+        785
+      ],
+      [
+        2,
+        "Aligner les éléments ou les pistes d’une grille par rapport à l’axe en ligne",
+        796
+      ],
+      [
+        2,
+        "Propriétés d’alignement raccourcies",
+        804
+      ],
+      [
+        2,
+        "Définir les tailles des gouttières pour espacer les éléments de grille",
+        806
+      ],
+      [
+        1,
+        "EXERCICE #7 : Création d’une page à 3 colonnes avec des éléments flexibles",
+        810
+      ],
+      [
+        2,
+        "Structure HTML de notre page",
+        810
+      ],
+      [
+        2,
+        "Mise en forme CSS de notre page version mobile",
+        812
+      ],
+      [
+        2,
+        "Mise en forme CSS de notre page version bureau",
+        817
+      ],
+      [
+        1,
+        "Évolution du CSS : vers un langage de programmation ?",
+        822
+      ],
+      [
+        1,
+        "Les fonctions CSS",
+        823
+      ],
+      [
+        2,
+        "Qu’est-ce qu’une fonction ?",
+        823
+      ],
+      [
+        2,
+        "Quel est l’intérêt d’utiliser des fonctions ?",
+        823
+      ],
+      [
+        2,
+        "Liste des fonctions CSS disponibles",
+        824
+      ],
+      [
+        3,
+        "Les fonctions liées à la couleur",
+        824
+      ],
+      [
+        3,
+        "Les fonctions liées aux images",
+        824
+      ],
+      [
+        3,
+        "Les fonctions liées aux dégradés",
+        825
+      ],
+      [
+        3,
+        "Les fonctions liées aux listes",
+        825
+      ],
+      [
+        3,
+        "Les fonctions liées aux transformations",
+        825
+      ],
+      [
+        3,
+        "Les fonctions liées aux figures géométriques",
+        825
+      ],
+      [
+        3,
+        "Autres fonctions CSS",
+        826
+      ],
+      [
+        1,
+        "Les propriétés personnalisées ou variables CSS",
+        827
+      ],
+      [
+        2,
+        "Qu’est-ce qu’une propriété personnalisée ou variable CSS ?",
+        827
+      ],
+      [
+        2,
+        "Pourquoi utiliser des propriétés personnalisées ou variables CSS ?",
+        827
+      ],
+      [
+        2,
+        "Apprendre à utiliser les variables ou propriétés personnalisées CSS",
+        828
+      ],
+      [
+        2,
+        "Contrôle de la validité des valeurs et gestion des erreurs",
+        829
+      ],
+      [
+        1,
+        "Les règles CSS arobase (@)",
+        831
+      ],
+      [
+        2,
+        "Liste des règles @ CSS et définitions",
+        831
+      ],
+      [
+        3,
+        "Les règles globales",
+        831
+      ],
+      [
+        3,
+        "Les règles imbriquées",
+        831
+      ],
+      [
+        1,
+        "Le futur du CSS : imbrication et héritage étendu ?",
+        834
+      ],
+      [
+        2,
+        "L’imbrication des sélecteurs CSS",
+        834
+      ],
+      [
+        3,
+        "Le sélecteur d’imbrication &",
+        834
+      ],
+      [
+        3,
+        "La règle CSS @nest",
+        835
+      ],
+      [
+        2,
+        "L’héritage étendu",
+        835
+      ],
+      [
+        1,
+        "Conclusion du cours",
+        837
+      ]
+    ],
+    "metadata_dates_are_not_publication_dates": true,
+    "pages_without_extracted_text": [
+      1
+    ],
+    "urls_declared_in_document": [
+      "http://www.w3.org/TR/html4/strict.dtd",
+      "https://fonts.google.com/.",
+      "https://fonts.googleapis.com/css?family=Open+Sans|Roboto",
+      "https://jigsaw.w3.org/css-validator/",
+      "https://validator.w3.org/",
+      "https://www.activestate.com/products/komodo-ide/downloads/edit/",
+      "https://www.wikipedia.org/.",
+      "https://…"
+    ],
+    "rights_signals_to_review": [
+      {
+        "pdf_page": 22,
+        "signals": 1,
+        "first_match_context": "ges dits « Open Source » : ce sont des langages qu’on va pouvoir utiliser \nsans licence et n’importe qui va (généralement) pouvoir participer à leur \ndéveloppement ; \n• \nLes langages créés et gérés par des entreprises privées comme le langage Java \nqui appartenait à l’origine à la société Sun qui a ensuite"
+      },
+      {
+        "pdf_page": 386,
+        "signals": 1,
+        "first_match_context": "ctif jusqu’en 2017. Ainsi, les navigateurs étaient soit obligés de posséder des licences \nsoit de payer des royalties pour pouvoir utiliser tel ou tel format audio. \n \nLa situation s’est récemment beaucoup améliorée sur ce point-là et aujourd’hui certains \nformats audio sont bien reconnus par la plupart de"
+      },
+      {
+        "pdf_page": 716,
+        "signals": 1,
+        "first_match_context": "le de documents, tels que des liens de navigation de site, \ndes informations de copyright, des logos de site et des bannières. \n \nLa spécification officielle (HTML5.1) indique que l’élément main ne doit pas être imbriqué \ndans un autre élément structurant et qu’on ne doit utiliser qu’un élément main par page"
+      },
+      {
+        "pdf_page": 717,
+        "signals": 1,
+        "first_match_context": "liserons \ncet élément pour entourer les informations de pied de page (notice de copyright, menu de \nnavigation bas, etc.)."
+      },
+      {
+        "pdf_page": 815,
+        "signals": 1,
+        "first_match_context": "à notre footer principal qui ne va \nnous servir ici qu’à afficher une notice de copyright."
+      }
+    ]
+  },
+  {
+    "path": "Les cours en pdf/Cours-Complet-JavaScript-2020-1-4uoujg.pdf",
+    "bytes": 11602926,
+    "sha256": "89fc4679e6227c0e54afc0f91b162f94f8ce87097cb8819b34706336d68e587d",
+    "status": "a_confirmer",
+    "original_url": null,
+    "rights": "unknown",
+    "publication_allowed": false,
+    "scope": "Metadata, outline and textual signals only; not a scientific or rights review.",
+    "pages": 458,
+    "metadata_declared_in_file": {
+      "format": "PDF 1.7",
+      "title": "",
+      "author": "Pierre GIRAUD",
+      "subject": "",
+      "keywords": "",
+      "creator": "Microsoft Word",
+      "producer": "",
+      "creationDate": "D:20191201151051+00'00'",
+      "modDate": "D:20191201151051+00'00'",
+      "trapped": "",
+      "encryption": null
+    },
+    "encrypted": false,
+    "outline": [
+      [
+        1,
+        "De quoi traite ce cours ?",
+        5
+      ],
+      [
+        1,
+        "Quels sont les objectifs du cours et à qui s’adresse-t-il ?",
+        5
+      ],
+      [
+        1,
+        "Méthodologie et pédagogie",
+        6
+      ],
+      [
+        1,
+        "Plan et déroulement du cours",
+        6
+      ],
+      [
+        1,
+        "Une première définition du JavaScript",
+        8
+      ],
+      [
+        2,
+        "Le JavaScript, un langage dynamique",
+        8
+      ],
+      [
+        2,
+        "Le JavaScript, un langage (principalement) côté client",
+        10
+      ],
+      [
+        2,
+        "Le JavaScript, un langage interprété",
+        11
+      ],
+      [
+        2,
+        "Le JavaScript, un langage orienté objet",
+        12
+      ],
+      [
+        1,
+        "JavaScript, API, librairies et framework",
+        12
+      ],
+      [
+        1,
+        "JavaScript vs Java : attention aux confusions !",
+        13
+      ],
+      [
+        1,
+        "Logiciel éditeur de texte contre éditeur en ligne",
+        14
+      ],
+      [
+        1,
+        "Les librairies JavaScript à télécharger",
+        15
+      ],
+      [
+        1,
+        "Placer le code JavaScript dans la balise ouvrante d’un élément HTML",
+        16
+      ],
+      [
+        1,
+        "Placer le code JavaScript dans un élément script, au sein d’une page HTML",
+        17
+      ],
+      [
+        1,
+        "Placer le code JavaScript dans un fichier séparé",
+        19
+      ],
+      [
+        1,
+        "La place du code et l’ordre d’exécution de celui-ci",
+        21
+      ],
+      [
+        1,
+        "Les commentaires en JavaScript",
+        23
+      ],
+      [
+        1,
+        "L’indentation en JavaScript",
+        24
+      ],
+      [
+        1,
+        "Un premier point sur la syntaxe de base du JavaScript",
+        24
+      ],
+      [
+        1,
+        "Qu’est-ce qu’une variable ?",
+        27
+      ],
+      [
+        1,
+        "Les règles de déclaration des variables en JavaScript",
+        27
+      ],
+      [
+        1,
+        "Initialiser une variable",
+        28
+      ],
+      [
+        1,
+        "Modifier la valeur stockée dans une variable",
+        29
+      ],
+      [
+        1,
+        "La différence entre les mots clefs let et var",
+        29
+      ],
+      [
+        2,
+        "La remontée ou « hoisting » des variables",
+        31
+      ],
+      [
+        2,
+        "La redéclaration de variables",
+        31
+      ],
+      [
+        2,
+        "La portée des variables",
+        31
+      ],
+      [
+        1,
+        "Le choix de la déclaration des variables : plutôt avec let ou plutôt avec var",
+        32
+      ],
+      [
+        1,
+        "Quelle utilité pour les variables en pratique ?",
+        32
+      ],
+      [
+        1,
+        "Le type chaîne de caractères ou String",
+        33
+      ],
+      [
+        1,
+        "Un point sur l’utilisation des guillemets et apostrophes droits et sur l’échappement",
+        35
+      ],
+      [
+        1,
+        "Le type nombre ou Number",
+        36
+      ],
+      [
+        1,
+        "Le type de données booléen (Boolean)",
+        36
+      ],
+      [
+        1,
+        "Les types de valeurs Null et Undefined",
+        37
+      ],
+      [
+        1,
+        "Les types de valeurs Object (objet) et Symbol (symbole)",
+        39
+      ],
+      [
+        1,
+        "Qu’est-ce qu’un opérateur ?",
+        40
+      ],
+      [
+        1,
+        "Les opérateurs arithmétiques",
+        40
+      ],
+      [
+        1,
+        "Priorité des calculs et utilisation des parenthèses",
+        42
+      ],
+      [
+        1,
+        "Les opérateurs d’affectation",
+        43
+      ],
+      [
+        1,
+        "La concaténation en JavaScript",
+        45
+      ],
+      [
+        1,
+        "Les littéraux de gabarits",
+        46
+      ],
+      [
+        1,
+        "Définition et utilité des constantes en JavaScript",
+        49
+      ],
+      [
+        1,
+        "Déclarer une constante en JavaScript",
+        49
+      ],
+      [
+        1,
+        "Présentation des conditions en JavaScript",
+        51
+      ],
+      [
+        1,
+        "Présentation des opérateurs de comparaison",
+        51
+      ],
+      [
+        1,
+        "Utiliser les opérateurs de comparaison",
+        53
+      ],
+      [
+        1,
+        "La condition if en JavaScript",
+        56
+      ],
+      [
+        1,
+        "Inverser la valeur logique d’un test",
+        57
+      ],
+      [
+        1,
+        "La condition if…else en JavaScript",
+        59
+      ],
+      [
+        1,
+        "La condition if…else if…else en JavaScript",
+        60
+      ],
+      [
+        1,
+        "Présentation et utilisation des opérateurs logiques",
+        62
+      ],
+      [
+        1,
+        "Précédence et règles d’associativité des opérateurs",
+        64
+      ],
+      [
+        1,
+        "Créer des conditions puissantes avec plusieurs opérateurs",
+        66
+      ],
+      [
+        1,
+        "L’opérateur ternaire et les structures conditionnelles ternaires",
+        70
+      ],
+      [
+        1,
+        "Exemples d’utilisation des structures ternaires",
+        70
+      ],
+      [
+        1,
+        "Ternaires vs conditions classiques",
+        72
+      ],
+      [
+        1,
+        "Présentation du switch en JavaScript",
+        74
+      ],
+      [
+        1,
+        "Syntaxe et exemple utilisation du switch en JavaScript",
+        74
+      ],
+      [
+        1,
+        "Présentation des boucles",
+        77
+      ],
+      [
+        1,
+        "Les opérateurs d’incrémentation et de décrémentation",
+        78
+      ],
+      [
+        1,
+        "La boucle JavaScript while",
+        81
+      ],
+      [
+        1,
+        "La boucle JavaScript do… while",
+        83
+      ],
+      [
+        1,
+        "La boucle JavaScript for",
+        86
+      ],
+      [
+        1,
+        "Utiliser une instruction continue pour passer directement à l’itération suivante d’une boucle",
+        87
+      ],
+      [
+        1,
+        "Utiliser une instruction break pour sortir prématurément d’une boucle",
+        88
+      ],
+      [
+        1,
+        "Les boucles for… in, for… of et for await…of",
+        89
+      ],
+      [
+        1,
+        "Présentation des fonctions JavaScript prédéfinies",
+        91
+      ],
+      [
+        1,
+        "Les fonctions personnalisées",
+        93
+      ],
+      [
+        1,
+        "Récapitulatif sur les fonctions",
+        95
+      ],
+      [
+        1,
+        "La notion de portée des variables : définition",
+        96
+      ],
+      [
+        1,
+        "Illustration de la notion de portée des variables en JavaScript : exemple pratique",
+        96
+      ],
+      [
+        1,
+        "Les différences de portée entre les variables var et let en JavaScript",
+        100
+      ],
+      [
+        1,
+        "Les valeurs de retour des fonctions",
+        101
+      ],
+      [
+        1,
+        "Qu’est-ce qu’une fonction anonyme et quels sont les cas d’usage ?",
+        105
+      ],
+      [
+        1,
+        "Création et exécution ou appel d’une fonction anonyme",
+        105
+      ],
+      [
+        2,
+        "Exécuter une fonction anonyme en utilisant une variable",
+        106
+      ],
+      [
+        2,
+        "Auto-invoquer une fonction anonyme",
+        107
+      ],
+      [
+        2,
+        "Exécuter une fonction anonyme lors du déclenchement d’un évènement",
+        107
+      ],
+      [
+        1,
+        "Les fonctions récursives",
+        109
+      ],
+      [
+        1,
+        "Les paradigmes de programmation",
+        112
+      ],
+      [
+        1,
+        "Première définition de l’orienté objet et des objets en JavaScript",
+        113
+      ],
+      [
+        1,
+        "Quels avantages et intérêts de coder en orienté objet en JavaScript ?",
+        115
+      ],
+      [
+        1,
+        "Création d’un objet littéral",
+        117
+      ],
+      [
+        1,
+        "Utiliser le point pour accéder aux membres d’un objet, les modifier ou en définir de nouveaux",
+        118
+      ],
+      [
+        1,
+        "Utiliser les crochets pour accéder aux propriétés d’un objet, les modifier ou en définir de nouvelles",
+        121
+      ],
+      [
+        1,
+        "L’utilisation du mot clef this",
+        123
+      ],
+      [
+        1,
+        "Les usages de l’orienté objet et l’utilité d’un constructeur d’objets",
+        124
+      ],
+      [
+        1,
+        "La fonction construction d’objets : définition et création d’un constructeur",
+        124
+      ],
+      [
+        1,
+        "Créer des objets à partir d’une fonction constructeur",
+        126
+      ],
+      [
+        1,
+        "Constructeur et différenciation des objets",
+        129
+      ],
+      [
+        1,
+        "L’utilisation d’un constructeur et la performance",
+        131
+      ],
+      [
+        1,
+        "Le prototype en JavaScript orienté objet",
+        132
+      ],
+      [
+        1,
+        "La chaine des prototypes ou chaine de prototypage et l’objet Object",
+        136
+      ],
+      [
+        1,
+        "Mise en place d’une hiérarchie d’objets avec héritage en JavaScript",
+        137
+      ],
+      [
+        1,
+        "Introduction aux langages orientés objet basés sur les classes",
+        141
+      ],
+      [
+        1,
+        "Les classes en JavaScript",
+        143
+      ],
+      [
+        2,
+        "Création d’une classe et d’objets en JavaScript",
+        143
+      ],
+      [
+        2,
+        "Classes étendues et héritage en JavaScript",
+        145
+      ],
+      [
+        1,
+        "Conclusion sur l’orienté objet et sur les classes en JavaScript",
+        146
+      ],
+      [
+        1,
+        "Retour sur les types de valeurs",
+        149
+      ],
+      [
+        1,
+        "Définition des valeurs primitives et différence avec les objets",
+        149
+      ],
+      [
+        1,
+        "Valeur primitive ou objet : que préférer ?",
+        152
+      ],
+      [
+        1,
+        "Les propriétés de l’objet String",
+        155
+      ],
+      [
+        1,
+        "Les méthodes de l’objet String",
+        156
+      ],
+      [
+        2,
+        "La méthode includes()",
+        156
+      ],
+      [
+        2,
+        "Les méthodes startsWith() et endsWith()",
+        157
+      ],
+      [
+        2,
+        "La méthode substring()",
+        158
+      ],
+      [
+        2,
+        "Les méthodes indexOf() et lastIndexOf()",
+        159
+      ],
+      [
+        2,
+        "La méthode slice()",
+        160
+      ],
+      [
+        2,
+        "La méthode replace()",
+        161
+      ],
+      [
+        2,
+        "Les méthodes toLowerCase() et toUpperCase()",
+        161
+      ],
+      [
+        2,
+        "La méthode trim()",
+        162
+      ],
+      [
+        2,
+        "Autres méthodes de l’objet String",
+        163
+      ],
+      [
+        1,
+        "Les propriétés de l’objet Number",
+        164
+      ],
+      [
+        1,
+        "Les méthodes de l’objet Number",
+        165
+      ],
+      [
+        2,
+        "La méthode isFinite()",
+        165
+      ],
+      [
+        2,
+        "La méthode isInteger()",
+        166
+      ],
+      [
+        2,
+        "La méthode isNaN()",
+        167
+      ],
+      [
+        2,
+        "La méthode isSafeInteger()",
+        167
+      ],
+      [
+        2,
+        "La méthode parseFloat()",
+        168
+      ],
+      [
+        2,
+        "La méthode parseInt()",
+        169
+      ],
+      [
+        2,
+        "La méthode toFixed()",
+        170
+      ],
+      [
+        2,
+        "La méthode toPrecision()",
+        171
+      ],
+      [
+        2,
+        "La méthode toString()",
+        171
+      ],
+      [
+        1,
+        "Les propriétés de l’objet Math",
+        173
+      ],
+      [
+        1,
+        "Les méthodes de l’objet Math",
+        174
+      ],
+      [
+        2,
+        "Les méthodes floor(), ceil(), round() et trunc()",
+        175
+      ],
+      [
+        2,
+        "La méthode random()",
+        176
+      ],
+      [
+        2,
+        "Les méthodes min() et max()",
+        177
+      ],
+      [
+        2,
+        "La méthode abs()",
+        177
+      ],
+      [
+        2,
+        "Les méthodes cos(), sin(), tan(), acos(), asin() et atan()",
+        178
+      ],
+      [
+        2,
+        "Les méthodes exp() et log()",
+        179
+      ],
+      [
+        1,
+        "Présentation et création de tableaux en JavaScript",
+        180
+      ],
+      [
+        1,
+        "Création d’un tableau en JavaScript",
+        180
+      ],
+      [
+        1,
+        "Accéder à une valeur dans un tableau",
+        181
+      ],
+      [
+        1,
+        "Utiliser une boucle for…of pour parcourir toutes les valeurs d’un tableau",
+        182
+      ],
+      [
+        1,
+        "Tableaux associatifs en JavaScript, objets littéraux et boucle for… in",
+        183
+      ],
+      [
+        1,
+        "Les propriétés et les méthodes du constructeur Array()",
+        184
+      ],
+      [
+        2,
+        "Les méthodes push() et pop()",
+        184
+      ],
+      [
+        2,
+        "Les méthodes unshift() et shift()",
+        185
+      ],
+      [
+        2,
+        "La méthode splice()",
+        186
+      ],
+      [
+        2,
+        "La méthode join()",
+        188
+      ],
+      [
+        2,
+        "La méthode slice()",
+        188
+      ],
+      [
+        2,
+        "La méthode concat()",
+        189
+      ],
+      [
+        2,
+        "La méthode includes()",
+        190
+      ],
+      [
+        1,
+        "Introduction aux dates en JavaScript",
+        191
+      ],
+      [
+        1,
+        "Récupérer la date actuelle",
+        191
+      ],
+      [
+        1,
+        "Créer un objet de type date",
+        192
+      ],
+      [
+        1,
+        "Les méthodes getters et setters de l’objet Date",
+        194
+      ],
+      [
+        2,
+        "Les getters de l’objet Date",
+        194
+      ],
+      [
+        2,
+        "Les setters de l’objet Date",
+        196
+      ],
+      [
+        1,
+        "Convertir une date au format local",
+        197
+      ],
+      [
+        1,
+        "Définition et présentation des API JavaScript",
+        201
+      ],
+      [
+        1,
+        "Introduction au Browser Object Model (BOM) et à l’objet Window",
+        202
+      ],
+      [
+        1,
+        "Propriétés, méthodes et fonctionnement de l’objet Window",
+        202
+      ],
+      [
+        2,
+        "Les propriétés de l’objet Window",
+        202
+      ],
+      [
+        2,
+        "Les méthodes de Window",
+        204
+      ],
+      [
+        3,
+        "Ouvrir, fermer, redimensionner ou déplacer une fenêtre",
+        204
+      ],
+      [
+        3,
+        "Afficher des boites de dialogue dans une fenêtre",
+        209
+      ],
+      [
+        1,
+        "Présentation de l’objet Navigator",
+        211
+      ],
+      [
+        1,
+        "Les propriétés et méthodes de Navigator",
+        211
+      ],
+      [
+        1,
+        "L’interface et l’objet Geolocation",
+        213
+      ],
+      [
+        1,
+        "Présentation de l’objet History",
+        216
+      ],
+      [
+        1,
+        "Les propriétés et méthodes de History",
+        216
+      ],
+      [
+        1,
+        "Présentation de l’objet Location",
+        219
+      ],
+      [
+        1,
+        "Les propriétés et méthode de l’objet Location",
+        219
+      ],
+      [
+        1,
+        "Présentation de l’objet Screen",
+        221
+      ],
+      [
+        1,
+        "Les propriétés et méthodes de l’objet Screen",
+        221
+      ],
+      [
+        1,
+        "Présentation et définition du DOM ou Document Object Model",
+        224
+      ],
+      [
+        1,
+        "Une première présentation de la structure du DOM",
+        224
+      ],
+      [
+        1,
+        "Les objets Node ou nœuds du DOM",
+        225
+      ],
+      [
+        1,
+        "Les types de nœuds du DOM",
+        226
+      ],
+      [
+        1,
+        "Les interfaces composant le DOM",
+        227
+      ],
+      [
+        1,
+        "Accéder à un élément à partir de son sélecteur CSS associé",
+        229
+      ],
+      [
+        1,
+        "Accéder à un élément en fonction de la valeur de son attribut id",
+        231
+      ],
+      [
+        1,
+        "Accéder à un élément en fonction de la valeur de son attribut class",
+        231
+      ],
+      [
+        1,
+        "Accéder à un élément en fonction de son identité",
+        232
+      ],
+      [
+        1,
+        "Accéder à un élément en fonction de son attribut name",
+        233
+      ],
+      [
+        1,
+        "Accéder directement à des éléments particuliers avec les propriétés de Document",
+        233
+      ],
+      [
+        1,
+        "Accéder au contenu des éléments et le modifier",
+        234
+      ],
+      [
+        1,
+        "Accéder au parent ou à la liste des enfants d’un nœud",
+        237
+      ],
+      [
+        1,
+        "Accéder à un nœud enfant en particulier à partir d’un nœud parent",
+        239
+      ],
+      [
+        1,
+        "Accéder au nœud précédent ou suivant un nœud dans l’architecture DOM",
+        240
+      ],
+      [
+        1,
+        "Obtenir le nom d’un nœud, son type ou son contenu",
+        241
+      ],
+      [
+        1,
+        "Créer de nouveaux nœuds et les ajouter dans l’arborescence du DOM",
+        243
+      ],
+      [
+        2,
+        "Créer un nœud Element ou un nœud Texte",
+        243
+      ],
+      [
+        2,
+        "Insérer un nœud dans le DOM",
+        243
+      ],
+      [
+        1,
+        "Déplacer un nœud dans le DOM",
+        248
+      ],
+      [
+        1,
+        "Cloner ou remplacer un nœud dans le DOM",
+        249
+      ],
+      [
+        1,
+        "Supprimer un nœud du DOM",
+        250
+      ],
+      [
+        1,
+        "Tester la présence d’attributs",
+        252
+      ],
+      [
+        1,
+        "Récupérer la valeur ou le nom d’un attribut ou définir un attribut",
+        253
+      ],
+      [
+        1,
+        "Supprimer un attribut",
+        256
+      ],
+      [
+        1,
+        "Inverser la valeur logique d’un attribut",
+        257
+      ],
+      [
+        1,
+        "Modifier les styles d’un élément",
+        257
+      ],
+      [
+        1,
+        "Présentation et première définition des évènements",
+        260
+      ],
+      [
+        1,
+        "Définir des gestionnaires d’évènements",
+        260
+      ],
+      [
+        2,
+        "Utiliser les attributs HTML pour gérer un évènement",
+        261
+      ],
+      [
+        2,
+        "Utiliser les propriétés JavaScript pour gérer un évènement",
+        262
+      ],
+      [
+        2,
+        "Utiliser la méthode addEventListener() pour gérer un évènement",
+        263
+      ],
+      [
+        1,
+        "Supprimer un gestionnaire d’évènements avec removeEventListener()",
+        264
+      ],
+      [
+        1,
+        "Présentation du phénomène de propagation des évènements",
+        265
+      ],
+      [
+        1,
+        "Les phases de capture et de bouillonnement",
+        266
+      ],
+      [
+        1,
+        "Choisir la phase de déclenchement d’un gestionnaire d’évènements",
+        267
+      ],
+      [
+        1,
+        "Stopper la propagation d’un évènement",
+        270
+      ],
+      [
+        1,
+        "Prévenir le comportement de base d’un évènement",
+        272
+      ],
+      [
+        1,
+        "L’élément HTML input : base du convertisseur",
+        274
+      ],
+      [
+        1,
+        "Création du convertisseur en JavaScript",
+        275
+      ],
+      [
+        1,
+        "Présentation des expressions régulières",
+        278
+      ],
+      [
+        1,
+        "Création d’une première expressions régulière et syntaxe des Regex",
+        278
+      ],
+      [
+        1,
+        "La méthode match() de l’objet String",
+        280
+      ],
+      [
+        1,
+        "La méthode search() de l’objet String",
+        281
+      ],
+      [
+        1,
+        "La méthode replace() de l’objet String",
+        282
+      ],
+      [
+        1,
+        "La méthode split() de l’objet String",
+        283
+      ],
+      [
+        1,
+        "La méthode exec() de l’objet RegExp",
+        284
+      ],
+      [
+        1,
+        "La méthode test() de l’objet RegExp",
+        285
+      ],
+      [
+        1,
+        "Les classes de caractères",
+        286
+      ],
+      [
+        1,
+        "Les classes de caractères et les méta caractères",
+        288
+      ],
+      [
+        1,
+        "Les classes de caractères abrégées ou prédéfinies",
+        290
+      ],
+      [
+        1,
+        "Le point",
+        293
+      ],
+      [
+        1,
+        "Les alternatives",
+        294
+      ],
+      [
+        1,
+        "Les ancres",
+        295
+      ],
+      [
+        1,
+        "Les quantificateurs",
+        297
+      ],
+      [
+        1,
+        "Les sous masques",
+        300
+      ],
+      [
+        1,
+        "Les assertions",
+        302
+      ],
+      [
+        1,
+        "Présentation des options des regex",
+        304
+      ],
+      [
+        1,
+        "Liste des options disponibles et exemples d’utilisation",
+        304
+      ],
+      [
+        1,
+        "Les paramètres du reste",
+        308
+      ],
+      [
+        1,
+        "L’opérateur de décomposition",
+        309
+      ],
+      [
+        1,
+        "Les déclaration de fonctions",
+        311
+      ],
+      [
+        1,
+        "Les expressions de fonctions",
+        311
+      ],
+      [
+        1,
+        "Déclarations de fonctions vs expressions de fonctions",
+        312
+      ],
+      [
+        1,
+        "Les expressions de fonctions fléchées : syntaxe et intérêts",
+        313
+      ],
+      [
+        1,
+        "Les particularités des fonctions fléchées",
+        314
+      ],
+      [
+        2,
+        "Les fonctions fléchées et le mot clef this",
+        314
+      ],
+      [
+        2,
+        "Les fonctions fléchées et l’objet arguments",
+        315
+      ],
+      [
+        1,
+        "Portée et durée de vie des variables",
+        316
+      ],
+      [
+        1,
+        "Les closures en pratique",
+        317
+      ],
+      [
+        1,
+        "La méthode setTimeout()",
+        320
+      ],
+      [
+        1,
+        "La méthode clearTimeout()",
+        321
+      ],
+      [
+        1,
+        "La méthode setInterval()",
+        322
+      ],
+      [
+        1,
+        "La méthode clearInterval()",
+        323
+      ],
+      [
+        1,
+        "Afficher ou cacher un div, un texte, ou n’importe quel élément HTML en CSS",
+        325
+      ],
+      [
+        1,
+        "Afficher ou cacher un div lors d’un clic",
+        325
+      ],
+      [
+        1,
+        "Afficher ou cacher un div lors du survol",
+        327
+      ],
+      [
+        1,
+        "Avant de démarrer…",
+        328
+      ],
+      [
+        1,
+        "Créer un tri dynamique en JavaScript – Partie HTML et ressources utilisées",
+        329
+      ],
+      [
+        1,
+        "Créer un tri dynamique en JavaScript – Script JavaScript",
+        330
+      ],
+      [
+        2,
+        "Création d’une première ébauche de tri",
+        330
+      ],
+      [
+        2,
+        "Création de la fonction de tri avec critères personnalisés",
+        332
+      ],
+      [
+        1,
+        "Les erreurs : origine et pourquoi les traiter",
+        339
+      ],
+      [
+        1,
+        "Gérer une erreur avec les blocs try…catch",
+        339
+      ],
+      [
+        1,
+        "Les exceptions en JavaScript et l’instruction throw",
+        342
+      ],
+      [
+        1,
+        "Le bloc finally",
+        343
+      ],
+      [
+        1,
+        "Présentation et définition du mode strict",
+        345
+      ],
+      [
+        1,
+        "Activer et utiliser le mode strict",
+        346
+      ],
+      [
+        1,
+        "Les différences entre le mode strict et le JavaScript classique en détail",
+        346
+      ],
+      [
+        2,
+        "Déclarer une variable sans let ou var",
+        346
+      ],
+      [
+        2,
+        "Affecter une valeur à une variable ou une propriété non accessible en écriture",
+        347
+      ],
+      [
+        2,
+        "Tenter de supprimer une propriété non supprimable",
+        347
+      ],
+      [
+        2,
+        "Déclarer plusieurs paramètres de même nom dans une fonction",
+        347
+      ],
+      [
+        2,
+        "Utiliser des notations octales",
+        347
+      ],
+      [
+        2,
+        "Définir des propriétés sur des valeurs primitives",
+        347
+      ],
+      [
+        2,
+        "Utiliser with et eval()",
+        347
+      ],
+      [
+        2,
+        "Utiliser this et arguments",
+        348
+      ],
+      [
+        2,
+        "Le mode strict et les noms réservés",
+        348
+      ],
+      [
+        1,
+        "Une première définition des termes « synchrone » et « asynchrone »",
+        350
+      ],
+      [
+        1,
+        "L’importance de l’asynchrone en programmation",
+        351
+      ],
+      [
+        1,
+        "Les fonctions de rappel : à la base de l’asynchrone en JavaScript",
+        351
+      ],
+      [
+        1,
+        "Les limites des fonctions de rappel : le « callback hell »",
+        352
+      ],
+      [
+        1,
+        "L’introduction des promesses : vers une gestion spécifique de l’asynchrone",
+        354
+      ],
+      [
+        1,
+        "Présentation et définition des promesses",
+        356
+      ],
+      [
+        1,
+        "Promesses et APIs",
+        357
+      ],
+      [
+        1,
+        "Créer une promesse avec le constructeur Promise",
+        357
+      ],
+      [
+        1,
+        "Exploiter le résultat d’une promesse avec les méthodes then() et catch()",
+        358
+      ],
+      [
+        1,
+        "Le chainage des promesses",
+        360
+      ],
+      [
+        1,
+        "La composition de promesses",
+        362
+      ],
+      [
+        1,
+        "Le mot clef async",
+        363
+      ],
+      [
+        1,
+        "Le mot clef await",
+        363
+      ],
+      [
+        1,
+        "Utiliser async et await pour réécrire nos promesses",
+        364
+      ],
+      [
+        1,
+        "La gestion des erreurs avec la syntaxe async / await",
+        365
+      ],
+      [
+        1,
+        "Async/ await et all()",
+        366
+      ],
+      [
+        1,
+        "A retenir – La syntaxe async / await",
+        366
+      ],
+      [
+        1,
+        "Le chemin critique du rendu et la performance d’un site",
+        368
+      ],
+      [
+        1,
+        "Les attributs async et defer",
+        369
+      ],
+      [
+        1,
+        "Quand utiliser async ou defer ?",
+        370
+      ],
+      [
+        1,
+        "Présentation des symboles en JavaScript",
+        372
+      ],
+      [
+        1,
+        "Définir des symboles",
+        372
+      ],
+      [
+        1,
+        "Créer un symbole global",
+        372
+      ],
+      [
+        1,
+        "Les well-known symbols",
+        373
+      ],
+      [
+        1,
+        "Cas concrets d’utilisation des symboles",
+        373
+      ],
+      [
+        1,
+        "En résumé",
+        374
+      ],
+      [
+        1,
+        "L’utilité des protocoles iterable et iterateur",
+        375
+      ],
+      [
+        1,
+        "Le protocole itérateur",
+        375
+      ],
+      [
+        1,
+        "Le protocole itérable",
+        375
+      ],
+      [
+        1,
+        "Les fonctions génératrices et l’objet Generator",
+        377
+      ],
+      [
+        1,
+        "Le mot clef yield et l’utilisation des générateurs",
+        377
+      ],
+      [
+        1,
+        "La composition de générateurs",
+        378
+      ],
+      [
+        1,
+        "Qu’est-ce qu’un cookie et quel est l’intérêt d’un cookie ?",
+        381
+      ],
+      [
+        1,
+        "Un cookie est-il dangereux ?",
+        381
+      ],
+      [
+        1,
+        "Obtenir la liste des cookies et créer un cookie en JavaScript",
+        382
+      ],
+      [
+        1,
+        "Les options des cookies",
+        382
+      ],
+      [
+        2,
+        "La portée des cookies : chemin (répertoire) et domaine d’accessibilité",
+        382
+      ],
+      [
+        2,
+        "L’âge maximal et la date d’expiration des cookies",
+        383
+      ],
+      [
+        2,
+        "Les cookies et la sécurité",
+        384
+      ],
+      [
+        1,
+        "Cookies JavaScript et HttpOnly",
+        385
+      ],
+      [
+        1,
+        "Modifier ou supprimer un cookie en JavaScript",
+        385
+      ],
+      [
+        1,
+        "Présentation de l’API Web Storage et des propriétés localstorage et sessionstorage",
+        386
+      ],
+      [
+        1,
+        "Pourquoi utiliser des objets de stockage plutôt que des cookies ?",
+        386
+      ],
+      [
+        1,
+        "Les propriétés et méthodes de localstorage et de sessionstorage",
+        387
+      ],
+      [
+        1,
+        "Utiliser l’API Web Storage – Exemple pratique",
+        387
+      ],
+      [
+        1,
+        "Présentation de l’API IndexedDB",
+        390
+      ],
+      [
+        1,
+        "Ouverture de la connexion à la base de données",
+        390
+      ],
+      [
+        1,
+        "Création d’un objet de stockage ou « object store »",
+        392
+      ],
+      [
+        1,
+        "Initialisation d’une transaction",
+        393
+      ],
+      [
+        1,
+        "Création de requêtes et gestion des résultats",
+        393
+      ],
+      [
+        1,
+        "En résumé",
+        397
+      ],
+      [
+        1,
+        "L’élément HTML canvas",
+        400
+      ],
+      [
+        1,
+        "Dessiner dans un canevas en JavaScript la théorie",
+        401
+      ],
+      [
+        1,
+        "Dessiner un rectangle vide",
+        402
+      ],
+      [
+        1,
+        "Dessiner un rectangle plein",
+        403
+      ],
+      [
+        1,
+        "Dessiner plusieurs rectangles dans le canevas",
+        404
+      ],
+      [
+        1,
+        "Effacer une zone rectangulaire dans le canevas",
+        405
+      ],
+      [
+        1,
+        "Dessiner une ligne",
+        407
+      ],
+      [
+        1,
+        "Dessiner des figures en utilisant plusieurs lignes à la suite",
+        408
+      ],
+      [
+        1,
+        "Dessiner plusieurs lignes avec des arrivées et origines différentes",
+        410
+      ],
+      [
+        1,
+        "Dessiner des arcs de cercle",
+        411
+      ],
+      [
+        1,
+        "Dessiner avec les courbes de Bézier",
+        413
+      ],
+      [
+        1,
+        "Créer un dégradé linéaire dans un canevas",
+        414
+      ],
+      [
+        1,
+        "Créer un dégradé radial dans un canevas",
+        417
+      ],
+      [
+        1,
+        "Création d’un motif dans le canevas",
+        418
+      ],
+      [
+        1,
+        "Gérer la transparence de nos dessins",
+        420
+      ],
+      [
+        1,
+        "Ajouter des ombres à nos figures",
+        422
+      ],
+      [
+        1,
+        "Dessiner du texte dans un canevas",
+        424
+      ],
+      [
+        1,
+        "Insérer une image dans un canevas",
+        425
+      ],
+      [
+        1,
+        "Effectuer une translation du canevas",
+        428
+      ],
+      [
+        1,
+        "Effectuer une rotation du canevas",
+        429
+      ],
+      [
+        1,
+        "Enregistrer l’état courant du canevas et restaurer un état précédent",
+        431
+      ],
+      [
+        1,
+        "Effectuer des transformations complètes du canvas",
+        433
+      ],
+      [
+        1,
+        "Définition et création de modules JavaScript",
+        436
+      ],
+      [
+        1,
+        "Les fonctionnalités principales des modules",
+        437
+      ],
+      [
+        2,
+        "Le mode strict",
+        437
+      ],
+      [
+        2,
+        "La portée des modules",
+        437
+      ],
+      [
+        2,
+        "L’évaluation des modules",
+        438
+      ],
+      [
+        2,
+        "Les modules utilisent defer",
+        439
+      ],
+      [
+        2,
+        "L’utilisation d’async avec les modules",
+        439
+      ],
+      [
+        1,
+        "En résumé",
+        440
+      ],
+      [
+        1,
+        "Qu’est-ce que JSON ?",
+        442
+      ],
+      [
+        1,
+        "Les structures de données et leur représentation JSON",
+        442
+      ],
+      [
+        1,
+        "JSON et JavaScript",
+        443
+      ],
+      [
+        1,
+        "AJAX, histoire et présentation",
+        445
+      ],
+      [
+        1,
+        "L’objet XMLHttpRequest et l’API Fetch",
+        445
+      ],
+      [
+        1,
+        "Créer une première requête Ajax",
+        447
+      ],
+      [
+        1,
+        "Prendre en charge la réponse renvoyée par le serveur",
+        448
+      ],
+      [
+        2,
+        "Utiliser les gestionnaires d’événements load, error et progress",
+        449
+      ],
+      [
+        2,
+        "Utiliser la propriété readyState et le gestionnaire onreadystatechange",
+        450
+      ],
+      [
+        1,
+        "Effectuer des requêtes cross-origin – CORS",
+        451
+      ],
+      [
+        1,
+        "Liste des propriétés et méthodes de l’objet XMLHttpRequest",
+        452
+      ],
+      [
+        2,
+        "Les propriétés de l’objet XMLHttpRequest",
+        452
+      ],
+      [
+        2,
+        "Les méthodes de l’objet XMLHttpRequest",
+        452
+      ],
+      [
+        1,
+        "Présentation de l’API Fetch et de la méthode fetch()",
+        454
+      ],
+      [
+        1,
+        "Passer des options à fetch()",
+        455
+      ]
+    ],
+    "metadata_dates_are_not_publication_dates": true,
+    "pages_without_extracted_text": [
+      1,
+      7,
+      20,
+      26,
+      50,
+      79,
+      84,
+      90,
+      97,
+      98,
+      103,
+      111,
+      119,
+      148,
+      199,
+      200,
+      205,
+      217,
+      218,
+      220,
+      223,
+      235,
+      236,
+      238,
+      242,
+      251,
+      259,
+      269,
+      277,
+      303,
+      307,
+      319,
+      337,
+      338,
+      349,
+      371,
+      379,
+      380,
+      399,
+      406,
+      423,
+      434,
+      435,
+      441,
+      457
+    ],
+    "urls_declared_in_document": [],
+    "rights_signals_to_review": []
+  },
+  {
+    "path": "Les cours en pdf/Cours-Complet-PHP-et-MySQL-2020.pdf",
+    "bytes": 16935195,
+    "sha256": "e6949aca16df1923a464aad53823a2f6c642b990c8ee52ceecc434d9812dbfa0",
+    "status": "a_confirmer",
+    "original_url": null,
+    "rights": "unknown",
+    "publication_allowed": false,
+    "scope": "Metadata, outline and textual signals only; not a scientific or rights review.",
+    "pages": 686,
+    "metadata_declared_in_file": {
+      "format": "PDF 1.7",
+      "title": "",
+      "author": "Pierre GIRAUD",
+      "subject": "",
+      "keywords": "",
+      "creator": "Microsoft Word",
+      "producer": "",
+      "creationDate": "D:20191113104650+00'00'",
+      "modDate": "D:20191113104650+00'00'",
+      "trapped": "",
+      "encryption": null
+    },
+    "encrypted": false,
+    "outline": [
+      [
+        1,
+        "De quoi traite ce cours ?",
+        5
+      ],
+      [
+        1,
+        "Quels sont les objectifs du cours et à qui s’adresse-t-il ?",
+        5
+      ],
+      [
+        1,
+        "Méthodologie et pédagogie",
+        6
+      ],
+      [
+        1,
+        "Plan et déroulement du cours",
+        6
+      ],
+      [
+        1,
+        "Définition et rôle du PHP",
+        8
+      ],
+      [
+        1,
+        "Sites statiques et sites dynamiques",
+        8
+      ],
+      [
+        1,
+        "Définition et rôle du MySQL",
+        9
+      ],
+      [
+        1,
+        "Pourquoi utiliser le PHP et MySQL ?",
+        10
+      ],
+      [
+        1,
+        "Le fonctionnement d’Internet et du Web",
+        12
+      ],
+      [
+        1,
+        "Langages client side et server side",
+        13
+      ],
+      [
+        1,
+        "Le travail en local et le travail en production",
+        15
+      ],
+      [
+        1,
+        "Recréer une architecture serveur sur son ordinateur",
+        15
+      ],
+      [
+        1,
+        "L’éditeur de texte, outil indispensable pour écrire du code",
+        16
+      ],
+      [
+        1,
+        "Où écrire le code PHP ?",
+        17
+      ],
+      [
+        1,
+        "La balise PHP",
+        17
+      ],
+      [
+        1,
+        "Syntaxe PHP de base",
+        18
+      ],
+      [
+        1,
+        "Enregistrer et exécuter un fichier PHP",
+        20
+      ],
+      [
+        1,
+        "Une première définition : les structures de langage",
+        24
+      ],
+      [
+        1,
+        "Les structures de langage echo et print",
+        24
+      ],
+      [
+        1,
+        "L’usage des apostrophes et des guillemets pour afficher des chaines de caractères",
+        27
+      ],
+      [
+        1,
+        "Qu’est-ce qu’une variable ?",
+        31
+      ],
+      [
+        1,
+        "Les règles de déclaration des variables en PHP",
+        31
+      ],
+      [
+        1,
+        "Déclarer une variable PHP en pratique",
+        32
+      ],
+      [
+        1,
+        "Afficher et modifier le contenu d’une variable PHP",
+        33
+      ],
+      [
+        1,
+        "Les opérateurs d’affection et de comparaison",
+        35
+      ],
+      [
+        1,
+        "A quoi servent de manière concrète les variables PHP ?",
+        35
+      ],
+      [
+        1,
+        "Le type chaîne de caractères ou String",
+        37
+      ],
+      [
+        1,
+        "Les types de données nombre entier (Integer) et nombre décimal (Float ou Double)",
+        39
+      ],
+      [
+        1,
+        "Le type de données booléen (Boolean)",
+        41
+      ],
+      [
+        1,
+        "Le type de données Null",
+        42
+      ],
+      [
+        1,
+        "Les types de données PHP tableau (Array) et objet (Object)",
+        43
+      ],
+      [
+        1,
+        "Le type de données ressource (Resource)",
+        44
+      ],
+      [
+        1,
+        "Qu’est-ce qu’un opérateur ?",
+        45
+      ],
+      [
+        1,
+        "Les opérateurs de chaines et la concaténation en PHP",
+        45
+      ],
+      [
+        1,
+        "Les opérateurs arithmétiques",
+        49
+      ],
+      [
+        1,
+        "Les opérateurs d’affectation et opérateurs combinés",
+        53
+      ],
+      [
+        1,
+        "Présentation des conditions en PHP",
+        59
+      ],
+      [
+        1,
+        "Présentation des opérateurs de comparaison",
+        59
+      ],
+      [
+        1,
+        "Utiliser les opérateurs de comparaison",
+        61
+      ],
+      [
+        1,
+        "Les opérateurs de comparaison ternaire, spaceship et fusion null",
+        64
+      ],
+      [
+        1,
+        "La condition if en PHP",
+        65
+      ],
+      [
+        1,
+        "Inverser la valeur logique d’une condition",
+        66
+      ],
+      [
+        1,
+        "La condition if…else en PHP",
+        68
+      ],
+      [
+        1,
+        "La condition if…elseif…else en PHP",
+        70
+      ],
+      [
+        1,
+        "Imbriquer plusieurs conditions",
+        73
+      ],
+      [
+        1,
+        "Présentation des opérateurs logiques",
+        74
+      ],
+      [
+        1,
+        "Récapitulatif : l’ordre de priorité des opérateurs",
+        75
+      ],
+      [
+        1,
+        "Utilisation des opérateurs logiques avec les conditions",
+        76
+      ],
+      [
+        2,
+        "Une condition avec plusieurs comparaisons",
+        76
+      ],
+      [
+        2,
+        "Inverser la valeur logique d’une variable, d’une condition ou d’un test",
+        79
+      ],
+      [
+        1,
+        "L’opérateur ternaire et les structures conditionnelles ternaires",
+        83
+      ],
+      [
+        1,
+        "L’opérateur fusion null",
+        85
+      ],
+      [
+        1,
+        "Présentation des boucles",
+        91
+      ],
+      [
+        1,
+        "Les opérateurs d’incrémentation et de décrémentation",
+        91
+      ],
+      [
+        1,
+        "La boucle PHP while",
+        94
+      ],
+      [
+        1,
+        "La boucle PHP do…while",
+        96
+      ],
+      [
+        1,
+        "La boucle PHP for",
+        98
+      ],
+      [
+        1,
+        "La boucle PHP foreach",
+        99
+      ],
+      [
+        1,
+        "Déterminer la boucle à utiliser selon la situation",
+        100
+      ],
+      [
+        1,
+        "Présentation de include et de require et cas d’utilisation",
+        101
+      ],
+      [
+        1,
+        "Les différences entre include, include_once, require et require_once",
+        101
+      ],
+      [
+        1,
+        "Exemples d’utilisation de include, include_once, require et require_once",
+        102
+      ],
+      [
+        1,
+        "Définition des fonctions et fonctions internes ou prêtes à l’emploi",
+        107
+      ],
+      [
+        1,
+        "Les fonctions définies par l’utilisateur en PHP",
+        107
+      ],
+      [
+        1,
+        "Les paramètres et arguments des fonctions PHP",
+        109
+      ],
+      [
+        1,
+        "Un point sur le cours jusqu’ici",
+        112
+      ],
+      [
+        1,
+        "Passer des arguments par référence",
+        113
+      ],
+      [
+        1,
+        "Définir des valeurs par défaut pour les paramètres de nos fonctions",
+        115
+      ],
+      [
+        1,
+        "Créer une fonction avec un nombre de paramètres variables",
+        117
+      ],
+      [
+        1,
+        "Le PHP, un langage au typage faible",
+        118
+      ],
+      [
+        2,
+        "Le typage des arguments",
+        118
+      ],
+      [
+        2,
+        "Le typage strict",
+        120
+      ],
+      [
+        1,
+        "Avantages et spécificités de l’instruction return",
+        122
+      ],
+      [
+        1,
+        "La déclaration des types de valeurs de retour",
+        125
+      ],
+      [
+        1,
+        "Définition : la portée des variables en PHP",
+        128
+      ],
+      [
+        1,
+        "Accéder à une variable de portée globale depuis un espace local",
+        130
+      ],
+      [
+        1,
+        "Accéder à une variable définie localement depuis l’espace global",
+        132
+      ],
+      [
+        1,
+        "Le mot clef static",
+        133
+      ],
+      [
+        1,
+        "Définition des constantes PHP",
+        135
+      ],
+      [
+        1,
+        "Créer ou définir une constante en PHP",
+        135
+      ],
+      [
+        1,
+        "Les constantes prédéfinies et les constantes magiques en PHP",
+        136
+      ],
+      [
+        1,
+        "Présentation des tableaux en PHP",
+        142
+      ],
+      [
+        1,
+        "Création d’un tableau numéroté ou indexé en PHP",
+        142
+      ],
+      [
+        1,
+        "Afficher les valeurs d’un tableau numéroté",
+        144
+      ],
+      [
+        1,
+        "Présentation des tableaux associatifs en PHP",
+        150
+      ],
+      [
+        1,
+        "Créer un tableau associatif en PHP",
+        150
+      ],
+      [
+        1,
+        "Récupérer et afficher les valeurs d’un tableau associatif",
+        151
+      ],
+      [
+        1,
+        "Définition des tableaux multidimensionnels en PHP",
+        154
+      ],
+      [
+        1,
+        "Créer un tableau multidimensionnel en PHP",
+        154
+      ],
+      [
+        1,
+        "Récupérer ou afficher une valeur en particulier d’un tableau multidimensionnel",
+        156
+      ],
+      [
+        1,
+        "Parcourir et afficher les valeurs d’un tableau multidimensionnel",
+        160
+      ],
+      [
+        1,
+        "Afficher rapidement la structure d’un tableau en PHP",
+        163
+      ],
+      [
+        1,
+        "Le Timestamp UNIX",
+        167
+      ],
+      [
+        1,
+        "Obtenir un Timestamp et le Timestamp actuel en PHP",
+        167
+      ],
+      [
+        2,
+        "Obtenir le Timestamp relatif à la date actuelle en PHP",
+        167
+      ],
+      [
+        2,
+        "Obtenir le Timestamp d’une date donnée en PHP",
+        168
+      ],
+      [
+        2,
+        "Obtenir un Timestamp à partir d’une chaine de caractères",
+        170
+      ],
+      [
+        1,
+        "Obtenir une date à partir d’un Timestamp en PHP",
+        172
+      ],
+      [
+        1,
+        "La fonction PHP date() et les formats de date",
+        175
+      ],
+      [
+        1,
+        "Formater une date en PHP : la gestion du décalage horaire",
+        177
+      ],
+      [
+        1,
+        "Transformer une date en français",
+        179
+      ],
+      [
+        1,
+        "La comparaison de dates en PHP",
+        182
+      ],
+      [
+        1,
+        "La validation de dates : en quoi est-ce utile ?",
+        183
+      ],
+      [
+        1,
+        "Tester la validité d’une date",
+        184
+      ],
+      [
+        1,
+        "Tester la validité d’un format de date locale",
+        185
+      ],
+      [
+        1,
+        "Présentation des variables superglobales",
+        191
+      ],
+      [
+        1,
+        "La variable superglobale $GLOBALS",
+        191
+      ],
+      [
+        1,
+        "La variable superglobale $_SERVER",
+        195
+      ],
+      [
+        1,
+        "La variable superglobale $_REQUEST",
+        196
+      ],
+      [
+        1,
+        "La variable superglobale $_ENV",
+        196
+      ],
+      [
+        1,
+        "La variable superglobale $_FILES",
+        197
+      ],
+      [
+        1,
+        "Les variables superglobales $_GET et $_POST",
+        197
+      ],
+      [
+        1,
+        "La variable superglobale $_COOKIE",
+        199
+      ],
+      [
+        1,
+        "La variable superglobale $_SESSION",
+        199
+      ],
+      [
+        1,
+        "Présentation des cookies",
+        200
+      ],
+      [
+        1,
+        "Créer un cookie en PHP",
+        200
+      ],
+      [
+        1,
+        "Récupérer la valeur d’un cookie",
+        203
+      ],
+      [
+        1,
+        "Modifier la valeur d’un cookie ou supprimer un cookie",
+        204
+      ],
+      [
+        1,
+        "Présentation des sessions PHP",
+        207
+      ],
+      [
+        1,
+        "Démarrer une session en PHP",
+        207
+      ],
+      [
+        1,
+        "Définir et récupérer des variables de session",
+        209
+      ],
+      [
+        1,
+        "Terminer une session et détruire les variables de session",
+        211
+      ],
+      [
+        1,
+        "La manipulation de fichiers en PHP",
+        215
+      ],
+      [
+        1,
+        "Lire un fichier entier en PHP",
+        215
+      ],
+      [
+        1,
+        "Conserver la mise en forme d’un fichier avant affichage",
+        218
+      ],
+      [
+        1,
+        "Ouvrir un fichier en PHP",
+        221
+      ],
+      [
+        1,
+        "Lire un fichier partie par partie",
+        222
+      ],
+      [
+        2,
+        "Lire un fichier jusqu’à un certain point avec fread()",
+        222
+      ],
+      [
+        2,
+        "Lire un fichier ligne par ligne avec fgets()",
+        223
+      ],
+      [
+        2,
+        "Lire un fichier caractère par caractère avec getc()",
+        224
+      ],
+      [
+        1,
+        "Trouver la fin d’un fichier de taille inconnue",
+        225
+      ],
+      [
+        1,
+        "La place du curseur interne ou pointeur de fichier",
+        227
+      ],
+      [
+        1,
+        "Déplacer le curseur manuellement",
+        230
+      ],
+      [
+        1,
+        "Fermer un fichier",
+        231
+      ],
+      [
+        1,
+        "Créer et écrire dans un fichier en PHP : les méthodes disponibles",
+        233
+      ],
+      [
+        1,
+        "Écrire dans un fichier avec file_put_contents()",
+        233
+      ],
+      [
+        1,
+        "Créer un fichier PHP avec fopen()",
+        237
+      ],
+      [
+        1,
+        "Écrire dans un fichier avec fwrite()",
+        238
+      ],
+      [
+        1,
+        "Tester l’existence d’un fichier",
+        243
+      ],
+      [
+        1,
+        "Renommer un fichier",
+        245
+      ],
+      [
+        1,
+        "Effacer un fichier",
+        246
+      ],
+      [
+        1,
+        "Introduction aux permissions des fichiers et au Chmod",
+        247
+      ],
+      [
+        1,
+        "Vérifier et modifier les permissions d’un fichier",
+        249
+      ],
+      [
+        1,
+        "Présentation des expressions régulières",
+        253
+      ],
+      [
+        1,
+        "Regex POSIX contre regex PCRE",
+        253
+      ],
+      [
+        1,
+        "Création de premières expressions régulières",
+        253
+      ],
+      [
+        1,
+        "Référence : liste des fonctions PCRE PHP",
+        256
+      ],
+      [
+        1,
+        "Les fonctions PHP preg_match() et preg_match_all()",
+        256
+      ],
+      [
+        1,
+        "Les fonctions PHP preg_filter(), preg_replace(), preg_replace_callback() et preg_replace_callback_array()",
+        260
+      ],
+      [
+        1,
+        "La fonction PHP preg_grep()",
+        263
+      ],
+      [
+        1,
+        "La fonction PHP preg_split()",
+        264
+      ],
+      [
+        1,
+        "La fonction PHP preg_quote()",
+        265
+      ],
+      [
+        1,
+        "La fonction PHP preg_last_error()",
+        265
+      ],
+      [
+        1,
+        "Les classes de caractères",
+        266
+      ],
+      [
+        1,
+        "Les classes de caractères et les méta caractères",
+        269
+      ],
+      [
+        1,
+        "Les classes de caractères abrégées ou prédéfinies",
+        272
+      ],
+      [
+        1,
+        "Le point",
+        275
+      ],
+      [
+        1,
+        "Les alternatives",
+        277
+      ],
+      [
+        1,
+        "Les ancres",
+        278
+      ],
+      [
+        1,
+        "Les quantificateurs",
+        280
+      ],
+      [
+        1,
+        "Les sous masques",
+        283
+      ],
+      [
+        1,
+        "Les assertions",
+        286
+      ],
+      [
+        1,
+        "Résumé : liste complète des métacaractères des expressions régulières",
+        288
+      ],
+      [
+        1,
+        "Présentation des options des regex",
+        289
+      ],
+      [
+        1,
+        "Liste des options disponibles et exemples d’utilisation",
+        289
+      ],
+      [
+        1,
+        "Conclusion sur les expressions régulières en PHP",
+        291
+      ],
+      [
+        1,
+        "Qu’est-ce que la programmation orientée objet (POO) ?",
+        296
+      ],
+      [
+        1,
+        "Classes, objets et instance : première approche",
+        297
+      ],
+      [
+        1,
+        "Classes et objets : exemple de création",
+        298
+      ],
+      [
+        1,
+        "Classes, instances et objets : l’essentiel à retenir",
+        301
+      ],
+      [
+        1,
+        "Les propriétés : définition et usage",
+        302
+      ],
+      [
+        1,
+        "Les méthodes : définition et usage",
+        304
+      ],
+      [
+        1,
+        "La méthode constructeur : définition et usage",
+        309
+      ],
+      [
+        1,
+        "La méthode destructeur",
+        313
+      ],
+      [
+        1,
+        "Le principe d’encapsulation",
+        315
+      ],
+      [
+        1,
+        "Les niveaux de visibilité des propriétés, méthodes et constantes en POO PHP",
+        316
+      ],
+      [
+        1,
+        "Comment bien choisir le niveau de visibilité des différents éléments d’une classe",
+        318
+      ],
+      [
+        1,
+        "Étendre une classe : principe et utilité",
+        319
+      ],
+      [
+        1,
+        "Comment étendre une classe en pratique",
+        319
+      ],
+      [
+        1,
+        "Les classes étendues et la visibilité",
+        320
+      ],
+      [
+        1,
+        "Définition de nouvelles propriétés et méthodes dans une classe étendue et surcharge",
+        324
+      ],
+      [
+        1,
+        "Comprendre la puissance et les risques liés aux classes étendues à travers l’exemple de la solution e-commerce PrestaShop",
+        327
+      ],
+      [
+        1,
+        "La surcharge de propriétés et de méthodes en PHP orienté objet",
+        329
+      ],
+      [
+        1,
+        "Accéder à une méthode ou une propriété surchargée grâce à l’opérateur de résolution de portée",
+        332
+      ],
+      [
+        1,
+        "Rappel sur les constantes et définition de constantes dans une classe",
+        336
+      ],
+      [
+        1,
+        "Accéder à une constante avec l’opérateur de résolution de portée",
+        337
+      ],
+      [
+        1,
+        "Définition des propriétés et méthodes statiques",
+        343
+      ],
+      [
+        1,
+        "Définir et accéder à des propriétés et à des méthodes statiques",
+        343
+      ],
+      [
+        1,
+        "Les classes et méthodes abstraites : définition et intérêt",
+        347
+      ],
+      [
+        1,
+        "Définir des classes et des méthodes abstraites en pratique",
+        348
+      ],
+      [
+        1,
+        "Étendre des classes abstraites et implémenter des méthodes abstraites",
+        349
+      ],
+      [
+        1,
+        "Définition des interfaces en PHP objet et différence avec les classes abstraites",
+        354
+      ],
+      [
+        1,
+        "Définir et implémenter une interface en pratique",
+        355
+      ],
+      [
+        1,
+        "Interface ou classe abstraite : comment choisir ?",
+        359
+      ],
+      [
+        1,
+        "Les interfaces prédéfinies",
+        360
+      ],
+      [
+        1,
+        "Définition et liste des méthodes magiques PHP",
+        361
+      ],
+      [
+        1,
+        "Les méthodes magiques __construct() et __destruct()",
+        361
+      ],
+      [
+        1,
+        "Les méthodes magiques __call() et __callStatic()",
+        362
+      ],
+      [
+        1,
+        "Les méthodes magiques __get(), __set(), __isset() et __unset()",
+        364
+      ],
+      [
+        1,
+        "La méthode magique __toString()",
+        367
+      ],
+      [
+        1,
+        "La méthode magique __invoke()",
+        368
+      ],
+      [
+        1,
+        "La méthode magique __clone()",
+        370
+      ],
+      [
+        1,
+        "Les méthodes magiques __sleep(), __wakeup(), __set_state() et debugInfo()",
+        371
+      ],
+      [
+        1,
+        "Principe et intérêt du chainage de méthodes en POO PHP",
+        373
+      ],
+      [
+        1,
+        "Le chaînage de méthodes en pratique",
+        373
+      ],
+      [
+        1,
+        "Découverte des fonctions anonymes et de la classe Closure",
+        376
+      ],
+      [
+        1,
+        "Appeler une fonction anonyme",
+        376
+      ],
+      [
+        2,
+        "Auto-invoquer une fonction anonyme",
+        377
+      ],
+      [
+        2,
+        "Utiliser une fonction anonyme comme fonction de rappel",
+        378
+      ],
+      [
+        2,
+        "Appeler des fonctions anonymes en utilisant des variables",
+        380
+      ],
+      [
+        1,
+        "Définition et intérêt des classes anonymes",
+        381
+      ],
+      [
+        1,
+        "Créer et utiliser des classes anonymes",
+        381
+      ],
+      [
+        1,
+        "Tenter d’auto-charger une classe inaccessible",
+        390
+      ],
+      [
+        1,
+        "Définir une méthode finale",
+        392
+      ],
+      [
+        1,
+        "Définir une classe finale",
+        397
+      ],
+      [
+        1,
+        "Définition et intérêt de la résolution statique à la volée",
+        399
+      ],
+      [
+        1,
+        "Utilisation de la résolution statique à la volée et de static::",
+        403
+      ],
+      [
+        1,
+        "Définition et intérêt des traits",
+        406
+      ],
+      [
+        1,
+        "Utiliser les traits en pratique",
+        410
+      ],
+      [
+        1,
+        "Ordre de précédence (ordre de priorité)",
+        412
+      ],
+      [
+        1,
+        "Inclusion de plusieurs traits et gestion des conflits",
+        415
+      ],
+      [
+        1,
+        "Les traits composés (héritage de traits)",
+        420
+      ],
+      [
+        1,
+        "Parcourir un objet en utilisant une boucle foreach",
+        421
+      ],
+      [
+        1,
+        "Le passage de variables par valeur ou par « référence » (alias)",
+        427
+      ],
+      [
+        1,
+        "Le passage des objets en PHP",
+        429
+      ],
+      [
+        1,
+        "Les principes du clonage d’objets",
+        435
+      ],
+      [
+        1,
+        "Exemple de clonage d’objets",
+        435
+      ],
+      [
+        1,
+        "Principe de la comparaison d’objets",
+        438
+      ],
+      [
+        1,
+        "Comparer des objets en pratique",
+        438
+      ],
+      [
+        1,
+        "Présentation des espaces de noms",
+        443
+      ],
+      [
+        1,
+        "Définir un espace de noms simple",
+        443
+      ],
+      [
+        1,
+        "Définir un sous espace de noms",
+        445
+      ],
+      [
+        1,
+        "Accéder aux éléments d’un espace de noms",
+        445
+      ],
+      [
+        1,
+        "La commande namespace et la constante magique __NAMESPACE__",
+        448
+      ],
+      [
+        1,
+        "Accéder à un élément du contexte global depuis un espace de noms",
+        449
+      ],
+      [
+        1,
+        "Importation (des éléments) d’un espace de noms et création d’alias",
+        450
+      ],
+      [
+        1,
+        "Présentation des filtres et de l’extension PHP filter",
+        453
+      ],
+      [
+        1,
+        "Les fonctions de l’extension filtre et la liste des filtres disponibles",
+        453
+      ],
+      [
+        1,
+        "Nettoyer et valides des données en PHP : choisir la fonction et le filtre adaptés",
+        457
+      ],
+      [
+        1,
+        "Les filtres de validation",
+        459
+      ],
+      [
+        1,
+        "Les filtres de nettoyage",
+        462
+      ],
+      [
+        1,
+        "Liste et utilisation des options et des drapeaux avec les filtres",
+        466
+      ],
+      [
+        1,
+        "Valider une adresse IP",
+        472
+      ],
+      [
+        1,
+        "Nettoyer et valider une adresse mail",
+        474
+      ],
+      [
+        1,
+        "Nettoyer et valider une URL",
+        476
+      ],
+      [
+        1,
+        "Les limites des filtres",
+        477
+      ],
+      [
+        1,
+        "Qu’est-ce qu’une erreur en PHP ?",
+        478
+      ],
+      [
+        1,
+        "La gestion des erreurs par le PHP et les types d’erreurs",
+        480
+      ],
+      [
+        1,
+        "Créer des gestionnaires d’erreurs personnalisés",
+        483
+      ],
+      [
+        1,
+        "Présentation des exceptions en PHP 5",
+        486
+      ],
+      [
+        1,
+        "Lancer et attraper une exception",
+        486
+      ],
+      [
+        1,
+        "Les exceptions et les erreurs en PHP 7",
+        492
+      ],
+      [
+        1,
+        "Le bloc finally",
+        494
+      ],
+      [
+        1,
+        "Qu’est-ce qu’une base de données ?",
+        497
+      ],
+      [
+        1,
+        "Pourquoi utiliser les bases de données ?",
+        497
+      ],
+      [
+        1,
+        "Qu’est-ce que le SQL ?",
+        497
+      ],
+      [
+        1,
+        "Qu’est-ce que MySQL ?",
+        498
+      ],
+      [
+        1,
+        "Qu’est-ce que phpMyAdmin ?",
+        498
+      ],
+      [
+        1,
+        "Pourquoi utiliser le PHP et MySQL si je peux directement utiliser phpMyAdmin ?",
+        499
+      ],
+      [
+        1,
+        "En résumé : les notions à retenir",
+        499
+      ],
+      [
+        1,
+        "Structure d’une base de données",
+        501
+      ],
+      [
+        1,
+        "Exemple d’une base de données WordPress vue depuis phpMyAdmin",
+        502
+      ],
+      [
+        1,
+        "Qui crée et comment créer les bases de données et les tables ?",
+        508
+      ],
+      [
+        1,
+        "Se connecter à MySQL en PHP : les API proposées par le PHP",
+        509
+      ],
+      [
+        1,
+        "Quelle API préférer : MySQLi ou PDO ?",
+        509
+      ],
+      [
+        1,
+        "Connexion au serveur avec MySQLi orienté objet",
+        510
+      ],
+      [
+        1,
+        "Connexion au serveur avec MySQLi procédural",
+        511
+      ],
+      [
+        1,
+        "Connexion au serveur avec PDO",
+        512
+      ],
+      [
+        1,
+        "Fermer la connexion à la base de données",
+        515
+      ],
+      [
+        1,
+        "Création d’une base de données en utilisant PDO",
+        518
+      ],
+      [
+        1,
+        "Création d’une table en utilisant MySQL et PDO",
+        520
+      ],
+      [
+        1,
+        "Création d’une BDD et d’une table avec phpMyAdmin",
+        524
+      ],
+      [
+        1,
+        "Insérer des données dans une table",
+        528
+      ],
+      [
+        1,
+        "Insérer plusieurs entrées dans une table",
+        530
+      ],
+      [
+        1,
+        "Préparer ses requêtes : comment ça marche ?",
+        536
+      ],
+      [
+        1,
+        "Un premier point sur l’injection SQL",
+        536
+      ],
+      [
+        1,
+        "Les méthodes execute(), bindParam() et bindValue()",
+        538
+      ],
+      [
+        1,
+        "Exemples pratiques de requêtes préparées",
+        540
+      ],
+      [
+        2,
+        "Avec execute(array) et des marqueurs nommés",
+        540
+      ],
+      [
+        2,
+        "Avec execute(array) et des marqueurs interrogatifs",
+        542
+      ],
+      [
+        2,
+        "En utilisant bindValue et des marqueurs nommés",
+        544
+      ],
+      [
+        2,
+        "En utilisant bindValue et des marqueurs interrogatifs",
+        546
+      ],
+      [
+        2,
+        "En utilisant bindParam et des marqueurs nommés ou interrogatifs",
+        548
+      ],
+      [
+        1,
+        "Mettre à jour des données dans une table",
+        553
+      ],
+      [
+        1,
+        "Modifier la structure d’une table",
+        557
+      ],
+      [
+        2,
+        "Ajouter une colonne dans une table",
+        557
+      ],
+      [
+        2,
+        "Supprimer une colonne dans une table",
+        559
+      ],
+      [
+        2,
+        "Modifier une colonne dans une table",
+        560
+      ],
+      [
+        1,
+        "Supprimer des données d’une table",
+        562
+      ],
+      [
+        2,
+        "Supprimer une ou plusieurs entrées choisies d’une table",
+        562
+      ],
+      [
+        2,
+        "Supprimer toutes les données d’une table",
+        563
+      ],
+      [
+        1,
+        "Supprimer complètement une table de la base de données",
+        565
+      ],
+      [
+        1,
+        "Supprimer complètement une base de données",
+        567
+      ],
+      [
+        1,
+        "La sélection simple de données dans une base de données",
+        569
+      ],
+      [
+        1,
+        "Récupérer toutes les valeurs dans une table",
+        573
+      ],
+      [
+        1,
+        "Ne récupérer que les valeurs uniques (par colonne) dans une table",
+        574
+      ],
+      [
+        1,
+        "Mettre en ordre les valeurs récupérées dans une table",
+        577
+      ],
+      [
+        1,
+        "La clause SQL WHERE",
+        580
+      ],
+      [
+        1,
+        "Les opérateurs SQL AND, OR et NOT",
+        582
+      ],
+      [
+        1,
+        "La clause LIMIT",
+        590
+      ],
+      [
+        1,
+        "L’opérateur SQL LIKE et les jokers (wildcards)",
+        592
+      ],
+      [
+        1,
+        "Les opérateurs SQL IN et BETWEEN",
+        595
+      ],
+      [
+        1,
+        "Les fonctions d’agrégation",
+        600
+      ],
+      [
+        2,
+        "Les fonctions min() et max()",
+        600
+      ],
+      [
+        2,
+        "La fonction count()",
+        602
+      ],
+      [
+        2,
+        "La fonction avg()",
+        603
+      ],
+      [
+        2,
+        "La fonction sum()",
+        605
+      ],
+      [
+        1,
+        "Les fonctions scalaires",
+        606
+      ],
+      [
+        2,
+        "Les fonctions lcase() et ucase()",
+        606
+      ],
+      [
+        2,
+        "La fonction length()",
+        607
+      ],
+      [
+        2,
+        "La fonction round()",
+        609
+      ],
+      [
+        2,
+        "La fonction now()",
+        611
+      ],
+      [
+        1,
+        "Les fonctions d’agrégation et les critères de sélection",
+        612
+      ],
+      [
+        2,
+        "L’instruction GROUP BY",
+        612
+      ],
+      [
+        2,
+        "La clause SQL HAVING",
+        614
+      ],
+      [
+        1,
+        "Manipuler des données de plusieurs tables : quel intérêt ?",
+        618
+      ],
+      [
+        1,
+        "Principe de fonctionnement des jointures",
+        618
+      ],
+      [
+        1,
+        "Les alias en SQL",
+        619
+      ],
+      [
+        1,
+        "Les différents types de jointures",
+        622
+      ],
+      [
+        1,
+        "Préparation à l’utilisation des jointures : création d’une deuxième table",
+        622
+      ],
+      [
+        1,
+        "L’INNER JOIN",
+        624
+      ],
+      [
+        1,
+        "Le LEFT (OUTER) JOIN",
+        627
+      ],
+      [
+        1,
+        "Le RIGHT (OUTER) JOIN",
+        633
+      ],
+      [
+        1,
+        "Le FULL (OUTER) JOIN",
+        635
+      ],
+      [
+        1,
+        "Le CROSS JOIN",
+        636
+      ],
+      [
+        1,
+        "Le SELF JOIN",
+        638
+      ],
+      [
+        1,
+        "Conditions d’utilisation de l’opérateur SQL UNION",
+        643
+      ],
+      [
+        1,
+        "Utiliser l’opérateur UNION pour simuler un FULL OUTER JOIN en MySQL",
+        649
+      ],
+      [
+        1,
+        "L’opérateur SQL EXISTS",
+        654
+      ],
+      [
+        1,
+        "L’opérateur SQL ANY",
+        656
+      ],
+      [
+        1,
+        "L’opérateur SQL ALL",
+        658
+      ],
+      [
+        1,
+        "Définition et rôle des formulaires HTML",
+        661
+      ],
+      [
+        1,
+        "L’élément form et ses attributs",
+        661
+      ],
+      [
+        1,
+        "Création d’un formulaire HTML",
+        662
+      ],
+      [
+        1,
+        "Les superglobales $_POST et $_GET",
+        666
+      ],
+      [
+        1,
+        "Affichage simple des données de formulaire reçues",
+        666
+      ],
+      [
+        1,
+        "Manipulation et stockage de données",
+        669
+      ],
+      [
+        1,
+        "Ne jamais faire confiance aux données utilisateurs",
+        674
+      ],
+      [
+        1,
+        "Les failles XSS et l’injection",
+        675
+      ],
+      [
+        1,
+        "La validation des données du formulaire dans le navigateur",
+        679
+      ],
+      [
+        1,
+        "La validation des données du formulaire sur serveur",
+        681
+      ]
+    ],
+    "metadata_dates_are_not_publication_dates": true,
+    "pages_without_extracted_text": [],
+    "urls_declared_in_document": [
+      "http://php.net/manual/fr/datetime.formats.php.",
+      "http://php.net/manual/fr/pdo.constants.php.",
+      "http://php.net/manual/fr/timezones.php.",
+      "http://www.apachefriends.org/",
+      "http://www.mamp.info/",
+      "http://www.wampserver.com/"
+    ],
+    "rights_signals_to_review": []
+  },
+  {
+    "path": "Les cours en pdf/pdfcoffee.com-cours-typescript.pdf",
+    "bytes": 825723,
+    "sha256": "876b74e944128ea1519d754b9960cdcc8082adfd45e57a54d4bc1e6474fb8258",
+    "status": "a_confirmer",
+    "original_url": null,
+    "rights": "unknown",
+    "publication_allowed": false,
+    "scope": "Metadata, outline and textual signals only; not a scientific or rights review.",
+    "pages": 67,
+    "metadata_declared_in_file": {
+      "format": "PDF 1.7",
+      "title": "Type Script",
+      "author": "sarra",
+      "subject": "",
+      "keywords": "",
+      "creator": "Microsoft® PowerPoint® 2019",
+      "producer": "Microsoft® PowerPoint® 2019",
+      "creationDate": "D:20211004152905+01'00'",
+      "modDate": "D:20211004152905+01'00'",
+      "trapped": "",
+      "encryption": null
+    },
+    "encrypted": false,
+    "outline": [],
+    "metadata_dates_are_not_publication_dates": true,
+    "pages_without_extracted_text": [],
+    "urls_declared_in_document": [
+      "https://nodejs.org/en/"
+    ],
+    "rights_signals_to_review": []
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "policy": "Only the reviewed 2024 CC BY 4.0 snapshots are imported. Current 2026 OpenStax NC-SA pages are outside scope.",
+  "sources": [
+    {
+      "id": "chemistry-book",
+      "documentId": "chemistry-book",
+      "courseIds": ["chemistry"],
+      "title": "Chemistry 2e — OpenStax, édition historique 2024",
+      "collectionTitle": "Chemistry 2e",
+      "collection": "collections/chemistry-2e.collection.xml",
+      "expectedModules": 149,
+      "repository": "openstax/osbooks-chemistry-bundle",
+      "revision": "9928441ef0badc3ff024c6a1fe2842c0048ea858",
+      "version": "Instantané historique du 20 décembre 2024, Chemistry 2e",
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "publisher": "OpenStax / Rice University",
+      "language": "en",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Chemistry 2e, OpenStax / Rice University. Senior contributing authors: Paul Flowers, Klaus Theopold, Richard Langley, William R. Robinson. Contributing authors, reviewers, copyright notices and individual credits are retained in the historical preface and modules. Source revision 9928441ef0badc3ff024c6a1fe2842c0048ea858, CC BY 4.0. Extracted and reformatted for local reading; no translation or summary; no endorsement by OpenStax.",
+      "scopeDescription": "Texte de tous les 149 modules de la collection Chemistry 2e de 2024, dans son ordre XML : préface, 21 chapitres, exemples, exercices, réponses présentes, glossaires et annexes. Figures non embarquées : légendes, crédits, descriptions alternatives et références d'origine conservés. Atoms First exclu.",
+      "limitations": [
+        "Édition historique de décembre 2024 sous CC BY 4.0 ; les pages actuelles de 2026 sous CC BY-NC-SA 4.0 et leurs errata ne sont pas importés.",
+        "Les fichiers d'images, vidéos, simulations et données externes ne sont pas embarqués. Une légende, un crédit ou une description alternative ne remplace pas la figure nécessaire à certains exercices.",
+        "Les crédits et exceptions de droits des figures restent ceux de chaque légende ; aucune licence uniforme des médias n'est déduite de la licence du texte.",
+        "Les formules MathML sont conservées avec une transcription structurée lisible ; la mise en page typographique originale et la numérotation produite par l'éditeur ne sont pas reproduites.",
+        "Le CNXML original est archivé avec empreinte. Les références sans libellé utilisent un identifiant source explicite ; certaines cibles peuvent être externes au livre.",
+        "Le texte de la collection n'est pas une validation scientifique ni une preuve de couverture pédagogique de tout le cours Chemistry."
+      ],
+      "excludedCollections": [
+        {"collection": "collections/chemistry-atoms-first-2e.collection.xml", "reason": "Autre livre du bundle ; non importé afin de ne pas doubler les mêmes thèmes sous le cours Chemistry."}
+      ]
+    },
+    {
+      "id": "physics-book",
+      "documentId": "physics-book",
+      "courseIds": ["physics"],
+      "title": "University Physics Volume 1 — OpenStax, édition historique 2024",
+      "collectionTitle": "University Physics Volume 1",
+      "collection": "collections/university-physics-volume-1.collection.xml",
+      "expectedModules": 124,
+      "repository": "openstax/osbooks-university-physics-bundle",
+      "revision": "9364cbc32511afea3d4695e70a88687ffc1a3696",
+      "version": "Instantané historique du 2 décembre 2024, University Physics Volume 1",
+      "url": "https://openstax.org/details/books/university-physics-volume-1",
+      "publisher": "OpenStax / Rice University",
+      "language": "en",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "University Physics Volume 1, OpenStax / Rice University. Senior contributing authors: Samuel J. Ling, Jeff Sanny, William Moebs. Contributing authors, reviewers, copyright notices and individual credits are retained in the historical preface and modules. Source revision 9364cbc32511afea3d4695e70a88687ffc1a3696, CC BY 4.0. Extracted and reformatted for local reading; no translation or summary; no endorsement by OpenStax.",
+      "scopeDescription": "Texte de tous les 124 modules de la collection University Physics Volume 1 de 2024, dans son ordre XML : préface, 17 chapitres de mécanique, fluides, oscillations, ondes et acoustique, exemples, exercices, réponses présentes, glossaires et annexes. Figures non embarquées. Les volumes 2 et 3 sont hors de ce périmètre explicite.",
+      "limitations": [
+        "Édition historique de décembre 2024 sous CC BY 4.0 ; les pages actuelles de 2026 sous CC BY-NC-SA 4.0 et leurs errata ne sont pas importés.",
+        "Le seul volume 1 ne couvre pas toute la physique universitaire : les volumes 2 et 3 du bundle sont explicitement exclus.",
+        "Les fichiers d'images, vidéos, simulations et données externes ne sont pas embarqués. Les exercices dépendant d'un schéma ou graphique exigent la figure d'origine, même quand sa description alternative est présente.",
+        "Les légendes, attributions et exceptions des figures sont conservées ; les médias de tiers demandent un examen séparé avant toute incorporation.",
+        "Le MathML exact est conservé avec une transcription structurée lisible ; le rendu 2D, la numérotation de publication et la typographie de l'original ne sont pas reproduits.",
+        "Le CNXML original est archivé avec empreinte ; les renvois sans libellé restent identifiés par leur cible source. Aucune validation scientifique exhaustive n'est revendiquée."
+      ],
+      "excludedCollections": [
+        {"collection": "collections/university-physics-volume-2.collection.xml", "reason": "Volume 2 hors du manuel Volume 1 déjà déclaré par sources.json ; thermodynamique, électricité et magnétisme restent à importer séparément."},
+        {"collection": "collections/university-physics-volume-3.collection.xml", "reason": "Volume 3 hors du manuel Volume 1 déjà déclaré par sources.json ; optique et physique moderne restent à importer séparément."}
+      ]
+    },
+    {
+      "id": "excel-openstax",
+      "documentId": "excel-openstax",
+      "courseIds": ["excel"],
+      "title": "Excel — Workplace Software and Skills, OpenStax 2024, sélection des chapitres 9–12",
+      "collectionTitle": "Workplace Software and Skills",
+      "collection": "collections/workplace-software-skills.collection.xml",
+      "expectedCollectionModules": 105,
+      "expectedModules": 23,
+      "selectedModules": ["m00105", "m00001", "m00002", "m00003", "m00004", "m00005", "m00010", "m00011", "m00012", "m00013", "m00014", "m00015", "m00016", "m00017", "m00018", "m00019", "m00020", "m00021", "m00022", "m00023", "m00024", "m00025", "m00026"],
+      "excludedModuleReasons": {
+        "m00006": "Google Sheets Basics : section Google Sheets exclue de la sélection Excel.",
+        "m00007": "Text and Numbers in Google Sheets : section Google Sheets exclue de la sélection Excel.",
+        "m00008": "Calculations and Basic Formulas in Google Sheets : section Google Sheets exclue de la sélection Excel.",
+        "m00009": "Formatting and Templates in Google Sheets : section Google Sheets exclue de la sélection Excel."
+      },
+      "repository": "openstax/osbooks-workplace-software-skills",
+      "revision": "0e37690f4d4f38e1aea6dd133bdb5b13aa1b09bb",
+      "version": "Sélection historique du 15 avril 2024 ; Microsoft 365 sans numéro de build ; aucune validation de l'interface de 2026",
+      "url": "https://github.com/openstax/osbooks-workplace-software-skills/tree/0e37690f4d4f38e1aea6dd133bdb5b13aa1b09bb",
+      "publisher": "OpenStax / Rice University",
+      "language": "en",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseChecks": [
+        {"path": "LICENSE", "role": "book-license-declaration", "markers": ["CC-BY 4.0"]},
+        {"path": "modules/m00105/index.cnxml", "role": "book-license-declaration", "markers": ["Workplace Software and Skills", "is licensed under a Creative Commons Attribution 4.0 International (CC BY) license", "you can distribute, remix, and build upon the content", "attribution to OpenStax and its content contributors"]},
+        {"url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt", "role": "license", "markers": ["Attribution 4.0 International", "Creative Commons Attribution 4.0 International Public License", "irrevocable", "Attribution."]}
+      ],
+      "attribution": "Workplace Software and Skills, OpenStax / Rice University. Senior contributing authors: Tammie Bolling, Angela Mitchell, Tanya Scott, Nyrobi Wheeler. Other contributing authors, reviewers, notices and art credits are retained in the historical preface and selected modules. Historical revision 0e37690f4d4f38e1aea6dd133bdb5b13aa1b09bb, CC BY 4.0. Selection of Excel chapters 9–12 with the preface, excluding Google Sheets sections. Extracted and reformatted without translation or summary. This is an OpenStax textbook selection, not a Microsoft manual; no endorsement by OpenStax or Microsoft.",
+      "scopeDescription": "Sélection complète des 22 modules Excel des chapitres 9 à 12 de Workplace Software and Skills au commit du 15 avril 2024, plus la préface m00105 pour droits et auteurs, soit 23 modules sur les 105 du livre. Bases Excel, données, formats, formules, fonctions, PivotTables, audit, validation, analyses et graphiques, comptabilité et fonctions financières, avec questions et exercices. Les quatre modules Google Sheets m00006–m00009 et les 78 autres modules hors de ce focus sont explicitement exclus ; figures et classeurs non embarqués.",
+      "limitations": [
+        "Sélection OpenStax historique d'avril 2024 sous CC BY 4.0 ; la branche de 2026 sous CC BY-NC-SA 4.0 n'est pas importée. Ce contenu n'est pas la documentation Microsoft et ne change pas les droits du lien excel-manual.",
+        "La préface vise Microsoft 365 sans figer un numéro de build ; les écrans et fonctions ne sont pas validés sur Excel de décembre 2026.",
+        "Les chapitres 9–12 sont sélectionnés en excluant les quatre sections Google Sheets ; les autres chapitres du livre sont hors périmètre et listés dans excludedPages.",
+        "Les captures, images, vidéos, classeurs d'exercices, corrigés et ressources réservées aux enseignants ne sont pas embarqués. Les consignes qui en dépendent nécessitent les ressources d'origine.",
+        "Les mentions de captures telles que Used with permission from Microsoft et les autres crédits sont conservés ; la licence du texte OpenStax ne vaut pas une licence générale des produits ou médias Microsoft/Google.",
+        "VBA, Power Query, Power Pivot et les dernières fonctions Microsoft 365 ne sont pas déclarés couverts. Les exercices et formules n'ont pas été exécutés dans Excel."
+      ],
+      "excludedCollections": []
+    }
+  ]
+}

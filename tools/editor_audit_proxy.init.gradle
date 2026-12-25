@@ -1,0 +1,21 @@
+// Dependency acquisition uses the configured proxy without putting credentials
+// in command arguments or files. Invoke in a single-use Gradle daemon.
+def value = System.getenv('EDITOR_AUDIT_GRADLE_PROXY')
+if (!value) {
+    throw new GradleException('Un proxy configure est requis pour acquerir les dependances de test.')
+}
+def proxy = new URI(value.contains('://') ? value : 'http://' + value)
+if (!proxy.host || !(proxy.scheme in ['http', 'https'])) {
+    throw new GradleException('Configuration du proxy de test invalide.')
+}
+def port = proxy.port >= 0 ? proxy.port : (proxy.scheme == 'https' ? 443 : 80)
+['http', 'https'].each { scheme ->
+    System.setProperty(scheme + '.proxyHost', proxy.host)
+    System.setProperty(scheme + '.proxyPort', port.toString())
+    if (proxy.userInfo) {
+        def parts = proxy.userInfo.split(':', 2)
+        System.setProperty(scheme + '.proxyUser', parts[0])
+        System.setProperty(scheme + '.proxyPassword', parts.length == 2 ? parts[1] : '')
+    }
+}
+System.setProperty('http.nonProxyHosts', 'localhost|127.*|[::1]')

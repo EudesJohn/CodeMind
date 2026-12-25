@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "typescript-dom-project",
+      "documentId": "typescript-dom-project",
+      "courseIds": ["typescript"],
+      "asset": "assets/manuals/typescript-dom-project.json",
+      "title": "TypeScript : DOM Manipulation — page officielle intégrale",
+      "url": "https://www.typescriptlang.org/docs/handbook/dom-manipulation.html",
+      "status": "accessed",
+      "accessedAt": "2026-12-07T00:02:16.363479+00:00",
+      "assetSha256": "a3dd707346293ef742068b861957ec41bf0642bd5a946eaa5ed85b0e97801614",
+      "pages": 1,
+      "sectionCount": 11,
+      "parts": 1,
+      "offline": true,
+      "coverage": "snapshot",
+      "corpusCoverage": "single_original_page",
+      "publisher": "Microsoft et contributeurs de TypeScript-Website",
+      "language": "en",
+      "repository": "microsoft/TypeScript-Website",
+      "revision": "4d5141c3fdf9c241ee2f1a8cf9042c7334778924",
+      "version": "TypeScript-Website au commit 4d5141c3fdf9c241ee2f1a8cf9042c7334778924 ; page DOM Manipulation historique",
+      "license": "CC BY 4.0 — document original, exemples inclus sans exception de code distincte confirmée",
+      "licenseUrl": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/LICENSE",
+      "rights": {
+        "prose": "CC-BY-4.0",
+        "code": "Les fragments restent dans le document CC BY 4.0 ; aucune licence de code distincte plus permissive n'est attribuée.",
+        "thirdPartyMedia": "Aucun média externe acquis ; les références présentes dans la source restent littérales."
+      },
+      "attribution": "Microsoft et contributeurs de TypeScript-Website, DOM Manipulation, commit 4d5141c3fdf9c241ee2f1a8cf9042c7334778924, sous CC BY 4.0. Source Markdown et licence intégrales conservées. Modification technique : séparation des titres, prose et blocs de code, conditionnement JSON ; aucune traduction, rédaction pédagogique ou exécution ajoutée.",
+      "scopeDescription": "Une page officielle complète sur HTMLElement et la manipulation du DOM en TypeScript, avec tous ses exemples, extraits et éventuels tableaux. Ce complément n'est pas tout le manuel ni un projet exécuté et corrigé.",
+      "limitations": [
+        "Texte anglais original du commit fixé ; les exemples et annotations twoslash sont conservés sans les exécuter ni les interpréter.",
+        "Le projet HTML, la configuration de compilation et l'environnement navigateur restent à préparer et à vérifier.",
+        "Le frontmatter et les enveloppes Markdown sont conservés dans les sources originales éditables ; les tableaux et le balisage inline restent littéraux dans la lecture."
+      ],
+      "navigationStage": "projects",
+      "stage": "Projet · Manipuler le DOM avec TypeScript",
+      "original": {
+        "path": "packages/documentation/copy/en/tutorials/DOM Manipulation.md",
+        "url": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/tutorials/DOM%20Manipulation.md",
+        "format": "markdown",
+        "sha256": "92a80601fd133df4c094125910fa6eed574055d79ddc3a50ccbf3281ee95d026",
+        "bytes": 11219
+      },
+      "licenseOriginal": {
+        "url": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/LICENSE",
+        "sha256": "d6239afa918961b465b07bf7411cbe34ff6685854f58553db7966f4881a0211f",
+        "bytes": 19047
+      }
+    },
+    {
+      "id": "arduino-blink-source",
+      "documentId": "arduino-blink-source",
+      "courseIds": ["arduino"],
+      "asset": "assets/manuals/arduino-blink-source.json",
+      "title": "Arduino Blink : sketch officiel intégral",
+      "url": "https://github.com/arduino/arduino-examples/blob/50b66a3ce1e4e5e69cd96d3af5ca41a3383b311a/examples/01.Basics/Blink/Blink.ino",
+      "status": "accessed",
+      "accessedAt": "2026-12-07T00:02:15.486877+00:00",
+      "assetSha256": "2cbfe7c303c0d2e3ecea9d6f95846ec22865fb2e12cc724218bc72cda3638cff",
+      "pages": 1,
+      "sectionCount": 1,
+      "parts": 1,
+      "offline": true,
+      "coverage": "snapshot",
+      "corpusCoverage": "single_original_source_file",
+      "publisher": "Arduino et auteurs du sketch Blink",
+      "language": "en",
+      "repository": "arduino/arduino-examples",
+      "revision": "50b66a3ce1e4e5e69cd96d3af5ca41a3383b311a",
+      "version": "arduino-examples au commit 50b66a3ce1e4e5e69cd96d3af5ca41a3383b311a ; exemples Arduino, Blink.ino",
+      "license": "Domaine public — déclaration explicite dans l'en-tête de Blink.ino",
+      "licenseUrl": "https://github.com/arduino/arduino-examples/blob/50b66a3ce1e4e5e69cd96d3af5ca41a3383b311a/examples/01.Basics/Blink/Blink.ino",
+      "rights": {
+        "prose": "Aucun article explicatif nouvellement rédigé ou acquis dans ce complément ; les commentaires appartiennent au fichier source original.",
+        "code": "This example code is in the public domain.",
+        "separateDocumentation": "La CC BY-SA 4.0 du chapitre docs-content existant n'est pas attribuée à ce sketch.",
+        "thirdPartyMedia": "Aucun schéma, matériel, image ou logiciel Arduino acquis."
+      },
+      "attribution": "Arduino Blink, auteurs nommés dans l'en-tête : Scott Fitzgerald, Arturo Guadalupi et Colby Newman. Déclaration originale : This example code is in the public domain. En-tête et code conservés intégralement, sans modification ni exécution ; conditionnement JSON seulement.",
+      "scopeDescription": "Le fichier officiel Blink.ino complet, commentaires et en-tête compris, distinct du chapitre de prose Arduino déjà importé.",
+      "limitations": [
+        "Le sketch n'a pas été compilé, téléversé ou exécuté ; l'observation d'une LED demande la carte et l'environnement Arduino réels.",
+        "Les broches, tensions et particularités de la carte restent à vérifier dans sa documentation ; aucun schéma n'est embarqué.",
+        "Ce fichier complète les consignes Blink existantes sans modifier leur licence, leurs identifiants ou le carnet du projet."
+      ],
+      "navigationStage": "projects",
+      "stage": "Projet · Source intégrale de Blink",
+      "original": {
+        "path": "examples/01.Basics/Blink/Blink.ino",
+        "url": "https://raw.githubusercontent.com/arduino/arduino-examples/50b66a3ce1e4e5e69cd96d3af5ca41a3383b311a/examples/01.Basics/Blink/Blink.ino",
+        "format": "source",
+        "sha256": "ed145f605f664abd7705eacd575d365609f50b27617526ac3de2841e4f9a6d90",
+        "bytes": 1283
+      }
+    }
+  ],
+  "projectMappings": [
+    {
+      "courseId": "typescript",
+      "projectId": "typed-dom",
+      "notesKey": "manual-project:typescript:typed-dom",
+      "expectedUrl": "https://www.typescriptlang.org/docs/handbook/dom-manipulation.html",
+      "proposedSource": "typescript-dom-project",
+      "proposedScope": "https://www.typescriptlang.org/docs/handbook/dom-manipulation.html",
+      "preserveProjectId": true,
+      "preserveExistingSourceIds": true,
+      "application": "Rattacher le nouveau sourceId au cours puis remplacer seulement source et scope du projet existant ; conserver son URL, son ID, requires, review et son carnet."
+    },
+    {
+      "courseId": "arduino",
+      "projectId": "blink",
+      "notesKey": "manual-project:arduino:blink",
+      "expectedUrl": "https://docs.arduino.cc/built-in-examples/basics/Blink/",
+      "proposedSource": "arduino-blink-source",
+      "proposedScope": "https://github.com/arduino/arduino-examples/blob/50b66a3ce1e4e5e69cd96d3af5ca41a3383b311a/examples/01.Basics/Blink/Blink.ino",
+      "preserveProjectId": true,
+      "preserveExistingSourceIds": true,
+      "application": "Rattacher le nouveau sourceId au cours. Le coordinateur peut sélectionner le sketch avec source/scope du projet existant ; conserver le chapitre arduino-start comme préparation et l'URL publique, ID, requires, review et carnet."
+    }
+  ]
+}

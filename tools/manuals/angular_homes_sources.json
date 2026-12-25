@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "angular-homes-project",
+      "documentId": "angular-homes-project",
+      "courseIds": ["angular"],
+      "asset": "assets/manuals/angular-homes-project.json",
+      "title": "Angular Homes — Build your first Angular app",
+      "url": "https://angular.dev/tutorials/first-app",
+      "status": "approved",
+      "publisher": "Google LLC et contributeurs Angular",
+      "language": "en",
+      "siteVersion": "22.3.2+sha-9c3bb23",
+      "repository": "angular/angular",
+      "repositoryRevision": "37fba39d56fd05c71b39eaa5ebb3d1760863f1f9",
+      "version": "Consignes HTML officielles rendues par angular.dev v22.3.2+sha-9c3bb23. Sommaire et licence du dépôt corroborés séparément au commit 37fba39d56fd05c71b39eaa5ebb3d1760863f1f9 ; ce commit n’est pas déclaré comme celui du déploiement du site.",
+      "license": "CC-BY-4.0 (prose publiée) ; MIT (code publié)",
+      "attribution": "Angular First App / Homes, Google LLC et contributeurs Angular. Copyright (c) 2010-2026 Google LLC. Prose du site publié sous CC BY 4.0 ; code sous MIT selon les notices réellement acquises de https://angular.dev/license. Texte légal CC BY 4.0 et notice MIT intégraux conservés. Extraction et conditionnement JSON de l’anglais original : titres et références conservés, espaces de prose normalisés, blocs pre décodés conservés littéralement, sans traduction ni exécution. Le LICENSE MIT du dépôt figé sert de preuve distincte ; il ne remplace pas la déclaration documentaire du site.",
+      "scopeDescription": "Séquence officielle complète des consignes First App / Homes : introduction puis 14 leçons, de Hello world à la communication HTTP, dans l’ordre attesté par les étapes du dépôt et les liens précédent/suivant des pages rendues. Lecture hors connexion des consignes, sans acquisition du paquet de projet ni installation Angular.",
+      "limitations": [
+        "Texte original anglais. Le périmètre couvre les consignes de ce seul tutoriel Homes et ne constitue pas une formation complète à Angular.",
+        "Le HTML réellement rendu a été acquis et conservé avec ses octets, dates et SHA-256. Les consignes README et fichiers de projet du dépôt ne sont pas présentés comme embarqués ; les includes ont été rendus par le site, pas évalués localement.",
+        "Le paquet ZIP de départ et les fichiers complets du projet restent des téléchargements externes proposés dans l’éditeur officiel. Les blocs affichés dans les consignes ne constituent pas à eux seuls une archive de projet exécutable.",
+        "Node.js, npm, Angular CLI, les dépendances npm, l’éditeur et le serveur JSON requis à la dernière leçon restent externes. Aucun npm, Angular, navigateur applicatif ou serveur du projet n’a été exécuté.",
+        "Captures d’écran, images de logements, vidéos, polices et autres médias ne sont pas intégrés. Leurs références et textes alternatifs restent dans l’inventaire documentaire ; ces ressources demandent une connexion.",
+        "La version du site 22.3.2+sha-9c3bb23 est distincte du commit du dépôt 37fba39d56fd05c71b39eaa5ebb3d1760863f1f9. La compatibilité des dépendances téléchargées ultérieurement n’est pas validée par cet import.",
+        "La page d’introduction conserve l’URL canonique https://angular.dev/tutorials/first-app sans barre finale. La portée du projet https://angular.dev/tutorials/first-app/ sélectionne les 14 vraies leçons ; les passages de préparation de l’introduction sont identifiés séparément dans evidence/course-completion-0.11/angular-homes/integration.json.",
+        "Les liens complémentaires sont conservés avec leurs adresses ; leurs pages de destination ne sont pas toutes incluses dans ce manuel. Aucune directive documentaire non résolue n’est masquée comme complète."
+      ],
+      "pages": [
+        {"url": "https://angular.dev/tutorials/first-app", "title": "Your first Angular app", "sha256": "b68ee7955cdd7373d12c8d2a667427a4dbb9f20d4c0bcd1a90e6a4f7273cd0df", "bytes": 101552},
+        {"url": "https://angular.dev/tutorials/first-app/01-hello-world", "title": "Hello world!", "sha256": "6ae6e1fa6240494028dc44daf6e633bac454d7f8b55253430b0d526b94290bc2", "bytes": 137822},
+        {"url": "https://angular.dev/tutorials/first-app/02-Home", "title": "Create home component", "sha256": "b9bc1e43fa1257a34309c4a2d5b76cab8cb63a5230f2485c1641901940734950", "bytes": 193391},
+        {"url": "https://angular.dev/tutorials/first-app/03-HousingLocation", "title": "Create housing location component", "sha256": "37cd4daf1ad51eba7d4b902ea993c8f99fa38b6062288abeded99da8d01d3000", "bytes": 157426},
+        {"url": "https://angular.dev/tutorials/first-app/04-interfaces", "title": "Create an interface", "sha256": "8b57bde0eaf8aae50a8f43b12ac25b88a089bd46866cce58b1050a419d1e2d4e", "bytes": 181098},
+        {"url": "https://angular.dev/tutorials/first-app/05-inputs", "title": "Add inputs to components", "sha256": "c17ad587c7902ff6f44b79e37afd360130ec7f0efd3053194a847e854647648e", "bytes": 136606},
+        {"url": "https://angular.dev/tutorials/first-app/06-property-binding", "title": "Add property binding to components", "sha256": "15e26b4d894cb9e2a291535ead77d016ce232ebeb1500f8fd759174373e8e449", "bytes": 119501},
+        {"url": "https://angular.dev/tutorials/first-app/07-dynamic-template-values", "title": "Add dynamic values to templates", "sha256": "4a005ac59101a6200ae8af454d402be5113ca6c79d534067c0964df419bda183", "bytes": 114492},
+        {"url": "https://angular.dev/tutorials/first-app/08-ngFor", "title": "Use the `@for` block in templates", "sha256": "7677c7f4e8e4a95519399a65b28a9aaef3589ef20a6c9b96447592a8e7492f0e", "bytes": 250819},
+        {"url": "https://angular.dev/tutorials/first-app/09-services", "title": "Angular services", "sha256": "ccd1194dc5c814e29e9f36ee71f4b30d3a3aa09f6bbdbdc09f1a0b2865c6ce2f", "bytes": 310834},
+        {"url": "https://angular.dev/tutorials/first-app/10-routing", "title": "Add routing", "sha256": "5a0d2055715d5de00d7ab6f2e1480e2ea90417e07ac79d0af152fea900a879ea", "bytes": 193930},
+        {"url": "https://angular.dev/tutorials/first-app/11-details-page", "title": "Customize the details page", "sha256": "546c4c0091264fc673d323d39dfc71865eade2b6627b4dde75e5917c2641ff9b", "bytes": 281586},
+        {"url": "https://angular.dev/tutorials/first-app/12-forms", "title": "Integrate Angular forms", "sha256": "c6a8560421f73515cdbe74e327ae776d52adc6d0e4a81532b2ece8127e64c403", "bytes": 394819},
+        {"url": "https://angular.dev/tutorials/first-app/13-search", "title": "Add search functionality", "sha256": "3f13f99dbaeb014f8576fb1de7ea59b3aef2bb00d618963c3d3750e7fa3c9bd9", "bytes": 282824},
+        {"url": "https://angular.dev/tutorials/first-app/14-http", "title": "Add HTTP communication", "sha256": "c20ac25b1ec8cfe901ffc34c3e177c7fca7ead0e54119989a098ddded887993d", "bytes": 325506}
+      ],
+      "licenses": [
+        {"url": "https://angular.dev/license", "role": "published-code-MIT-full-notice", "sha256": "b805292604c793d6a81868ba6ed8ba470bed8dbde7b3697d98391a178f0199c6", "bytes": 73646, "markers": ["The MIT License", "Copyright (c) 2010-2026 Google LLC.", "Permission is hereby granted", "The above copyright notice and this permission notice shall be included", "THE SOFTWARE IS PROVIDED"]},
+        {"url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt", "role": "documentation-CC-BY-4.0-full-legal-code", "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411", "bytes": 18657, "markers": ["Attribution 4.0 International", "Section 2", "Section 3", "Attribution", "retain the following if it is supplied", "Disclaimer of Warranties"]},
+        {"url": "https://raw.githubusercontent.com/angular/angular/37fba39d56fd05c71b39eaa5ebb3d1760863f1f9/LICENSE", "role": "fixed-repository-MIT-distinct-corroboration", "sha256": "15e77c4692114f87c2020353626c868472c23954a4ed37ecc4c1522d14be1eb7", "bytes": 1105, "markers": ["The MIT License", "Google LLC", "associated documentation files", "Permission is hereby granted", "THE SOFTWARE IS PROVIDED"]}
+      ],
+      "supportingEvidence": [
+        {"url": "https://api.github.com/repos/angular/angular/contents/adev/src/content/tutorials/first-app?ref=37fba39d56fd05c71b39eaa5ebb3d1760863f1f9", "role": "fixed-repository-directory-structure", "sha256": "964f0a107f270c76207cc7a2b25b8260fff9ab579dbebb0a23d959d0e689d5ef", "bytes": 3999},
+        {"url": "https://api.github.com/repos/angular/angular/contents/adev/src/content/tutorials/first-app/steps?ref=37fba39d56fd05c71b39eaa5ebb3d1760863f1f9", "role": "fixed-repository-fourteen-step-sequence", "sha256": "2f86a44c3f7d0a91036c6810950b3c7b40e33f4697e254910e6c8e3d7c473cee", "bytes": 14401},
+        {"url": "https://api.github.com/repos/angular/angular/contents/adev/src/content/tutorials/first-app/intro?ref=37fba39d56fd05c71b39eaa5ebb3d1760863f1f9", "role": "fixed-repository-introduction-location", "sha256": "fac755f88952800e3a7f25ad2f9442a540e4090e241105244437be1c383ca372", "bytes": 3292},
+        {"url": "https://raw.githubusercontent.com/angular/angular/37fba39d56fd05c71b39eaa5ebb3d1760863f1f9/adev/src/content/tutorials/first-app/intro/config.json", "role": "fixed-repository-introduction-metadata", "sha256": "311af11b4c81d6116bad8bf6d66fcb771340296a4a338e00bf05bc7c6a315de4", "bytes": 126}
+      ]
+    }
+  ]
+}

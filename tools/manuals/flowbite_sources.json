@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "flowbite-tailwind",
+      "documentId": "flowbite-tailwind",
+      "title": "Flowbite : démarrage, thèmes et composants pour Tailwind CSS v4",
+      "url": "https://flowbite.com/docs/getting-started/introduction/",
+      "courseIds": ["tailwindcss"],
+      "asset": "assets/manuals/flowbite-tailwind.json",
+      "status": "approved",
+      "publisher": "Themesberg / Bergside Inc. et contributeurs Flowbite",
+      "language": "en",
+      "repository": "themesberg/flowbite",
+      "revision": "86ac513fc4a7d11926692f13cad82dc68d4b90b9",
+      "version": "Flowbite 5.0.0 ; Tailwind CSS v4, dépendance ^4.1.12 ; instantané au commit indiqué",
+      "license": "CC-BY-3.0 (documentation) ; MIT (code publié)",
+      "attribution": "Copyright (c) Themesberg (Bergside Inc.) et contributeurs Flowbite. Documentation sous CC BY 3.0 ; code publié sous MIT. La documentation a été initialement dérivée de Bootstrap, créé par les Bootstrap authors et Twitter Inc., puis modifiée pour Tailwind CSS et Flowbite. Notices d'origine et licences intégrales conservées ; conditionnement documentaire et découpage par titres, sans traduction ni exécution des exemples.",
+      "scopeDescription": "Six pages originales à révision fixe : introduction, quickstart, mode sombre, boutons, champs de formulaire et modales. Complément Flowbite pour Tailwind CSS v4 ; ne constitue pas la référence complète ni la documentation officielle de Tailwind CSS.",
+      "limitations": [
+        "Texte original anglais. Les 6 pages forment une sélection du corpus Flowbite, sans cours ni projet corrigé ajouté.",
+        "Les parcours historiques Tailwind v2/v3, WindiCSS et les liens d'intégration présents dans les originaux restent identifiés par leurs titres ; ne pas les confondre avec l'installation v4.",
+        "Les classes de thème Flowbite v5 comme bg-neutral-primary et rounded-base nécessitent la configuration ou le plugin Flowbite ; elles ne sont pas toutes des utilitaires Tailwind autonomes.",
+        "Les exemples HTML/CSS/JavaScript sont du texte consultable. Aucun Hugo, navigateur, npm, CSS ou JavaScript n'est exécuté ; les shortcodes inline et promotionnels restent littéraux.",
+        "Aucune vidéo, iframe active, image externe, police, ressource Figma ou contenu Pro/EULA n'est embarqué ; les références présentes dans le code original restent des références textuelles.",
+        "La dépendance ^4.1.12 n'est pas un verrou de toutes les versions npm. Les exemples n'ont pas été exécutés ni déclarés validés sur une autre révision.",
+        "Le manuel officiel tailwind-manual reste une source propriétaire distincte à lien seul, hors de cet import."
+      ],
+      "navigationStages": ["start", "foundations", "practice"],
+      "pages": [
+        {"path": "content/getting-started/introduction.md", "title": "Flowbite - Tailwind CSS component library", "publicPath": "getting-started/introduction/", "stage": "01 · Découvrir et préparer Flowbite", "navigationStage": "start", "sha256": "6623cab8a429021c6fc8367251be5878d7711d04b35d6d7de5ee3f2c3ce6f630", "bytes": 19690},
+        {"path": "content/getting-started/quickstart.md", "title": "Flowbite - Quickstart", "publicPath": "getting-started/quickstart/", "stage": "01 · Découvrir et préparer Flowbite", "navigationStage": "start", "sha256": "9995102a3d665483109f2fc1d0caaefc3c43b303c1a727e18836a939d0549646", "bytes": 13604},
+        {"path": "content/customize/dark-mode.md", "title": "Tailwind CSS Dark Mode - Flowbite", "publicPath": "customize/dark-mode/", "stage": "02 · Configurer le mode sombre", "navigationStage": "foundations", "sha256": "a8226fba2af748c7ac2708efa481fdc2fefbc1572d4aebeecc5a132912a02fb4", "bytes": 6748},
+        {"path": "content/components/buttons.md", "title": "Tailwind CSS Buttons - Flowbite", "publicPath": "components/buttons/", "stage": "03 · Construire boutons et formulaires", "navigationStage": "foundations", "sha256": "7f8fcf49015f6576baeda586bdc17ee9f6e8a0d6fd97eb8c1182ccb2fc949f81", "bytes": 77911},
+        {"path": "content/forms/input-field.md", "title": "Tailwind CSS Input Field - Flowbite", "publicPath": "forms/input-field/", "stage": "03 · Construire boutons et formulaires", "navigationStage": "foundations", "sha256": "3b96590bb902d1c0cbdb634a190c69c5706981d703af4a96a7830fa27a4edfa0", "bytes": 21059},
+        {"path": "content/components/modal.md", "title": "Tailwind CSS Modal - Flowbite", "publicPath": "components/modal/", "stage": "04 · Utiliser des modales interactives", "navigationStage": "practice", "sha256": "cc80cdfbe1a8fed925263876f238e939e684b0c6c78ebaa6ede95522c66e67b7", "bytes": 104132}
+      ],
+      "licenses": [
+        {"url": "https://raw.githubusercontent.com/themesberg/flowbite/86ac513fc4a7d11926692f13cad82dc68d4b90b9/content/getting-started/license.md", "role": "documentation-and-code-grant", "sha256": "3b74953c8eafc71452386ad9edf65502982d859c5684bb1e02f883d7ffc37ed1", "bytes": 2189, "markers": ["## Documentation", "The docs code is licensed under the [CC BY 3.0]", "Copyright (c) Themesberg (Bergside Inc.)", "Permission is hereby granted", "The above copyright notice and this permission notice shall be included", "THE SOFTWARE IS PROVIDED", "## Pro version", "Bootstrap authors", "Twitter Inc."]},
+        {"url": "https://creativecommons.org/licenses/by/3.0/legalcode.txt", "role": "CC-BY-3.0-full-legal-code", "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76", "bytes": 19467, "markers": ["Attribution 3.0 Unported", "License Grant", "Reproduce the Work", "Restrictions", "Limitation on Liability"]}
+      ],
+      "packageEvidence": {"url": "https://raw.githubusercontent.com/themesberg/flowbite/86ac513fc4a7d11926692f13cad82dc68d4b90b9/package.json", "sha256": "7303f2621e1b6fb6906d64fe7120fd0d6544f37de7daf0a0916f4205d99bb317", "bytes": 7455}
+    }
+  ]
+}

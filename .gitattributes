@@ -1,0 +1,3 @@
+# Conserver les octets des ressources verifiees par empreinte, meme sous Windows.
+app/assets/** -text
+"Les cours en pdf/**" -text

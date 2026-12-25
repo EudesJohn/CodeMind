@@ -1,0 +1,285 @@
+{
+  "purpose": "Course-level URL declarations, not validated lesson sources. Metadata consultation only.",
+  "sources": [
+    {
+      "id": "declared-html",
+      "kind": "declared_course_reference",
+      "url": "https://developer.mozilla.org/fr/docs/Web/HTML"
+    },
+    {
+      "id": "declared-css",
+      "kind": "declared_course_reference",
+      "url": "https://developer.mozilla.org/fr/docs/Web/CSS"
+    },
+    {
+      "id": "declared-python",
+      "kind": "declared_course_reference",
+      "url": "https://docs.python.org/3/"
+    },
+    {
+      "id": "declared-javascript",
+      "kind": "declared_course_reference",
+      "url": "https://developer.mozilla.org/fr/docs/Web/JavaScript"
+    },
+    {
+      "id": "declared-typescript",
+      "kind": "declared_course_reference",
+      "url": "https://www.typescriptlang.org/docs/"
+    },
+    {
+      "id": "declared-react",
+      "kind": "declared_course_reference",
+      "url": "https://react.dev/learn"
+    },
+    {
+      "id": "declared-nextjs",
+      "kind": "declared_course_reference",
+      "url": "https://nextjs.org/docs/app"
+    },
+    {
+      "id": "declared-php",
+      "kind": "declared_course_reference",
+      "url": "https://www.php.net/manual/fr/"
+    },
+    {
+      "id": "declared-java",
+      "kind": "declared_course_reference",
+      "url": "https://dev.java/learn/"
+    },
+    {
+      "id": "declared-csharp",
+      "kind": "declared_course_reference",
+      "url": "https://learn.microsoft.com/dotnet/csharp/"
+    },
+    {
+      "id": "declared-go",
+      "kind": "declared_course_reference",
+      "url": "https://go.dev/doc/"
+    },
+    {
+      "id": "declared-ruby",
+      "kind": "declared_course_reference",
+      "url": "https://www.ruby-lang.org/fr/documentation/"
+    },
+    {
+      "id": "declared-kotlin",
+      "kind": "declared_course_reference",
+      "url": "https://kotlinlang.org/docs/home.html"
+    },
+    {
+      "id": "declared-lua",
+      "kind": "declared_course_reference",
+      "url": "https://www.lua.org/manual/5.4/"
+    },
+    {
+      "id": "declared-c",
+      "kind": "declared_course_reference",
+      "url": "https://en.cppreference.com/w/c"
+    },
+    {
+      "id": "declared-cpp",
+      "kind": "declared_course_reference",
+      "url": "https://en.cppreference.com/w/cpp"
+    },
+    {
+      "id": "declared-rust",
+      "kind": "declared_course_reference",
+      "url": "https://doc.rust-lang.org/book/"
+    },
+    {
+      "id": "declared-assembly",
+      "kind": "declared_course_reference",
+      "url": "https://www.nasm.us/doc/"
+    },
+    {
+      "id": "declared-verilog",
+      "kind": "declared_course_reference",
+      "url": "https://steveicarus.github.io/iverilog/"
+    },
+    {
+      "id": "declared-solidity",
+      "kind": "declared_course_reference",
+      "url": "https://docs.soliditylang.org/"
+    },
+    {
+      "id": "declared-swift",
+      "kind": "declared_course_reference",
+      "url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/"
+    },
+    {
+      "id": "declared-swiftui",
+      "kind": "declared_course_reference",
+      "url": "https://developer.apple.com/documentation/swiftui"
+    },
+    {
+      "id": "declared-dart",
+      "kind": "declared_course_reference",
+      "url": "https://dart.dev/language"
+    },
+    {
+      "id": "declared-unity",
+      "kind": "declared_course_reference",
+      "url": "https://docs.unity3d.com/Manual/"
+    },
+    {
+      "id": "declared-godot",
+      "kind": "declared_course_reference",
+      "url": "https://docs.godotengine.org/fr/stable/"
+    },
+    {
+      "id": "declared-pygame",
+      "kind": "declared_course_reference",
+      "url": "https://www.pygame.org/docs/"
+    },
+    {
+      "id": "declared-gdscript",
+      "kind": "declared_course_reference",
+      "url": "https://docs.godotengine.org/fr/stable/tutorials/scripting/gdscript/"
+    },
+    {
+      "id": "declared-roblox",
+      "kind": "declared_course_reference",
+      "url": "https://create.roblox.com/docs"
+    },
+    {
+      "id": "declared-luau",
+      "kind": "declared_course_reference",
+      "url": "https://luau.org/"
+    },
+    {
+      "id": "declared-sqlite",
+      "kind": "declared_course_reference",
+      "url": "https://www.sqlite.org/docs.html"
+    },
+    {
+      "id": "declared-r",
+      "kind": "declared_course_reference",
+      "url": "https://cran.r-project.org/manuals.html"
+    },
+    {
+      "id": "declared-excel",
+      "kind": "declared_course_reference",
+      "url": "https://support.microsoft.com/excel"
+    },
+    {
+      "id": "declared-machine-learning",
+      "kind": "declared_course_reference",
+      "url": "https://scikit-learn.org/stable/user_guide.html"
+    },
+    {
+      "id": "declared-ai-prompts",
+      "kind": "declared_course_reference",
+      "url": "https://platform.openai.com/docs/guides/prompt-engineering"
+    },
+    {
+      "id": "declared-terminal",
+      "kind": "declared_course_reference",
+      "url": "https://www.gnu.org/software/bash/manual/"
+    },
+    {
+      "id": "declared-git",
+      "kind": "declared_course_reference",
+      "url": "https://git-scm.com/docs"
+    },
+    {
+      "id": "declared-docker",
+      "kind": "declared_course_reference",
+      "url": "https://docs.docker.com/"
+    },
+    {
+      "id": "declared-kubernetes",
+      "kind": "declared_course_reference",
+      "url": "https://kubernetes.io/docs/home/"
+    },
+    {
+      "id": "declared-ai-engineering",
+      "kind": "declared_course_reference",
+      "url": "https://platform.openai.com/docs/overview"
+    },
+    {
+      "id": "declared-angular",
+      "kind": "declared_course_reference",
+      "url": "https://angular.dev/overview"
+    },
+    {
+      "id": "declared-arduino",
+      "kind": "declared_course_reference",
+      "url": "https://docs.arduino.cc/learn/"
+    },
+    {
+      "id": "declared-aspnet-core",
+      "kind": "declared_course_reference",
+      "url": "https://learn.microsoft.com/aspnet/core/"
+    },
+    {
+      "id": "declared-chemistry",
+      "kind": "declared_course_reference",
+      "url": "https://openstax.org/details/books/chemistry-2e"
+    },
+    {
+      "id": "declared-cobol",
+      "kind": "declared_course_reference",
+      "url": "https://gnucobol.sourceforge.io/doc/gnucobol.html"
+    },
+    {
+      "id": "declared-cybersecurity",
+      "kind": "declared_course_reference",
+      "url": "https://owasp.org/www-project-top-ten/"
+    },
+    {
+      "id": "declared-django",
+      "kind": "declared_course_reference",
+      "url": "https://docs.djangoproject.com/"
+    },
+    {
+      "id": "declared-flutter",
+      "kind": "declared_course_reference",
+      "url": "https://docs.flutter.dev/"
+    },
+    {
+      "id": "declared-nodejs",
+      "kind": "declared_course_reference",
+      "url": "https://nodejs.org/docs/latest/api/"
+    },
+    {
+      "id": "declared-physics",
+      "kind": "declared_course_reference",
+      "url": "https://openstax.org/subjects/science"
+    },
+    {
+      "id": "declared-plc",
+      "kind": "declared_course_reference",
+      "url": "https://www.plcopen.org/iec-61131-3"
+    },
+    {
+      "id": "declared-postgresql",
+      "kind": "declared_course_reference",
+      "url": "https://www.postgresql.org/docs/"
+    },
+    {
+      "id": "declared-power-bi",
+      "kind": "declared_course_reference",
+      "url": "https://learn.microsoft.com/power-bi/"
+    },
+    {
+      "id": "declared-powershell",
+      "kind": "declared_course_reference",
+      "url": "https://learn.microsoft.com/powershell/"
+    },
+    {
+      "id": "declared-pyspark",
+      "kind": "declared_course_reference",
+      "url": "https://spark.apache.org/docs/latest/api/python/"
+    },
+    {
+      "id": "declared-tailwindcss",
+      "kind": "declared_course_reference",
+      "url": "https://tailwindcss.com/docs"
+    },
+    {
+      "id": "declared-vue",
+      "kind": "declared_course_reference",
+      "url": "https://fr.vuejs.org/guide/introduction.html"
+    }
+  ]
+}

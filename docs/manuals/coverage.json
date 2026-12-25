@@ -1,0 +1,939 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-07T00:22:10.957779+00:00",
+  "courses": [
+    {
+      "id": "html",
+      "name": "HTML",
+      "references": 2,
+      "offlineManuals": [
+        "mdn-html"
+      ],
+      "integratedSections": 4184,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "references": 2,
+      "offlineManuals": [
+        "mdn-css"
+      ],
+      "integratedSections": 19146,
+      "partialManuals": [
+        "mdn-css"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "references": 13,
+      "offlineManuals": [
+        "django-manual",
+        "fastapi",
+        "flask",
+        "matplotlib",
+        "numpy",
+        "pandas",
+        "pytest",
+        "python-manual",
+        "pytorch",
+        "requests",
+        "scipy",
+        "sklearn"
+      ],
+      "integratedSections": 17651,
+      "partialManuals": [
+        "pytest",
+        "sklearn"
+      ],
+      "referenceOnly": [
+        "python-packaging"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 6,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "references": 3,
+      "offlineManuals": [
+        "mdn-js-guide"
+      ],
+      "integratedSections": 15478,
+      "partialManuals": [
+        "mdn-js-guide"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "references": 3,
+      "offlineManuals": [
+        "typescript-dom-project",
+        "typescript-handbook"
+      ],
+      "integratedSections": 843,
+      "partialManuals": [
+        "typescript-handbook"
+      ],
+      "referenceOnly": [
+        "typescript-reference"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "references": 2,
+      "offlineManuals": [
+        "react-learn"
+      ],
+      "integratedSections": 2242,
+      "partialManuals": [
+        "react-learn"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "references": 2,
+      "offlineManuals": [
+        "nextjs-manual"
+      ],
+      "integratedSections": 4048,
+      "partialManuals": [],
+      "referenceOnly": [
+        "nextjs-learn"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "references": 1,
+      "offlineManuals": [
+        "php-manual"
+      ],
+      "integratedSections": 69944,
+      "partialManuals": [
+        "php-manual"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "references": 2,
+      "offlineManuals": [
+        "java-learn"
+      ],
+      "integratedSections": 242,
+      "partialManuals": [
+        "java-learn"
+      ],
+      "referenceOnly": [
+        "java-spec"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "references": 1,
+      "offlineManuals": [
+        "csharp-manual"
+      ],
+      "integratedSections": 5453,
+      "partialManuals": [
+        "csharp-manual"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "references": 3,
+      "offlineManuals": [
+        "go-tutorials"
+      ],
+      "integratedSections": 375,
+      "partialManuals": [],
+      "referenceOnly": [
+        "go-packages"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "references": 2,
+      "offlineManuals": [
+        "ruby-manual"
+      ],
+      "integratedSections": 4668,
+      "partialManuals": [
+        "ruby-manual"
+      ],
+      "referenceOnly": [
+        "ruby-intro"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "references": 2,
+      "offlineManuals": [
+        "kotlin-manual"
+      ],
+      "integratedSections": 6661,
+      "partialManuals": [
+        "kotlin-manual"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "lua",
+      "name": "Lua",
+      "references": 2,
+      "offlineManuals": [
+        "lua-manual"
+      ],
+      "integratedSections": 428,
+      "partialManuals": [],
+      "referenceOnly": [
+        "lua-pil-first-edition"
+      ],
+      "unavailableReferences": [
+        "lua-pil-first-edition"
+      ],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "references": 2,
+      "offlineManuals": [
+        "gnu-c"
+      ],
+      "integratedSections": 650,
+      "partialManuals": [],
+      "referenceOnly": [
+        "c-library"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "references": 3,
+      "offlineManuals": [
+        "cpp-reference"
+      ],
+      "integratedSections": 36958,
+      "partialManuals": [],
+      "referenceOnly": [
+        "cpp-draft",
+        "cmake-cpp-tutorial"
+      ],
+      "unavailableReferences": [
+        "cmake-cpp-tutorial"
+      ],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "references": 3,
+      "offlineManuals": [
+        "rust-book",
+        "rust-reference"
+      ],
+      "integratedSections": 1390,
+      "partialManuals": [],
+      "referenceOnly": [
+        "rust-std"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 2,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly",
+      "references": 1,
+      "offlineManuals": [
+        "nasm-manual"
+      ],
+      "integratedSections": 687,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "verilog",
+      "name": "Verilog",
+      "references": 1,
+      "offlineManuals": [
+        "iverilog-manual"
+      ],
+      "integratedSections": 54,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "solidity",
+      "name": "Solidity",
+      "references": 1,
+      "offlineManuals": [
+        "solidity-manual"
+      ],
+      "integratedSections": 561,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "references": 3,
+      "offlineManuals": [
+        "swift-book"
+      ],
+      "integratedSections": 643,
+      "partialManuals": [],
+      "referenceOnly": [
+        "swift-cli-tutorial",
+        "swiftui-tutorial"
+      ],
+      "unavailableReferences": [
+        "swift-cli-tutorial",
+        "swiftui-tutorial"
+      ],
+      "sourceProjects": 2,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "swiftui",
+      "name": "SwiftUI",
+      "references": 3,
+      "offlineManuals": [
+        "swiftui-manual"
+      ],
+      "integratedSections": 51,
+      "partialManuals": [],
+      "referenceOnly": [
+        "swiftui-tutorial",
+        "swiftui-reference"
+      ],
+      "unavailableReferences": [
+        "swiftui-tutorial",
+        "swiftui-reference"
+      ],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "dart",
+      "name": "Dart",
+      "references": 3,
+      "offlineManuals": [
+        "dart-language"
+      ],
+      "integratedSections": 522,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "unity",
+      "name": "C# for Unity",
+      "references": 5,
+      "offlineManuals": [
+        "unity-official-original-ncnd",
+        "unity-tutorial-open"
+      ],
+      "integratedSections": 178,
+      "partialManuals": [],
+      "referenceOnly": [
+        "unity-manual",
+        "unity-api",
+        "unity-learn-roll-a-ball"
+      ],
+      "unavailableReferences": [
+        "unity-learn-roll-a-ball"
+      ],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "godot",
+      "name": "Godot",
+      "references": 2,
+      "offlineManuals": [
+        "godot-manual"
+      ],
+      "integratedSections": 2937,
+      "partialManuals": [
+        "godot-manual"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "pygame",
+      "name": "Pygame",
+      "references": 3,
+      "offlineManuals": [
+        "pygame-tutorial-open"
+      ],
+      "integratedSections": 193,
+      "partialManuals": [],
+      "referenceOnly": [
+        "pygame-start",
+        "pygame-reference"
+      ],
+      "unavailableReferences": [
+        "pygame-start",
+        "pygame-reference"
+      ],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "gdscript",
+      "name": "GDScript",
+      "references": 2,
+      "offlineManuals": [
+        "godot-manual"
+      ],
+      "integratedSections": 2937,
+      "partialManuals": [
+        "godot-manual"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "roblox",
+      "name": "Roblox",
+      "references": 2,
+      "offlineManuals": [
+        "roblox-manual",
+        "roblox-tutorial"
+      ],
+      "integratedSections": 245,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "luau",
+      "name": "Luau",
+      "references": 3,
+      "offlineManuals": [
+        "luau-manual",
+        "roblox-manual"
+      ],
+      "integratedSections": 193,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "references": 2,
+      "offlineManuals": [
+        "sqlite-manual"
+      ],
+      "integratedSections": 2832,
+      "partialManuals": [
+        "sqlite-manual"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "r",
+      "name": "R",
+      "references": 2,
+      "offlineManuals": [
+        "r-intro"
+      ],
+      "integratedSections": 187,
+      "partialManuals": [],
+      "referenceOnly": [
+        "r-manuals"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "excel",
+      "name": "Excel",
+      "references": 3,
+      "offlineManuals": [
+        "excel-open-guide",
+        "excel-openstax"
+      ],
+      "integratedSections": 400,
+      "partialManuals": [],
+      "referenceOnly": [
+        "excel-manual"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "machine-learning",
+      "name": "Machine Learning",
+      "references": 3,
+      "offlineManuals": [
+        "pytorch",
+        "sklearn"
+      ],
+      "integratedSections": 2077,
+      "partialManuals": [
+        "sklearn"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 2,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "ai-prompts",
+      "name": "AI Prompts",
+      "references": 2,
+      "offlineManuals": [
+        "openai-cookbook",
+        "openai-prompting"
+      ],
+      "integratedSections": 60,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "terminal",
+      "name": "Terminal",
+      "references": 2,
+      "offlineManuals": [
+        "bash-manual"
+      ],
+      "integratedSections": 155,
+      "partialManuals": [],
+      "referenceOnly": [
+        "swcarpentry-shell"
+      ],
+      "unavailableReferences": [
+        "swcarpentry-shell"
+      ],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "references": 2,
+      "offlineManuals": [
+        "git-manual"
+      ],
+      "integratedSections": 29305,
+      "partialManuals": [],
+      "referenceOnly": [
+        "pro-git"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "references": 2,
+      "offlineManuals": [
+        "docker-manual",
+        "docker-start"
+      ],
+      "integratedSections": 292,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "references": 2,
+      "offlineManuals": [
+        "kubernetes-manual"
+      ],
+      "integratedSections": 2214,
+      "partialManuals": [
+        "kubernetes-manual"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "ai-engineering",
+      "name": "AI Engineering",
+      "references": 2,
+      "offlineManuals": [
+        "openai-cookbook"
+      ],
+      "integratedSections": 35,
+      "partialManuals": [],
+      "referenceOnly": [
+        "openai-quickstart"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "angular",
+      "name": "Angular",
+      "references": 3,
+      "offlineManuals": [
+        "angular-homes-project",
+        "angular-manual"
+      ],
+      "integratedSections": 1284,
+      "partialManuals": [
+        "angular-manual"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "arduino",
+      "name": "Arduino",
+      "references": 3,
+      "offlineManuals": [
+        "arduino-blink-source",
+        "arduino-manual",
+        "arduino-start"
+      ],
+      "integratedSections": 1771,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "aspnet-core",
+      "name": "ASP.NET Core",
+      "references": 2,
+      "offlineManuals": [
+        "aspnet-manual",
+        "aspnet-start"
+      ],
+      "integratedSections": 645,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "references": 2,
+      "offlineManuals": [
+        "chemistry-book"
+      ],
+      "integratedSections": 2064,
+      "partialManuals": [],
+      "referenceOnly": [
+        "rsc-chemistry-experiments"
+      ],
+      "unavailableReferences": [
+        "rsc-chemistry-experiments"
+      ],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "cobol",
+      "name": "COBOL Programming",
+      "references": 1,
+      "offlineManuals": [
+        "gnucobol-manual"
+      ],
+      "integratedSections": 115,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity",
+      "references": 3,
+      "offlineManuals": [
+        "owasp-web"
+      ],
+      "integratedSections": 1599,
+      "partialManuals": [],
+      "referenceOnly": [
+        "nist-csf",
+        "owasp-juice-shop-guide"
+      ],
+      "unavailableReferences": [
+        "owasp-juice-shop-guide"
+      ],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "django",
+      "name": "Django",
+      "references": 2,
+      "offlineManuals": [
+        "django-manual"
+      ],
+      "integratedSections": 4522,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter",
+      "references": 2,
+      "offlineManuals": [
+        "flutter-manual"
+      ],
+      "integratedSections": 1112,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "references": 2,
+      "offlineManuals": [
+        "nodejs-manual"
+      ],
+      "integratedSections": 5164,
+      "partialManuals": [
+        "nodejs-manual"
+      ],
+      "referenceOnly": [
+        "nodejs-start"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "physics",
+      "name": "Physics",
+      "references": 2,
+      "offlineManuals": [
+        "physics-book"
+      ],
+      "integratedSections": 1684,
+      "partialManuals": [],
+      "referenceOnly": [
+        "openstax-physics-lab"
+      ],
+      "unavailableReferences": [
+        "openstax-physics-lab"
+      ],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "plc",
+      "name": "PLC Programming",
+      "references": 2,
+      "offlineManuals": [
+        "plc-manual"
+      ],
+      "integratedSections": 113,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "references": 2,
+      "offlineManuals": [
+        "postgresql-manual"
+      ],
+      "integratedSections": 7188,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "power-bi",
+      "name": "Power BI",
+      "references": 2,
+      "offlineManuals": [
+        "powerbi-manual",
+        "powerbi-start"
+      ],
+      "integratedSections": 287,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell",
+      "references": 2,
+      "offlineManuals": [
+        "powershell-manual"
+      ],
+      "integratedSections": 5095,
+      "partialManuals": [],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "pyspark",
+      "name": "PySpark",
+      "references": 2,
+      "offlineManuals": [
+        "pyspark-manual"
+      ],
+      "integratedSections": 612,
+      "partialManuals": [
+        "pyspark-manual"
+      ],
+      "referenceOnly": [],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "tailwindcss",
+      "name": "Tailwind CSS",
+      "references": 3,
+      "offlineManuals": [
+        "flowbite-tailwind"
+      ],
+      "integratedSections": 115,
+      "partialManuals": [],
+      "referenceOnly": [
+        "tailwind-manual",
+        "tailwind-workcation-v1"
+      ],
+      "unavailableReferences": [
+        "tailwind-workcation-v1"
+      ],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    },
+    {
+      "id": "vue",
+      "name": "Vue",
+      "references": 3,
+      "offlineManuals": [
+        "vue-manual"
+      ],
+      "integratedSections": 950,
+      "partialManuals": [],
+      "referenceOnly": [
+        "vue-tutorial"
+      ],
+      "unavailableReferences": [],
+      "sourceProjects": 1,
+      "teachingReview": "not_assessed"
+    }
+  ],
+  "uniqueOfflineManuals": 75,
+  "integratedSections": 261733,
+  "verifiedParts": 2141,
+  "policy": "Sections originales lisibles. Le nombre de sections ne mesure ni des leçons expliquées et exercées, ni une compétence. Une capture sans erreurs ne prouve pas la couverture de tout un écosystème."
+}

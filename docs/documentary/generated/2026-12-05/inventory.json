@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-05T17:58:58.648554+00:00",
+  "catalogue_export_sha256": "8c0d660ad820ffca9409705d86fc6d6fcc6daf4eec904aecdd5c93388c78414a",
+  "catalogue_exported_at": "2026-12-05T17:41:48.608274Z",
+  "counts": {
+    "courses": 56,
+    "lessons": 5816,
+    "lesson_ids": 5816,
+    "questions": 17016,
+    "projects": 168,
+    "paths": 24,
+    "local_pdfs": 5,
+    "local_pdf_pages": 2411,
+    "knowledge_cards": 3,
+    "guided_check_lessons": 606,
+    "completion_exercises": 54,
+    "practice_required_lessons": 5300,
+    "explicit_lesson_passage_mappings": 0,
+    "generic_stage_activities": 5000,
+    "generic_modules_repeated": 500,
+    "browser_reference_lessons": 300,
+    "source_files_inventoried": 117
+  },
+  "interpretation": "Missing provenance is a publication blocker under the new directive, not proof that every statement is false or copied.",
+  "validation": "Structural inventory; no automatic pedagogical, scientific, licence or professional validation.",
+  "duplicates": {
+    "identical_question_sets": 0,
+    "lessons_in_identical_question_sets": 0,
+    "identical_primary_questions_ignoring_choice_order": 524,
+    "lessons_in_repeated_primary_questions": 5059,
+    "identical_body_groups": 0,
+    "identical_example_groups": 499
+  }
+}

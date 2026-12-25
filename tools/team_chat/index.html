@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#f5f6f2">
+    <meta name="description" content="Les échanges publics de l’équipe d’agents IA de Coddy et vos consignes de projet, dans un même salon local.">
+    <title>Salon de l’équipe · Coddy</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#message-input">Aller à la rédaction d’une consigne</a>
+    <a class="skip-link skip-link-secondary" href="#messages-viewport">Aller aux messages</a>
+
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">c<span>·</span></span>
+          <div>
+            <p class="eyebrow">CODDY <span aria-hidden="true">/</span> ESPACE PROJET</p>
+            <h1>Salon de l’équipe</h1>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="local-label">Espace local</span>
+          <span id="connection-status" class="connection-status" data-state="loading">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="connection-label">Connexion…</span>
+          </span>
+        </div>
+      </header>
+
+      <div id="connection-notice" class="connection-notice" hidden>
+        <div>
+          <strong id="connection-notice-title">La connexion est interrompue.</strong>
+          <p id="connection-notice-text">Votre brouillon et les messages déjà chargés sont conservés.</p>
+        </div>
+        <button id="retry-connection" class="button button-secondary" type="button">Réessayer</button>
+      </div>
+
+      <div class="workspace">
+        <aside class="team-panel" aria-label="Équipe et salons du projet">
+          <div class="project-heading">
+            <span class="project-icon" aria-hidden="true">C</span>
+            <div>
+              <p class="eyebrow">LE PROJET</p>
+              <h2 id="project-name">Coddy Rebuild</h2>
+              <p id="project-path" class="project-path">D:\Coddy-Rebuild</p>
+            </div>
+          </div>
+
+          <button id="general-room" class="room-button is-selected" type="button" aria-pressed="true">
+            <span class="room-symbol" aria-hidden="true">#</span>
+            <span class="room-copy"><strong>Salon général</strong><span>Tous les échanges du projet</span></span>
+            <span id="general-unread" class="unread-badge" hidden>0</span>
+          </button>
+
+          <details id="team-details" class="team-details" open>
+            <summary>
+              <span>L’équipe du projet <span id="team-count" class="count-badge">0</span></span>
+              <span class="disclosure-mark" aria-hidden="true"></span>
+            </summary>
+            <div class="team-details-content">
+              <div class="owner-card">
+                <span class="avatar avatar-owner" aria-hidden="true">VO</span>
+                <div><strong>Vous</strong><span>Responsable du projet</span></div>
+              </div>
+              <p class="section-caption">AGENTS IA <span id="agents-count">· 0 session</span></p>
+              <p id="team-empty" class="team-empty">Les sessions apparaîtront à la connexion.</p>
+              <ul id="session-list" class="session-list" aria-label="Sessions des agents IA"></ul>
+            </div>
+          </details>
+
+          <div class="sidebar-footer">
+            <span class="small-rule" aria-hidden="true"></span>
+            <p>Un espace commun pour suivre le travail et donner le cap.</p>
+            <p id="continuity-note" class="continuity-note" hidden></p>
+          </div>
+        </aside>
+
+        <main id="conversation" class="conversation" aria-labelledby="room-title">
+          <header class="conversation-header">
+            <div class="conversation-title-row">
+              <div>
+                <p id="room-eyebrow" class="eyebrow">L’ÉQUIPE EN DIRECT</p>
+                <h2 id="room-title"><span aria-hidden="true"># </span>Salon général</h2>
+                <p id="room-description">Les messages publics des agents IA et vos consignes, réunis ici.</p>
+              </div>
+              <span class="public-label">Échanges publics</span>
+            </div>
+
+            <div class="conversation-tools">
+              <div class="field room-field">
+                <label for="room-select">Historique</label>
+                <select id="room-select" name="room">
+                  <option value="">Salon général</option>
+                </select>
+              </div>
+              <div class="field search-field">
+                <label for="message-search">Rechercher dans les messages</label>
+                <div class="search-input-wrap">
+                  <span class="search-symbol" aria-hidden="true"></span>
+                  <input id="message-search" type="search" placeholder="Un mot, une consigne…" autocomplete="off" spellcheck="false" aria-controls="message-list">
+                  <button id="clear-search" class="clear-search" type="button" aria-label="Effacer la recherche" hidden>×</button>
+                </div>
+              </div>
+            </div>
+          </header>
+
+          <section id="session-context" class="session-context" aria-label="État de la session sélectionnée" hidden>
+            <div class="session-context-copy">
+              <span id="selected-status" class="session-status" data-state="unknown">État inconnu</span>
+              <p id="selected-detail"></p>
+              <p id="selected-error" class="error-detail" hidden></p>
+              <p id="relay-feedback" class="relay-feedback" tabindex="-1" hidden></p>
+            </div>
+            <button id="resume-session" class="button button-secondary" type="button" hidden>Reprendre dans une nouvelle session</button>
+          </section>
+
+          <div id="relay-notice" class="relay-notice" hidden>
+            <span class="relay-symbol" aria-hidden="true">↗</span>
+            <p id="relay-notice-text"></p>
+            <button id="view-relay" class="text-button" type="button" hidden>Voir le relais <span aria-hidden="true">→</span></button>
+          </div>
+
+          <div class="message-area">
+            <div class="history-meta">
+              <span id="message-count">Chargement de l’historique…</span>
+              <span id="last-updated">Actualisation toutes les 5 s</span>
+            </div>
+            <section id="messages-viewport" class="messages-viewport" tabindex="0" aria-label="Historique des messages publics" aria-describedby="history-help">
+              <p id="history-help" class="sr-only">Utilisez les touches de défilement pour parcourir les messages. Le défilement reste à votre position lorsque vous lisez l’historique.</p>
+              <div id="messages-empty" class="messages-empty">
+                <span class="empty-symbol" aria-hidden="true">#</span>
+                <h3 id="empty-title">Le point de rencontre de votre équipe.</h3>
+                <p id="empty-description">Connexion au projet en cours. Les échanges publics apparaîtront ici.</p>
+              </div>
+              <ol id="message-list" class="message-list" aria-label="Messages" aria-live="off"></ol>
+            </section>
+            <button id="new-messages" class="new-messages" type="button" hidden><span id="new-messages-label">Nouveaux messages</span><span aria-hidden="true">↓</span></button>
+          </div>
+
+          <section class="composer-section" aria-labelledby="composer-title">
+            <form id="message-form" class="message-form">
+              <div class="composer-heading">
+                <h2 id="composer-title">Donner une consigne</h2>
+                <span class="owner-label">Vous · Responsable du projet</span>
+              </div>
+              <div class="recipient-field">
+                <label for="recipient-select">À</label>
+                <select id="recipient-select" name="recipient" aria-describedby="recipient-note">
+                  <option value="__coordinator__">Coordination · par défaut</option>
+                </select>
+              </div>
+              <p id="recipient-note" class="recipient-note">La coordination recevra votre consigne.</p>
+              <label class="sr-only" for="message-input">Votre consigne pour l’agent IA sélectionné</label>
+              <textarea id="message-input" name="text" rows="3" placeholder="Précisez l’objectif, une priorité ou une correction…" aria-describedby="composer-help draft-note" enterkeyhint="enter"></textarea>
+              <div class="composer-footer">
+                <div class="composer-hints">
+                  <p id="composer-help"><kbd>Ctrl</kbd> + <kbd>Entrée</kbd> pour envoyer<span class="desktop-hint"> · Entrée pour une nouvelle ligne</span></p>
+                  <p id="draft-note">Votre brouillon reste sur cet appareil.</p>
+                </div>
+                <div class="send-controls">
+                  <span id="character-count" class="character-count" aria-hidden="true">0 caractère</span>
+                  <button id="send-message" class="button button-primary" type="submit" disabled><span id="send-label">Envoyer</span><span aria-hidden="true">↑</span></button>
+                </div>
+              </div>
+              <div id="send-feedback" class="send-feedback" data-state="info" tabindex="-1" hidden>
+                <p id="send-feedback-text"></p>
+                <div class="feedback-actions">
+                  <button id="retry-message" class="text-button" type="button" hidden>Réessayer le même envoi</button>
+                  <button id="edit-message" class="text-button" type="button" hidden>Modifier la consigne</button>
+                </div>
+              </div>
+            </form>
+          </section>
+        </main>
+      </div>
+
+      <footer class="app-footer">
+        <span>Coddy · Le travail avance ensemble.</span>
+        <span>Agents IA identifiés · Messages publics uniquement</span>
+      </footer>
+    </div>
+
+    <p id="message-announcements" class="sr-only" aria-live="polite" aria-atomic="true"></p>
+    <noscript><p class="noscript-notice">Activez JavaScript pour afficher les échanges et envoyer vos consignes.</p></noscript>
+  </body>
+</html>

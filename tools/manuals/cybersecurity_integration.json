@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "owasp-web",
+      "documentId": "owasp-web",
+      "courseIds": ["cybersecurity"],
+      "title": "OWASP Web Security Testing Guide — v4.2",
+      "url": "https://owasp.org/www-project-web-security-testing-guide/v42/",
+      "status": "accessed",
+      "offline": true,
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceRevision": "dd33419e10edb22b78d89325a6c2aad9f184e3a2",
+      "version": "v4.2 (édition historique figée, non présentée comme dernière version)"
+    },
+    {
+      "id": "nist-csf",
+      "documentId": "nist-csf",
+      "courseIds": ["cybersecurity"],
+      "title": "Cadre NIST de cybersécurité",
+      "url": "https://www.nist.gov/cyberframework",
+      "status": "not_acquired",
+      "offline": false,
+      "coverage": "index_only",
+      "license": null,
+      "reason": "Le portail et la politique de réutilisation NIST ont été consultés lors de la recherche 0.10 ; le PDF CSF 2.0 / CSWP 29 a répondu HTTP 406 et n’a pas été obtenu ni lu. Cette mission importe uniquement le WSTG ; aucune copie locale NIST n’est annoncée.",
+      "evidence": "docs/RECHERCHE-RESSOURCES-0.10.md#16-cybersecurity"
+    }
+  ]
+}

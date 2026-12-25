@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "owasp-web",
+      "documentId": "owasp-web",
+      "courseIds": ["cybersecurity"],
+      "status": "approved",
+      "title": "OWASP Web Security Testing Guide — v4.2",
+      "url": "https://owasp.org/www-project-web-security-testing-guide/v42/",
+      "asset": "assets/manuals/owasp-web.json",
+      "publisher": "OWASP Foundation et contributeurs WSTG",
+      "language": "en",
+      "version": "v4.2 (édition historique figée, non présentée comme dernière version)",
+      "revision": "dd33419e10edb22b78d89325a6c2aad9f184e3a2",
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "adapterLicense": "CC-BY-SA-4.0",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "9312b09a6848f26c6046652238ddd6b32ea2124847faed48854c375c5194238d",
+          "markers": [
+            "Attribution-ShareAlike 4.0 International",
+            "Section 3 -- License Conditions.",
+            "Section 8 -- Interpretation.",
+            "Creative Commons may be contacted at creativecommons.org."
+          ]
+        },
+        {
+          "path": "README.md",
+          "sha256": "768d949c6e6e9540ef631e49093fe377c7096986373ab1b22e317c03c794bf7f",
+          "markers": [
+            "https://creativecommons.org/licenses/by-sa/4.0/",
+            "Welcome to the official repository",
+            "Open Web Application Security Project and OWASP are registered trademarks"
+          ]
+        }
+      ],
+      "tableOfContents": {
+        "path": "document/README.md",
+        "sha256": "84bbed0c0f4170d309cb10c6e66a74fb642bc897b549653d832a45704501315c"
+      },
+      "attribution": "OWASP Foundation, Eoin Keary et les auteurs, réviseurs et éditeurs nommés dans le Frontispiece du Web Security Testing Guide v4.2, commit dd33419e10edb22b78d89325a6c2aad9f184e3a2. Texte et exemples documentaires reproduits sous Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). Source : https://github.com/OWASP/wstg/tree/dd33419e10edb22b78d89325a6c2aad9f184e3a2/document ; licence : https://creativecommons.org/licenses/by-sa/4.0/. Aucune approbation par OWASP n’est impliquée. Les noms, crédits, avis et liens d’origine sont conservés dans les chapitres.",
+      "scopeDescription": "Texte anglais et exemples des pages Markdown distinctes désignées par le sommaire original document/README.md du WSTG v4.2, dans leur ordre d’apparition : préface, crédits, introduction, cadre de test, sécurité des applications web, reporting et annexes A à F. Les répétitions de liens vers une ancre d’une même page ne dupliquent pas le chapitre.",
+      "modifications": "Découpage technique des chapitres Markdown en blocs et sections par titres, puis en parties locales sans suppression de bloc. Les commentaires HTML, avertissements, tableaux, exemples et liens restent textuels. Les fins de ligne des blocs sont normalisées en LF ; le Markdown brut exact reste dans le cache. Aucun résumé, traduction, mise à jour des exemples ni exécution. Cette adaptation documentaire conserve CC BY-SA 4.0.",
+      "limitations": [
+        "Le WSTG porte sur les tests de sécurité des applications et services web ; il ne couvre pas à lui seul toute la cybersécurité (gouvernance, systèmes, réseaux, réponse aux incidents, forensique, sécurité matérielle ou cloud).",
+        "Édition historique v4.2 au commit indiqué. Le README du tag cite encore 4.1 comme version stable ; cette mention est conservée comme preuve et ne change pas la version réellement importée.",
+        "Images, captures d’écran, logos, PDF, listes de données, programmes et autres fichiers binaires non importés. Leurs références et légendes textuelles sont conservées ; certaines explications nécessitent donc encore les figures originales en ligne.",
+        "Les liens externes, outils, services et ressources cités restent des références. Aucun téléchargement de cible citée, test offensif, commande d’exemple, scan, notebook ou service tiers n’est exécuté par cet importateur.",
+        "Seules les pages désignées par le sommaire original sont acquises ; les autres fichiers éventuels du dépôt et les éditions ultérieures ne sont pas déclarés couverts.",
+        "NIST CSF 2.0 reste un lien : le PDF de la recherche initiale a répondu HTTP 406 et n’a pas été acquis dans cette mission. Aucun texte NIST n’est substitué au WSTG.",
+        "Le texte anglais, les avertissements, réserves, avis de droit et exemples sont ceux des auteurs. L’import n’est pas une validation de la pertinence actuelle de chaque outil ou méthode."
+      ]
+    },
+    {
+      "id": "nist-csf",
+      "documentId": "nist-csf",
+      "courseIds": ["cybersecurity"],
+      "title": "Cadre NIST de cybersécurité",
+      "url": "https://www.nist.gov/cyberframework",
+      "status": "link_only",
+      "offline": false,
+      "coverage": "index_only",
+      "license": null,
+      "reason": "Le portail et la politique de réutilisation NIST ont été consultés lors de la recherche 0.10 ; le PDF CSF 2.0 / CSWP 29 a répondu HTTP 406 et n’a pas été obtenu ni lu. Cette mission importe uniquement le WSTG ; aucune copie locale NIST n’est annoncée.",
+      "evidence": "docs/RECHERCHE-RESSOURCES-0.10.md#16-cybersecurity",
+      "unacquiredUrl": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+    }
+  ]
+}

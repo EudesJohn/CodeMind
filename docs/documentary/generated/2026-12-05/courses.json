@@ -1,0 +1,1097 @@
+[
+  {
+    "id": "html",
+    "name": "HTML",
+    "domain": "Web",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://developer.mozilla.org/fr/docs/Web/HTML",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "html-title",
+      "title": "Ta première page"
+    },
+    "first_lesson_body": "HTML décrit la structure d’une page. Les balises entourent un contenu : <h1> présente le titre principal, et <p> un paragraphe. Le navigateur transforme cette structure en une page visible."
+  },
+  {
+    "id": "css",
+    "name": "CSS",
+    "domain": "Web",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://developer.mozilla.org/fr/docs/Web/CSS",
+    "prerequisites_declared": [
+      "html"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "css-rule",
+      "title": "Une règle CSS"
+    },
+    "first_lesson_body": "Une règle CSS associe un sélecteur à des déclarations. Dans p { color: coral; }, p sélectionne les paragraphes et color règle la couleur du texte."
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "domain": "Langages",
+    "lessons": 100,
+    "distinct_lesson_ids": 100,
+    "questions": 300,
+    "reference_declared": "https://docs.python.org/3/",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "py-variable",
+      "title": "Nommer une valeur et rendre un résultat"
+    },
+    "first_lesson_body": "Python évalue des expressions et associe leurs résultats à des noms. Une variable ne contient pas le texte de la formule : elle référence la valeur calculée au moment de l’affectation. Dans nos ateliers, def introduit une fonction, son paramètre reçoit l’entrée et return transmet le résultat au code qui l’appelle. Les lignes du corps sont indentées de quatre espaces."
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "domain": "Web",
+    "lessons": 100,
+    "distinct_lesson_ids": 100,
+    "questions": 300,
+    "reference_declared": "https://developer.mozilla.org/fr/docs/Web/JavaScript",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "js-const",
+      "title": "Déclarer des valeurs avec const et let"
+    },
+    "first_lesson_body": "const déclare une liaison qui ne peut pas être réaffectée ; let autorise une réaffectation. Les deux ont une portée de bloc. Une déclaration ne fournit pas une copie de toutes les données : pour un objet, elle conserve une référence. Préfère const lorsque la liaison reste stable et utilise let lorsque le calcul exige une évolution de sa valeur."
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "domain": "Web",
+    "lessons": 100,
+    "distinct_lesson_ids": 100,
+    "questions": 300,
+    "reference_declared": "https://www.typescriptlang.org/docs/",
+    "prerequisites_declared": [
+      "javascript"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "ts-types",
+      "title": "Décrire un calcul avec des types primitifs"
+    },
+    "first_lesson_body": "TypeScript vérifie des relations entre types avant l’exécution, puis produit du JavaScript. number représente les nombres JavaScript, sans distinction int/float au niveau de ce type. Une annotation ne convertit pas une donnée et ne génère pas une validation automatique. Le compilateur doit être exécuté dans le flux de travail ; une simple suppression des annotations ne fait pas cette vérification."
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "domain": "Web",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://react.dev/learn",
+    "prerequisites_declared": [
+      "html",
+      "css",
+      "javascript",
+      "typescript"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "react-components",
+      "title": "Découper une interface"
+    },
+    "first_lesson_body": "Un composant React peut être une fonction qui renvoie du JSX. Son nom commence par une majuscule. Les accolades insèrent une expression JavaScript dans le balisage."
+  },
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "domain": "Web",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://nextjs.org/docs/app",
+    "prerequisites_declared": [
+      "react",
+      "typescript",
+      "nodejs"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "next-routes",
+      "title": "Relier URL et pages"
+    },
+    "first_lesson_body": "Dans l’App Router de Next.js, les dossiers organisent les segments d’URL. Un fichier page.tsx expose la page du segment. Un layout peut entourer plusieurs pages sans recopier leur structure commune."
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "domain": "Web",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://www.php.net/manual/fr/",
+    "prerequisites_declared": [
+      "html"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "php-variables",
+      "title": "Écrire une réponse"
+    },
+    "first_lesson_body": "PHP exécute du code côté serveur. Une variable commence par le signe dollar. echo écrit dans la sortie. Les chaînes peuvent être assemblées avec le point ; ce point ne réalise pas une addition."
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "domain": "Langages",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://dev.java/learn/",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "java-types",
+      "title": "Choisir un type"
+    },
+    "first_lesson_body": "Java associe un type aux variables. int stocke des entiers et boolean représente vrai ou faux. String est une classe pour les chaînes. Une déclaration fixe le type de la variable, même si sa valeur change ensuite."
+  },
+  {
+    "id": "csharp",
+    "name": "C#",
+    "domain": "Langages",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://learn.microsoft.com/dotnet/csharp/",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "cs-vars",
+      "title": "L’inférence garde un type"
+    },
+    "first_lesson_body": "En C#, var demande au compilateur de déduire le type depuis l’initialisation. La variable reste typée : ce n’est pas une autorisation de lui affecter ensuite n’importe quel type."
+  },
+  {
+    "id": "go",
+    "name": "Go",
+    "domain": "Langages",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://go.dev/doc/",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "go-values",
+      "title": "Déclarer simplement"
+    },
+    "first_lesson_body": "Dans une fonction Go, := déclare et initialise des variables avec inférence de type. var reste utilisable. Une variable déclarée dans une fonction doit être utilisée."
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby",
+    "domain": "Langages",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://www.ruby-lang.org/fr/documentation/",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "ruby-values",
+      "title": "Lire une expression"
+    },
+    "first_lesson_body": "Ruby fournit des objets pour les nombres, chaînes et tableaux. puts affiche une valeur suivie d’un saut de ligne. Le résultat d’un calcul numérique est distinct de l’assemblage de chaînes."
+  },
+  {
+    "id": "kotlin",
+    "name": "Kotlin",
+    "domain": "Langages",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://kotlinlang.org/docs/home.html",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "kt-val",
+      "title": "Distinguer val et var"
+    },
+    "first_lesson_body": "val déclare une référence non réaffectable. var autorise sa réaffectation. val ne rend pas automatiquement immuable l’objet référencé : une collection mutable peut encore changer."
+  },
+  {
+    "id": "lua",
+    "name": "Lua",
+    "domain": "Langages",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://www.lua.org/manual/5.4/",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "lua-local",
+      "title": "Limiter la portée"
+    },
+    "first_lesson_body": "local déclare une variable dans la portée courante. Sans local, une affectation peut modifier une variable globale. Limiter la portée rend les fonctions plus prévisibles et évite des collisions de noms."
+  },
+  {
+    "id": "c",
+    "name": "C",
+    "domain": "Systèmes et matériel",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://en.cppreference.com/w/c",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "c-values",
+      "title": "Calculer avec des entiers"
+    },
+    "first_lesson_body": "En C, un type précise notamment la représentation d’une valeur. La division de deux entiers tronque vers zéro. Pour obtenir une division flottante, au moins un opérande doit avoir un type flottant."
+  },
+  {
+    "id": "cpp",
+    "name": "C++",
+    "domain": "Systèmes et matériel",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://en.cppreference.com/w/cpp",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "cpp-vector",
+      "title": "Une collection extensible"
+    },
+    "first_lesson_body": "std::vector gère une séquence contiguë dont la taille peut évoluer. push_back ajoute à la fin. size donne le nombre d’éléments. Les indices commencent à zéro."
+  },
+  {
+    "id": "rust",
+    "name": "Rust",
+    "domain": "Systèmes et matériel",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://doc.rust-lang.org/book/",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "rust-owner",
+      "title": "Transférer la possession"
+    },
+    "first_lesson_body": "Chaque valeur possède un propriétaire. Pour un String, l’affectation à une autre variable transfère généralement cette possession. La première variable ne peut plus être utilisée comme propriétaire après ce déplacement."
+  },
+  {
+    "id": "assembly",
+    "name": "Assembly",
+    "domain": "Systèmes et matériel",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://www.nasm.us/doc/",
+    "prerequisites_declared": [
+      "c"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "asm-register",
+      "title": "Lire une petite séquence"
+    },
+    "first_lesson_body": "L’assembleur dépend de l’architecture. Dans cet exemple x86 en syntaxe Intel, eax est un registre. mov copie une valeur vers la destination et add lui ajoute son second opérande."
+  },
+  {
+    "id": "verilog",
+    "name": "Verilog",
+    "domain": "Systèmes et matériel",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://steveicarus.github.io/iverilog/",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "verilog-gates",
+      "title": "Décrire de la logique"
+    },
+    "first_lesson_body": "Verilog décrit du matériel. Une affectation continue avec assign exprime une relation entre signaux. L’opérateur & réalise ici un ET bit à bit sur des signaux d’un bit."
+  },
+  {
+    "id": "solidity",
+    "name": "Solidity",
+    "domain": "Systèmes et matériel",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://docs.soliditylang.org/",
+    "prerequisites_declared": [
+      "javascript"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "sol-state",
+      "title": "Conserver un état"
+    },
+    "first_lesson_body": "Un contrat regroupe code et état sur une blockchain. Une variable d’état persiste entre les appels. uint représente un entier non signé. Modifier l’état nécessite normalement une transaction."
+  },
+  {
+    "id": "swift",
+    "name": "Swift",
+    "domain": "Mobile et jeux",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "swift-let",
+      "title": "Choisir la mutabilité"
+    },
+    "first_lesson_body": "let déclare une constante ; var déclare une variable. Swift peut inférer le type depuis la valeur initiale. Une constante ne peut pas recevoir une nouvelle valeur après son initialisation."
+  },
+  {
+    "id": "swiftui",
+    "name": "SwiftUI",
+    "domain": "Mobile et jeux",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://developer.apple.com/documentation/swiftui",
+    "prerequisites_declared": [
+      "swift"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "swiftui-view",
+      "title": "Décrire une vue"
+    },
+    "first_lesson_body": "SwiftUI décrit l’interface avec des valeurs conformes à View. La propriété body compose d’autres vues. Un modificateur produit une vue dérivée, par exemple en ajoutant un espacement intérieur."
+  },
+  {
+    "id": "dart",
+    "name": "Dart",
+    "domain": "Mobile et jeux",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://dart.dev/language",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "dart-final",
+      "title": "Initialiser une valeur"
+    },
+    "first_lesson_body": "final permet une seule affectation d’une variable. const exige une valeur constante à la compilation. Une référence final vers une liste ne rend pas automatiquement cette liste immuable."
+  },
+  {
+    "id": "unity",
+    "name": "C# for Unity",
+    "domain": "Mobile et jeux",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://docs.unity3d.com/Manual/",
+    "prerequisites_declared": [
+      "csharp",
+      "physics"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "unity-components",
+      "title": "Composer un objet"
+    },
+    "first_lesson_body": "Un GameObject regroupe des composants. Un script dérivé de MonoBehaviour apporte un comportement. Le Transform représente position, rotation et échelle."
+  },
+  {
+    "id": "godot",
+    "name": "Godot",
+    "domain": "Mobile et jeux",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://docs.godotengine.org/fr/stable/",
+    "prerequisites_declared": [
+      "gdscript",
+      "physics"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "godot-scenes",
+      "title": "Composer une scène"
+    },
+    "first_lesson_body": "Une scène Godot est un arbre de nœuds que l’on peut enregistrer puis instancier. Chaque type de nœud fournit des capacités. Des scènes réutilisables permettent de composer des niveaux plus grands."
+  },
+  {
+    "id": "pygame",
+    "name": "Pygame",
+    "domain": "Mobile et jeux",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://www.pygame.org/docs/",
+    "prerequisites_declared": [
+      "python",
+      "physics"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "pygame-display",
+      "title": "Créer une fenêtre"
+    },
+    "first_lesson_body": "Pygame fournit des outils de jeu pour Python. display.set_mode crée une surface d’affichage. Les dimensions sont données dans l’ordre largeur puis hauteur."
+  },
+  {
+    "id": "gdscript",
+    "name": "GDScript",
+    "domain": "Mobile et jeux",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://docs.godotengine.org/fr/stable/tutorials/scripting/gdscript/",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "gd-variables",
+      "title": "Nommer une valeur"
+    },
+    "first_lesson_body": "GDScript utilise l’indentation pour ses blocs. var déclare une variable et := permet l’inférence de son type depuis la valeur initiale. Un type explicite se place après deux-points."
+  },
+  {
+    "id": "roblox",
+    "name": "Roblox",
+    "domain": "Mobile et jeux",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://create.roblox.com/docs",
+    "prerequisites_declared": [
+      "lua",
+      "luau"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "roblox-instance",
+      "title": "Créer un objet du monde"
+    },
+    "first_lesson_body": "Dans Roblox, les objets de l’arbre de données sont des Instances. Une Part représente un élément physique. Affecter son Parent à workspace l’insère dans le monde."
+  },
+  {
+    "id": "luau",
+    "name": "Luau",
+    "domain": "Mobile et jeux",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://luau.org/",
+    "prerequisites_declared": [
+      "lua"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "luau-types",
+      "title": "Annoter un paramètre"
+    },
+    "first_lesson_body": "Luau étend Lua avec notamment un système de types progressif. Une annotation permet aux outils d’identifier des incompatibilités avant l’exécution. Elle ne remplace pas les contrôles des données reçues à l’exécution."
+  },
+  {
+    "id": "sqlite",
+    "name": "SQLite",
+    "domain": "Données et IA",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://www.sqlite.org/docs.html",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "sqlite-select",
+      "title": "Choisir des colonnes"
+    },
+    "first_lesson_body": "Une table organise des lignes et des colonnes. SELECT choisit les expressions à lire ; FROM indique la table. Sans ORDER BY, aucun ordre stable des résultats n’est garanti."
+  },
+  {
+    "id": "r",
+    "name": "R",
+    "domain": "Données et IA",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://cran.r-project.org/manuals.html",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "r-vector",
+      "title": "Calculer sur un vecteur"
+    },
+    "first_lesson_body": "c combine des valeurs en un vecteur. De nombreuses opérations R s’appliquent élément par élément. Les indices des vecteurs commencent à 1."
+  },
+  {
+    "id": "excel",
+    "name": "Excel",
+    "domain": "Données et IA",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://support.microsoft.com/excel",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "excel-formula",
+      "title": "Lire une formule"
+    },
+    "first_lesson_body": "Une formule commence par =. Une référence telle que A1 désigne une cellule. Dans Excel en français, SOMME additionne une plage ; le nom des fonctions et les séparateurs peuvent varier selon la langue."
+  },
+  {
+    "id": "machine-learning",
+    "name": "Machine Learning",
+    "domain": "Données et IA",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://scikit-learn.org/stable/user_guide.html",
+    "prerequisites_declared": [
+      "python",
+      "r"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "ml-supervised",
+      "title": "Apprendre avec des exemples"
+    },
+    "first_lesson_body": "En apprentissage supervisé, chaque exemple d’entraînement relie des caractéristiques à une cible connue. Une classification prédit une catégorie ; une régression prédit une valeur numérique."
+  },
+  {
+    "id": "ai-prompts",
+    "name": "AI Prompts",
+    "domain": "Données et IA",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://platform.openai.com/docs/guides/prompt-engineering",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "prompt-task",
+      "title": "Formuler une tâche vérifiable"
+    },
+    "first_lesson_body": "Une consigne utile précise la tâche, le contexte et le format attendu. Des critères observables facilitent l’évaluation. Une formulation précise ne garantit toutefois ni la vérité ni l’exhaustivité de la réponse."
+  },
+  {
+    "id": "terminal",
+    "name": "Terminal",
+    "domain": "Outils et DevOps",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://www.gnu.org/software/bash/manual/",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "terminal-path",
+      "title": "Se repérer dans les dossiers"
+    },
+    "first_lesson_body": "Un terminal transmet des commandes à un interpréteur. Dans un shell de type Unix, pwd affiche le dossier courant, ls liste son contenu et cd change de dossier. .. désigne le dossier parent."
+  },
+  {
+    "id": "git",
+    "name": "Git",
+    "domain": "Outils et DevOps",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://git-scm.com/docs",
+    "prerequisites_declared": [
+      "terminal"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "git-staging",
+      "title": "Préparer un commit"
+    },
+    "first_lesson_body": "Git distingue le dossier de travail, l’index et les commits. git add sélectionne un état de fichiers pour le prochain commit. Si un fichier change après cet ajout, il faut ajouter de nouveau la nouvelle modification souhaitée."
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "domain": "Outils et DevOps",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://docs.docker.com/",
+    "prerequisites_declared": [
+      "terminal"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "docker-image",
+      "title": "Séparer modèle et instance"
+    },
+    "first_lesson_body": "Une image fournit le système de fichiers et la configuration de départ. Un conteneur est une instance isolée exécutée à partir d’une image. Arrêter un conteneur et supprimer une image sont deux opérations distinctes."
+  },
+  {
+    "id": "kubernetes",
+    "name": "Kubernetes",
+    "domain": "Outils et DevOps",
+    "lessons": 103,
+    "distinct_lesson_ids": 103,
+    "questions": 303,
+    "reference_declared": "https://kubernetes.io/docs/home/",
+    "prerequisites_declared": [
+      "docker"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "k8s-pod",
+      "title": "L’unité de déploiement"
+    },
+    "first_lesson_body": "Un Pod est la plus petite unité déployable de Kubernetes. Il regroupe un ou plusieurs conteneurs qui partagent notamment leur réseau. Un Pod peut être remplacé : il ne doit pas être traité comme une machine permanente."
+  },
+  {
+    "id": "ai-engineering",
+    "name": "AI Engineering",
+    "domain": "Données et IA",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://platform.openai.com/docs/overview",
+    "prerequisites_declared": [
+      "python",
+      "machine-learning",
+      "nodejs"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "aie-pipeline",
+      "title": "Concevoir une chaîne explicite"
+    },
+    "first_lesson_body": "Une application IA combine entrées, traitement, appel de modèle et contrôle de sortie. Les erreurs du modèle ou d’un service doivent être gérées. Une interface structurée facilite la validation sans garantir la justesse du contenu."
+  },
+  {
+    "id": "angular",
+    "name": "Angular",
+    "domain": "Web",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://angular.dev/overview",
+    "prerequisites_declared": [
+      "typescript",
+      "html",
+      "css"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "angular-component",
+      "title": "Déclarer un composant"
+    },
+    "first_lesson_body": "Un composant Angular associe une classe à un template. Son sélecteur permet de l’insérer dans une autre vue. L’interpolation entre doubles accolades affiche une expression."
+  },
+  {
+    "id": "arduino",
+    "name": "Arduino",
+    "domain": "Systèmes et matériel",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://docs.arduino.cc/learn/",
+    "prerequisites_declared": [
+      "c",
+      "cpp"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "arduino-cycle",
+      "title": "Démarrer puis répéter"
+    },
+    "first_lesson_body": "Un sketch Arduino utilise habituellement setup pour l’initialisation et loop pour les opérations répétées. Les fonctions numériques manipulent des niveaux logiques ; leurs tensions réelles dépendent de la carte."
+  },
+  {
+    "id": "aspnet-core",
+    "name": "ASP.NET Core",
+    "domain": "Web",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://learn.microsoft.com/aspnet/core/",
+    "prerequisites_declared": [
+      "csharp",
+      "sqlite"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "aspnet-route",
+      "title": "Définir une route"
+    },
+    "first_lesson_body": "ASP.NET Core permet de construire des services HTTP en C#. Une route associe une méthode HTTP et un chemin à un traitement. Dans une Minimal API, MapGet enregistre un traitement pour GET."
+  },
+  {
+    "id": "chemistry",
+    "name": "Chemistry",
+    "domain": "Sciences et sécurité",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://openstax.org/details/books/chemistry-2e",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "chem-atoms",
+      "title": "Identifier un élément"
+    },
+    "first_lesson_body": "Le numéro atomique correspond au nombre de protons du noyau. Il définit l’élément chimique. Changer le nombre de neutrons donne un isotope ; changer le nombre d’électrons donne un ion."
+  },
+  {
+    "id": "cobol",
+    "name": "COBOL Programming",
+    "domain": "Langages",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://gnucobol.sourceforge.io/doc/gnucobol.html",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "cobol-divisions",
+      "title": "Organiser un programme"
+    },
+    "first_lesson_body": "Un programme COBOL est organisé en divisions. IDENTIFICATION DIVISION identifie le programme. DATA DIVISION décrit les données ; PROCEDURE DIVISION contient les opérations exécutées."
+  },
+  {
+    "id": "cybersecurity",
+    "name": "Cybersecurity",
+    "domain": "Sciences et sécurité",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://owasp.org/www-project-top-ten/",
+    "prerequisites_declared": [
+      "terminal",
+      "nodejs"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "cyber-auth",
+      "title": "Authentifier puis autoriser"
+    },
+    "first_lesson_body": "L’authentification vérifie une identité. L’autorisation détermine les actions permises. Un compte connecté ne doit pas pouvoir accéder à la ressource d’un autre compte simplement en changeant un identifiant dans une URL."
+  },
+  {
+    "id": "django",
+    "name": "Django",
+    "domain": "Web",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://docs.djangoproject.com/",
+    "prerequisites_declared": [
+      "python",
+      "html",
+      "sqlite"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "django-view",
+      "title": "Répondre à une requête"
+    },
+    "first_lesson_body": "Django associe des chemins à des vues Python. Une vue reçoit une requête et renvoie une réponse. Un nom de route permet de retrouver son URL sans la recopier partout."
+  },
+  {
+    "id": "flutter",
+    "name": "Flutter",
+    "domain": "Mobile et jeux",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://docs.flutter.dev/",
+    "prerequisites_declared": [
+      "dart"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "flutter-widget",
+      "title": "Composer des widgets"
+    },
+    "first_lesson_body": "Flutter construit une interface avec un arbre de widgets. Un widget décrit une configuration ; le framework gère les éléments et le rendu. Un StatelessWidget décrit une interface depuis sa configuration et le contexte."
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "domain": "Web",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://nodejs.org/docs/latest/api/",
+    "prerequisites_declared": [
+      "javascript",
+      "typescript",
+      "terminal"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "node-runtime",
+      "title": "Exécuter JavaScript hors navigateur"
+    },
+    "first_lesson_body": "Node.js fournit un environnement JavaScript avec des API système. Les objets du DOM comme document ne sont pas fournis par défaut. Un script peut lire des fichiers ou démarrer un serveur grâce aux modules adaptés."
+  },
+  {
+    "id": "physics",
+    "name": "Physics",
+    "domain": "Sciences et sécurité",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://openstax.org/subjects/science",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "physics-units",
+      "title": "Contrôler les unités"
+    },
+    "first_lesson_body": "Une mesure associe un nombre à une unité. Dans le système international, la longueur s’exprime en mètres, la durée en secondes et la masse en kilogrammes. Comparer des valeurs exige des unités compatibles."
+  },
+  {
+    "id": "plc",
+    "name": "PLC Programming",
+    "domain": "Systèmes et matériel",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://www.plcopen.org/iec-61131-3",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "plc-scan",
+      "title": "Comprendre un cycle automate"
+    },
+    "first_lesson_body": "Un automate industriel exécute souvent un cycle qui lit les entrées, traite le programme puis actualise les sorties. Des tâches ou périphériques peuvent avoir des comportements spécifiques. Les exercices de ce module restent théoriques et ne pilotent aucune machine."
+  },
+  {
+    "id": "postgresql",
+    "name": "PostgreSQL",
+    "domain": "Données et IA",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://www.postgresql.org/docs/",
+    "prerequisites_declared": [
+      "sqlite"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "pg-schema",
+      "title": "Définir des contraintes"
+    },
+    "first_lesson_body": "PostgreSQL applique les règles déclarées dans le schéma. PRIMARY KEY identifie chaque ligne sans doublon ni NULL. NOT NULL interdit une valeur absente ; UNIQUE impose une unicité selon la contrainte choisie."
+  },
+  {
+    "id": "power-bi",
+    "name": "Power BI",
+    "domain": "Données et IA",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://learn.microsoft.com/power-bi/",
+    "prerequisites_declared": [
+      "excel",
+      "sqlite"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "bi-query",
+      "title": "Préparer avant de visualiser"
+    },
+    "first_lesson_body": "Power Query sert à importer et transformer les données. Une transformation peut changer les types, filtrer ou fusionner des tables. Un type incorrect peut fausser un calcul même si le visuel semble correct."
+  },
+  {
+    "id": "powershell",
+    "name": "PowerShell",
+    "domain": "Outils et DevOps",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://learn.microsoft.com/powershell/",
+    "prerequisites_declared": [],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "ps-objects",
+      "title": "Un pipeline d’objets"
+    },
+    "first_lesson_body": "PowerShell transmet généralement des objets dans le pipeline, avec leurs propriétés. Select-Object choisit les propriétés à afficher. Cela diffère d’un pipeline qui ne transmet que des lignes de texte."
+  },
+  {
+    "id": "pyspark",
+    "name": "PySpark",
+    "domain": "Données et IA",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://spark.apache.org/docs/latest/api/python/",
+    "prerequisites_declared": [
+      "python",
+      "sqlite"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "spark-frame",
+      "title": "Décrire des colonnes"
+    },
+    "first_lesson_body": "Un DataFrame Spark possède un schéma et peut répartir les données sur plusieurs partitions. select choisit des expressions de colonnes. Le code décrit un plan de calcul avant son exécution."
+  },
+  {
+    "id": "tailwindcss",
+    "name": "Tailwind CSS",
+    "domain": "Web",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://tailwindcss.com/docs",
+    "prerequisites_declared": [
+      "html",
+      "css"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "tw-utilities",
+      "title": "Assembler des utilitaires"
+    },
+    "first_lesson_body": "Tailwind fournit des classes utilitaires pour composer la présentation. flex crée un conteneur flexible ; items-center aligne sur l’axe transversal. Les valeurs exactes de certains espacements peuvent dépendre du thème."
+  },
+  {
+    "id": "vue",
+    "name": "Vue",
+    "domain": "Web",
+    "lessons": 106,
+    "distinct_lesson_ids": 106,
+    "questions": 306,
+    "reference_declared": "https://fr.vuejs.org/guide/introduction.html",
+    "prerequisites_declared": [
+      "html",
+      "css",
+      "javascript",
+      "typescript"
+    ],
+    "source_passage_mappings": 0,
+    "documentary_status": "a_confirmer",
+    "new_publication_eligible": false,
+    "first_lesson": {
+      "id": "vue-template",
+      "title": "Afficher une expression"
+    },
+    "first_lesson_body": "Un composant Vue peut associer script, template et style dans un fichier .vue. Les doubles accolades affichent une expression comme texte. Une liaison :attribut transmet une valeur à un attribut."
+  }
+]

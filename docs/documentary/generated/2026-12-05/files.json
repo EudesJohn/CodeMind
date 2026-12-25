@@ -1,0 +1,1084 @@
+[
+  {
+    "path": "app/lib/data/assessment.dart",
+    "bytes": 5929,
+    "sha256": "82e03bcbf6e67a134093bff1cc3238a3bc8669edd692b6176445c92df30d8fda",
+    "lines": 165,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/browser_curriculum.dart",
+    "bytes": 7254,
+    "sha256": "956d617e0364e99630bc108d1029021e0b0a679aed6e4e8eb4cc4d2eb4069681",
+    "lines": 217,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/catalog.dart",
+    "bytes": 36952,
+    "sha256": "c01ce59c6424ca879b6a847031847c849b2e7cbe1300ea3145158d770ef32f0e",
+    "lines": 964,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/curricula/css_workshops.dart",
+    "bytes": 46388,
+    "sha256": "dbd55f5aea24595d06c12a1fd068e6450abf4ca7ae3a473734de7d711162ac63",
+    "lines": 1033,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/curricula/html_workshops.dart",
+    "bytes": 44701,
+    "sha256": "2eb587fd1ca89619c946ae4960c6dfed89021ff923b9e37d1d9874acbe9536d0",
+    "lines": 914,
+    "declared_urls": [
+      "https://example.org",
+      "https://example.org/cours/",
+      "https://example.org/cours/html',",
+      "https://example.org/source",
+      "https://example.org/source',"
+    ]
+  },
+  {
+    "path": "app/lib/data/curricula/javascript.dart",
+    "bytes": 154194,
+    "sha256": "6d08fbc1a6720027984526422e6dc14365ceae1ef4e1eea118cfdfebf90e65cd",
+    "lines": 2140,
+    "declared_urls": [
+      "https://example.test/a",
+      "https://example.test/recherche",
+      "https://example.test/recherche.',",
+      "https://example.test/recherche?q=",
+      "https://example.test/recherche?q=Ada",
+      "https://example.test/recherche?q=Ada+code",
+      "https://example.test/recherche?q=a%26b"
+    ]
+  },
+  {
+    "path": "app/lib/data/curricula/professional_data.dart",
+    "bytes": 58354,
+    "sha256": "74cbfe770ac5d01b7dcddc59eb56510dbdd902edaecbbac25eb09487619b584b",
+    "lines": 778,
+    "declared_urls": [
+      "https://cran.r-project.org/manuals.html',",
+      "https://learn.microsoft.com/power-bi/',",
+      "https://platform.openai.com/docs/guides/prompt-engineering',",
+      "https://platform.openai.com/docs/overview',",
+      "https://scikit-learn.org/stable/user_guide.html',",
+      "https://spark.apache.org/docs/latest/api/python/',",
+      "https://support.microsoft.com/excel',",
+      "https://www.postgresql.org/docs/',",
+      "https://www.sqlite.org/docs.html',"
+    ]
+  },
+  {
+    "path": "app/lib/data/curricula/professional_languages.dart",
+    "bytes": 44580,
+    "sha256": "03514ea24f7cf2d74b869342f70ac167e8777b5a281f3b74aa4977d09da2b775",
+    "lines": 606,
+    "declared_urls": [
+      "https://dev.java/learn/',",
+      "https://gnucobol.sourceforge.io/doc/gnucobol.html',",
+      "https://go.dev/doc/',",
+      "https://kotlinlang.org/docs/home.html',",
+      "https://learn.microsoft.com/dotnet/csharp/',",
+      "https://www.lua.org/manual/5.4/',",
+      "https://www.ruby-lang.org/fr/documentation/',"
+    ]
+  },
+  {
+    "path": "app/lib/data/curricula/professional_mobile.dart",
+    "bytes": 63606,
+    "sha256": "ef596e601c837589f9bda7e12d5c4880438f9725575ce8eae2620bcc33cfc74d",
+    "lines": 866,
+    "declared_urls": [
+      "https://create.roblox.com/docs',",
+      "https://dart.dev/language',",
+      "https://developer.apple.com/documentation/swiftui',",
+      "https://docs.flutter.dev/',",
+      "https://docs.godotengine.org/fr/stable/',",
+      "https://docs.godotengine.org/fr/stable/tutorials/scripting/gdscript/',",
+      "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/',",
+      "https://docs.unity3d.com/Manual/',",
+      "https://luau.org/',",
+      "https://www.pygame.org/docs/',"
+    ]
+  },
+  {
+    "path": "app/lib/data/curricula/professional_operations.dart",
+    "bytes": 36073,
+    "sha256": "f23ded02c9edae1abbb0c50640fcf56ecd841cb68e8447b79bc8030572ae5dd4",
+    "lines": 436,
+    "declared_urls": [
+      "https://docs.docker.com/',",
+      "https://git-scm.com/docs',",
+      "https://kubernetes.io/docs/home/',",
+      "https://learn.microsoft.com/powershell/',",
+      "https://www.gnu.org/software/bash/manual/',"
+    ]
+  },
+  {
+    "path": "app/lib/data/curricula/professional_sciences.dart",
+    "bytes": 22749,
+    "sha256": "990e771f9a7dcfd8a10e6334d4b56aba22a09f4edb4d8599e3bf0e2dbcceea84",
+    "lines": 263,
+    "declared_urls": [
+      "https://openstax.org/details/books/chemistry-2e',",
+      "https://openstax.org/subjects/science',",
+      "https://owasp.org/www-project-top-ten/',"
+    ]
+  },
+  {
+    "path": "app/lib/data/curricula/professional_systems.dart",
+    "bytes": 52124,
+    "sha256": "fc5b3e40097bc878b232c823e51436af8c2fddf95d5327e1d07df9c156ac3b85",
+    "lines": 692,
+    "declared_urls": [
+      "https://doc.rust-lang.org/book/',",
+      "https://docs.arduino.cc/learn/',",
+      "https://docs.soliditylang.org/',",
+      "https://en.cppreference.com/w/c',",
+      "https://en.cppreference.com/w/cpp',",
+      "https://steveicarus.github.io/iverilog/',",
+      "https://www.nasm.us/doc/',",
+      "https://www.plcopen.org/iec-61131-3',"
+    ]
+  },
+  {
+    "path": "app/lib/data/curricula/professional_web.dart",
+    "bytes": 79234,
+    "sha256": "8c7651212116cc3b37cfcc54af68f988448a7f1fbd9e6b9ea51e1ddae1d5f16f",
+    "lines": 952,
+    "declared_urls": [
+      "https://angular.dev/overview',",
+      "https://developer.mozilla.org/fr/docs/Web/CSS',",
+      "https://developer.mozilla.org/fr/docs/Web/HTML',",
+      "https://docs.djangoproject.com/',",
+      "https://fr.vuejs.org/guide/introduction.html',",
+      "https://learn.microsoft.com/aspnet/core/',",
+      "https://nextjs.org/docs/app',",
+      "https://nodejs.org/docs/latest/api/',",
+      "https://react.dev/learn',",
+      "https://tailwindcss.com/docs',",
+      "https://www.php.net/manual/fr/',"
+    ]
+  },
+  {
+    "path": "app/lib/data/curricula/python.dart",
+    "bytes": 158358,
+    "sha256": "2120d35084a62bc7a3c53c1560408c10b651eed1195b1d9de6d4eec636f25530",
+    "lines": 2122,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/curricula/react_workshops.dart",
+    "bytes": 61340,
+    "sha256": "05604282bdf362b42f73aa1c312c642dd4f1fac64836f01fa7c5d6864fe2e805",
+    "lines": 1072,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/curricula/typescript.dart",
+    "bytes": 163709,
+    "sha256": "902bd824c7cb61afd5f8879039f70153fd40d253ed1dd23faf59a6cec7fc3d43",
+    "lines": 2167,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/curriculum.dart",
+    "bytes": 6003,
+    "sha256": "19f1f46708ffd2823bec717d3353eb364da903a95523cc6aac6257eda8225a01",
+    "lines": 177,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/discovery_lessons.dart",
+    "bytes": 46944,
+    "sha256": "570aef0785884251c19acf13dbb256c1200ea1f9a64f217ac15bc6488522e4de",
+    "lines": 990,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/domain_acceptance.dart",
+    "bytes": 22937,
+    "sha256": "f7e06a9effac897e7cf87b4a1d6b09afd689496affa11a540dea66cf97b4864c",
+    "lines": 60,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/foundation_courses.dart",
+    "bytes": 102704,
+    "sha256": "d1df4f86187642d0bddedb599133c8b1d10629cdb5189f2a72314b4dde3006e7",
+    "lines": 2309,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/language_practice.dart",
+    "bytes": 73961,
+    "sha256": "a00c91aee72b734a417c4139c0f71f0a994666407713d7b9aa41c9f4f65f242c",
+    "lines": 1208,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/learning_paths.dart",
+    "bytes": 6167,
+    "sha256": "7ef9cfe01da878d798c9af3d8d9eac6cd3eb22d61ad3d94fdea03989929b7e6d",
+    "lines": 219,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/data/professional_curriculum.dart",
+    "bytes": 11117,
+    "sha256": "26702e4d525a012cff0c6418577e9e33a540452749b09791d52679b323276393",
+    "lines": 279,
+    "declared_urls": [
+      "https://developer.mozilla.org/fr/docs/Web/JavaScript',",
+      "https://docs.python.org/3/',",
+      "https://www.typescriptlang.org/docs/',"
+    ]
+  },
+  {
+    "path": "app/lib/data/progress.dart",
+    "bytes": 10706,
+    "sha256": "8c291ef0d97d2e19f1bdeb20a33257a21a1bd22f49d1dd8938a8e65bdbfab75e",
+    "lines": 302,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/main.dart",
+    "bytes": 2736,
+    "sha256": "5b8191dcbe73a08e8d9afed62bae1e7e64fac05468f4064f2d2855f1f9439041",
+    "lines": 83,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/ui/backup_screen.dart",
+    "bytes": 4914,
+    "sha256": "743fa45e34734836d439c0f56f40ccff2c1f23b01a43e6d6e57059baff234dc0",
+    "lines": 142,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/ui/course_catalog.dart",
+    "bytes": 15844,
+    "sha256": "ffc5f63b2e7e0417caa217d19b2d352d545ee57f9c6fdf178eb385c2926ec365",
+    "lines": 424,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/ui/course_outline.dart",
+    "bytes": 9120,
+    "sha256": "5d28672cacf5b6ed091faceb4ec588574644e725a4e22785b53ef25eae273cb1",
+    "lines": 241,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/ui/home.dart",
+    "bytes": 46198,
+    "sha256": "a88bb74718c8dd112574c5aa0cf506ee26d14287cded616d29dfca5877eb487d",
+    "lines": 1290,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/ui/lesson_screen.dart",
+    "bytes": 48158,
+    "sha256": "b3752230a45d8caa5ce1214d2eacee7f7e2eefab997bc9d8a0d68219649fdfaf",
+    "lines": 1215,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/ui/professional_portfolio.dart",
+    "bytes": 10747,
+    "sha256": "49ae4d4ea372fb59f3ec57ceae4816d80278182feb967dcbda97b8134b2f1b6b",
+    "lines": 305,
+    "declared_urls": []
+  },
+  {
+    "path": "app/lib/ui/theme.dart",
+    "bytes": 3675,
+    "sha256": "9d8bde0c0234fe417894ed6d6a210f9f653b30ce373e46ced08f90afc8d9d95f",
+    "lines": 123,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/assessment_test.dart",
+    "bytes": 5023,
+    "sha256": "708535e333866d7f52ea952647750ca373c97d4b9ebb9ee7df0ea923559ec05b",
+    "lines": 141,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/backup_test.dart",
+    "bytes": 3317,
+    "sha256": "4f1d53b38df05bb688f108b58e73fb155f993262b92a8ccfa3854c48b180fd5f",
+    "lines": 92,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/backup_widget_test.dart",
+    "bytes": 1928,
+    "sha256": "562abf677e00a442cbd398532358eaad1981e3c1673424c70059d1754c49d5e2",
+    "lines": 38,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/browser_curriculum_test.dart",
+    "bytes": 2166,
+    "sha256": "a890ec6e74189f6e28189e0095bf347d215a13f190474ab17ded923087f8cf8d",
+    "lines": 59,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/browser_workshop_widget_test.dart",
+    "bytes": 2536,
+    "sha256": "0652bcd3c49ffd09223782f2e01e8f505f2c2f7fa188cdfd439745084eef7cf7",
+    "lines": 49,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/catalog_test.dart",
+    "bytes": 6849,
+    "sha256": "916c0b8f81955f3698b6f390100e13db26911951ab9755a8adc6c10e44ec9b81",
+    "lines": 220,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/code_challenge_widget_test.dart",
+    "bytes": 9954,
+    "sha256": "3fbed8795f47d3e33265a3a25193d459cef9502eb341ea53bf183a3c631c37fd",
+    "lines": 272,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/course_outline_test.dart",
+    "bytes": 3324,
+    "sha256": "097e986cde96a1900bca842595cd6f9c3bc576df3be0318eb1e1ad9502becb4d",
+    "lines": 94,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/curriculum_test.dart",
+    "bytes": 2406,
+    "sha256": "89f93cd70060c2fd51d74670fc6fc7c32cdfdb547e3b50475c3f7e33284b6ce5",
+    "lines": 70,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/discovery_widget_test.dart",
+    "bytes": 3154,
+    "sha256": "c4c1f3496d45c8ae626ddefe0e5c3d4d78d146dd7ff23c55d7c572e3ab52d5a1",
+    "lines": 72,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/expanded_languages_widget_test.dart",
+    "bytes": 2791,
+    "sha256": "aac98c1f5b2374eb21542d17368ab07b9e64dd2142181f521b1425d769e41d70",
+    "lines": 75,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/language_practice_test.dart",
+    "bytes": 3234,
+    "sha256": "bc775fcf0dd2f1f354b9baffdd62e52c7d6aa03b4a1592afcde1a1e1de308560",
+    "lines": 93,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/learning_helpers.dart",
+    "bytes": 1403,
+    "sha256": "63c74628a0c1732f8af7d479a55c5aa62855def844de4280874348727a9fb5ad",
+    "lines": 46,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/portfolio_widget_test.dart",
+    "bytes": 5194,
+    "sha256": "3cd4405ca0cbdfe689fee23f0dfa1934d099e64bbca390e61eb018f2d9815021",
+    "lines": 143,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/professional_activity_widget_test.dart",
+    "bytes": 4903,
+    "sha256": "7312e416d1181d73b2b10c75d38bbab512f981b4a8ecbb33e67813096aad478e",
+    "lines": 134,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/professional_curriculum_test.dart",
+    "bytes": 5016,
+    "sha256": "d8f789c55c15c669ad5d0cd4e77a4d3443fdb9b6552ba4ae3a3c59425fb0fa67",
+    "lines": 137,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/progress_test.dart",
+    "bytes": 6944,
+    "sha256": "9fba17a3b2195b5f33be763c03b628c3ba566917d99acc1ab681c2dd5b967404",
+    "lines": 197,
+    "declared_urls": []
+  },
+  {
+    "path": "app/test/widget_test.dart",
+    "bytes": 6475,
+    "sha256": "e0f0d7bda956f4945e85343dcf532ab8bc88ca70650a062963b663982614ad04",
+    "lines": 175,
+    "declared_urls": []
+  },
+  {
+    "path": "app/tool/export_curriculum.dart",
+    "bytes": 1793,
+    "sha256": "24f0f15403b2c6f4cf94e7020c715db6b6aa37c0b0dc9b40e1ed4ab78134e34b",
+    "lines": 51,
+    "declared_urls": []
+  },
+  {
+    "path": "app/tool/export_documentary_audit.dart",
+    "bytes": 4984,
+    "sha256": "59d008cc9b11d5d18ff2f66a1b56b9f18f2f0e5192f9a8b51c407ff3ab9603b5",
+    "lines": 142,
+    "declared_urls": []
+  },
+  {
+    "path": "app/tool/export_programs.dart",
+    "bytes": 5747,
+    "sha256": "18541b38ed20225bd206613989d2826d861f2f2a57edba75fee78ad6cb88a57d",
+    "lines": 146,
+    "declared_urls": []
+  },
+  {
+    "path": "app/tool/export_python_examples.dart",
+    "bytes": 856,
+    "sha256": "ebc055726d8bf253686b80a273dddf11449a95a6958fd1b800a5f98eeb57ded5",
+    "lines": 29,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/.gitignore",
+    "bytes": 267,
+    "sha256": "c9af75dbc2c8aa867476a09426c80b178c4aeed8b9393ae48503eedfa3273d71",
+    "lines": null,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/app/build.gradle.kts",
+    "bytes": 1605,
+    "sha256": "2878a2cc21d7ee5ec005bbe2e976b8898c31700fb54e89238d4e7368670e9045",
+    "lines": 46,
+    "declared_urls": [
+      "https://developer.android.com/studio/build/application-id.html",
+      "https://flutter.dev/to/review-gradle-config."
+    ]
+  },
+  {
+    "path": "app/android/app/proguard-rules.pro",
+    "bytes": 72,
+    "sha256": "874d21eee9cdaa0f5cbfb51183f4d7f435d8d1b92ad864159686e58609240a60",
+    "lines": null,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/app/src/debug/AndroidManifest.xml",
+    "bytes": 385,
+    "sha256": "b01a4541a8144c15bc617bab7eb267c99fa1476368fbbda5a12cdbf4e316a34c",
+    "lines": 7,
+    "declared_urls": [
+      "http://schemas.android.com/apk/res/android"
+    ]
+  },
+  {
+    "path": "app/android/app/src/main/AndroidManifest.xml",
+    "bytes": 2249,
+    "sha256": "526b5c5f6c8ed6916d16895a5cd389f00de20fb9d5329fdd9490f83b03c95abb",
+    "lines": 45,
+    "declared_urls": [
+      "http://schemas.android.com/apk/res/android",
+      "https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.",
+      "https://developer.android.com/training/package-visibility"
+    ]
+  },
+  {
+    "path": "app/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java",
+    "bytes": 516,
+    "sha256": "462f4a19778f3fe486674c6ab64b62f555095bddb6dfb6690a1d63ad92ef0f54",
+    "lines": 19,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/app/src/main/kotlin/dev/coderebuild/code_libre/MainActivity.kt",
+    "bytes": 7072,
+    "sha256": "cff4a853c7046f517a31529bc97ad48756637f74fdea73cc61c0c75b5c979ae0",
+    "lines": 148,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/app/src/main/res/drawable/ic_code_libre.xml",
+    "bytes": 611,
+    "sha256": "4ded0f661d854a50fe843e9862b1ea7681ce7beb036e10c29c6b2b33cf4fcac9",
+    "lines": 8,
+    "declared_urls": [
+      "http://schemas.android.com/apk/res/android"
+    ]
+  },
+  {
+    "path": "app/android/app/src/main/res/drawable/launch_background.xml",
+    "bytes": 446,
+    "sha256": "2df60e2cfbee873ce2858088cf003e6b93498f2f568476da437610467ea1a9d7",
+    "lines": 12,
+    "declared_urls": [
+      "http://schemas.android.com/apk/res/android"
+    ]
+  },
+  {
+    "path": "app/android/app/src/main/res/drawable-v21/launch_background.xml",
+    "bytes": 450,
+    "sha256": "dca312ec77de83e43ef70a825c299b51451247286c29167d62f19165750b8793",
+    "lines": 12,
+    "declared_urls": [
+      "http://schemas.android.com/apk/res/android"
+    ]
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+    "bytes": 544,
+    "sha256": "6a7c8f0d703e3682108f9662f813302236240d3f8f638bb391e32bfb96055fef",
+    "lines": null,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+    "bytes": 442,
+    "sha256": "c7c0c0189145e4e32a401c61c9bdc615754b0264e7afae24e834bb81049eaf81",
+    "lines": null,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+    "bytes": 721,
+    "sha256": "e14aa40904929bf313fded22cf7e7ffcbf1d1aac4263b5ef1be8bfce650397aa",
+    "lines": null,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+    "bytes": 1031,
+    "sha256": "4d470bf22d5c17d84edc5f82516d1ba8a1c09559cd761cefb792f86d9f52b540",
+    "lines": null,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "bytes": 1443,
+    "sha256": "3c34e1f298d0c9ea3455d46db6b7759c8211a49e9ec6e44b635fc5c87dfb4180",
+    "lines": null,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/app/src/main/res/values/styles.xml",
+    "bytes": 1014,
+    "sha256": "cca15a99b59380a548bf6a890f7ca5380ee509b1f9bbb2f5f9ec3589fa25c2f7",
+    "lines": 18,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/app/src/main/res/values-night/styles.xml",
+    "bytes": 1013,
+    "sha256": "ea763597dc1a84c8034251caee98d7753e0fbf57340ffc94677427de4b537516",
+    "lines": 18,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/app/src/profile/AndroidManifest.xml",
+    "bytes": 385,
+    "sha256": "b01a4541a8144c15bc617bab7eb267c99fa1476368fbbda5a12cdbf4e316a34c",
+    "lines": 7,
+    "declared_urls": [
+      "http://schemas.android.com/apk/res/android"
+    ]
+  },
+  {
+    "path": "app/android/build.gradle.kts",
+    "bytes": 561,
+    "sha256": "218f400e3fff31c9c986a2535dfb974560e1b4d33cc27b7c1fee96a2b7e44454",
+    "lines": 24,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/code_libre_android.iml",
+    "bytes": 1630,
+    "sha256": "c8e0091edeca4e766e9dcf948e59c86a0427381fb5e31768ae396eedde5f1dfc",
+    "lines": null,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/gradle/wrapper/gradle-wrapper.properties",
+    "bytes": 206,
+    "sha256": "ba378688d376198e6b0309b9f6d0c8fda5673b41e38866b528d8966ef3365a96",
+    "lines": 5,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/gradle.properties",
+    "bytes": 140,
+    "sha256": "1888df8f168eb770ca0f540b7bf84091e6b31b0d5ac55e4de518590b8f7ed8e5",
+    "lines": 2,
+    "declared_urls": []
+  },
+  {
+    "path": "app/android/settings.gradle.kts",
+    "bytes": 798,
+    "sha256": "4d438e37bd80ccc48ded4892c9026994cabe8cfb9c20d2947a609248495c869b",
+    "lines": 26,
+    "declared_urls": []
+  },
+  {
+    "path": "tools/build_android.ps1",
+    "bytes": 5546,
+    "sha256": "b594635ef8bb67168cde200d48152f14ee1788f6a044f5e9249bf63716524860",
+    "lines": 87,
+    "declared_urls": []
+  },
+  {
+    "path": "tools/check_javascript_examples.mjs",
+    "bytes": 1351,
+    "sha256": "be152238a91d642799f2fe944d5cd5694e9e8b37309625045ff6bd86bf435d7c",
+    "lines": 28,
+    "declared_urls": []
+  },
+  {
+    "path": "tools/check_python_examples.py",
+    "bytes": 1879,
+    "sha256": "76d776c869e6daf19d5d8d29e6d2e0df5c6b402b5a6b6ac256f47dc3532706c1",
+    "lines": 49,
+    "declared_urls": []
+  },
+  {
+    "path": "tools/check_typescript_examples.mjs",
+    "bytes": 3573,
+    "sha256": "84bdafcbd19fab452f024eaafadc23613900fe20e38bc763051a553fd4d7573b",
+    "lines": 68,
+    "declared_urls": []
+  },
+  {
+    "path": "tools/coddy_device.py",
+    "bytes": 7654,
+    "sha256": "11a3d936d9eafacfbfb56d77f83e168687f9f86399de2b3245680e257818505e",
+    "lines": 178,
+    "declared_urls": []
+  },
+  {
+    "path": "tools/documentary/audit_project.py",
+    "bytes": 12303,
+    "sha256": "f64984b6be0ec2d080078069a2bb86675b0259fabf43e46d785ecfdd53199e0f",
+    "lines": 209,
+    "declared_urls": []
+  },
+  {
+    "path": "tools/documentary/probe_sources.py",
+    "bytes": 7835,
+    "sha256": "bdef38bea77ebe8ce824afed242405443afe21618386ee9acbf0ac07181ee6e7",
+    "lines": 146,
+    "declared_urls": []
+  },
+  {
+    "path": "tools/documentary/test_documentary.py",
+    "bytes": 6073,
+    "sha256": "e16ba523eff7c1642f43a27d91b9c29884b890497e05cebea393515a4ad6b567",
+    "lines": 119,
+    "declared_urls": [
+      "http://docs.test/',",
+      "https://docs.test.evil.test/'",
+      "https://docs.test/'",
+      "https://docs.test/',",
+      "https://docs.test:444/',",
+      "https://user@docs.test/',"
+    ]
+  },
+  {
+    "path": "tools/documentary/verify_audit.py",
+    "bytes": 4964,
+    "sha256": "245e7b9ff75223ca1c9287b88b2d86981313d141d32d8024fcf65950d4ec5cc1",
+    "lines": 96,
+    "declared_urls": []
+  },
+  {
+    "path": "tools/prototype_device.py",
+    "bytes": 3235,
+    "sha256": "9c7180a504c753ba3be6dac20dd91439b7083c31a1e1b8a2cb57a8d4dfe09a01",
+    "lines": 69,
+    "declared_urls": []
+  },
+  {
+    "path": "tools/verify_delivery.ps1",
+    "bytes": 1239,
+    "sha256": "711f6e32e92b71a2e64ab33d4e16b8e1a89ad94b3bd4854424a546abe33519de",
+    "lines": 32,
+    "declared_urls": []
+  },
+  {
+    "path": "tools/web_validation/check_browser_examples.mjs",
+    "bytes": 6614,
+    "sha256": "3ed673144ca55d0f9158389802bc3f3f50051575ffbf7fddbbdb6a22ec8a2e78",
+    "lines": 123,
+    "declared_urls": []
+  },
+  {
+    "path": "tools/web_validation/package-lock.json",
+    "bytes": 16447,
+    "sha256": "5a59a9d06cbc129f440be7f2764b0de9ea69e8276ef242511e4aca1670b4d005",
+    "lines": 537,
+    "declared_urls": [
+      "https://registry.npmjs.org/@esbuild/aix-ppc64/-/aix-ppc64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/android-arm/-/android-arm-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/android-arm64/-/android-arm64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/android-x64/-/android-x64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/darwin-x64/-/darwin-x64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/freebsd-arm64/-/freebsd-arm64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/freebsd-x64/-/freebsd-x64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/linux-arm/-/linux-arm-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/linux-arm64/-/linux-arm64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/linux-ia32/-/linux-ia32-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/linux-loong64/-/linux-loong64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/linux-mips64el/-/linux-mips64el-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/linux-ppc64/-/linux-ppc64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/linux-riscv64/-/linux-riscv64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/linux-s390x/-/linux-s390x-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/netbsd-arm64/-/netbsd-arm64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/netbsd-x64/-/netbsd-x64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/openbsd-arm64/-/openbsd-arm64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/openbsd-x64/-/openbsd-x64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/openharmony-arm64/-/openharmony-arm64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/sunos-x64/-/sunos-x64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/win32-arm64/-/win32-arm64-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/win32-ia32/-/win32-ia32-0.25.12.tgz",
+      "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.25.12.tgz",
+      "https://registry.npmjs.org/esbuild/-/esbuild-0.25.12.tgz",
+      "https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz",
+      "https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz",
+      "https://registry.npmjs.org/playwright-core/-/playwright-core-1.56.1.tgz",
+      "https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz",
+      "https://registry.npmjs.org/react/-/react-18.3.1.tgz",
+      "https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz"
+    ]
+  },
+  {
+    "path": "tools/web_validation/package.json",
+    "bytes": 314,
+    "sha256": "f879a94274cf419f4f83f4975b67193c1e141e824cbd35ff7b4828a51ebd7580",
+    "lines": 12,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/CATALOGUE-OBSERVE.md",
+    "bytes": 3001,
+    "sha256": "5dd0560e1a51d8a1433ed915e0b83026d924e223a3a33cf6df67948507c8291f",
+    "lines": 40,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/COURS-A-DECOUVRIR.md",
+    "bytes": 4618,
+    "sha256": "b864780b481781f1fdf5a70258549ed991f4db3dbfaf33b4b9602f8dac65ecdf",
+    "lines": 50,
+    "declared_urls": [
+      "https://docs.djangoproject.com/en/6.0/topics/forms/",
+      "https://docs.flutter.dev/learn/pathway"
+    ]
+  },
+  {
+    "path": "docs/COVERAGE.md",
+    "bytes": 10122,
+    "sha256": "bcbc9d48db638d22a5938b715af6a32d14e0a0a278a2c3f4a44f821e216a2716",
+    "lines": 83,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/documentary/ARCHITECTURE.md",
+    "bytes": 21769,
+    "sha256": "10cd070743624b07f16d04ccf0d59309cd461aec5e202de292d54503cd27108a",
+    "lines": 165,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/documentary/AUDIT-2026-12-05.md",
+    "bytes": 16822,
+    "sha256": "3ac9defef8793ca830779ee4e4cdfb80fb43c05be935580075b16f91322878df",
+    "lines": 138,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/documentary/CONTRATS.md",
+    "bytes": 14877,
+    "sha256": "eec8362724c57f0ec793e3e2f2cb3c7cb9e26869bb14235fa0b9168543dc499d",
+    "lines": 131,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/documentary/README.md",
+    "bytes": 5320,
+    "sha256": "f3b73cff51150052637d1c354e03a4fb6568a18a64a09838ca5701c74728aafc",
+    "lines": 42,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/documentary/source-seeds.json",
+    "bytes": 5311,
+    "sha256": "ccd6289cbf64871f74dbda2e9b10ef5db02a069cff54f1ce302f3f8bde66b4b3",
+    "lines": 49,
+    "declared_urls": [
+      "https://api.github.com/repos/EbookFoundation/free-programming-books",
+      "https://api.github.com/repos/Hack-with-Github/Awesome-Hacking",
+      "https://api.github.com/repos/The-Art-of-Hacking/h4cker",
+      "https://api.github.com/repos/codecrafters-io/build-your-own-x",
+      "https://api.github.com/repos/cs50/python",
+      "https://api.github.com/repos/freeCodeCamp/freeCodeCamp",
+      "https://api.github.com/repos/kamranahmedse/developer-roadmap",
+      "https://api.github.com/repos/mdn/content",
+      "https://api.github.com/repos/ossu/computer-science",
+      "https://api.github.com/repos/practical-tutorials/project-based-learning",
+      "https://api.github.com/repos/swisskyrepo/PayloadsAllTheThings",
+      "https://api.github.com/repos/trimstray/the-book-of-secret-knowledge",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+      "https://cs50.harvard.edu/python/",
+      "https://cs50.harvard.edu/python/license/",
+      "https://cs50.harvard.edu/python/psets/0/",
+      "https://cs50.harvard.edu/python/weeks/0/",
+      "https://cs50.harvard.edu/x/",
+      "https://csed.acm.org/",
+      "https://csrc.nist.gov/Projects/ssdf",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website",
+      "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "https://docs.python.org/3/license.html",
+      "https://docs.python.org/3/tutorial/",
+      "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+      "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/assignments/",
+      "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/syllabus/",
+      "https://ocw.mit.edu/pages/privacy-and-terms-of-use/",
+      "https://web.stanford.edu/class/cs106a/",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "https://www.coursera.org/",
+      "https://www.cs.cmu.edu/~15122/",
+      "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/",
+      "https://www.dublincore.org/specifications/lrmi/",
+      "https://www.edx.org/",
+      "https://www.khanacademy.org/",
+      "https://www.open.edu/openlearn/",
+      "https://www.pierre-giraud.com/",
+      "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "https://www.rfc-editor.org/rfc/rfc9309.html",
+      "https://www.unesco.org/",
+      "https://www.w3.org/TR/prov-dm/",
+      "https://www.wiktionary.org/"
+    ]
+  },
+  {
+    "path": "docs/documentary/SOURCES-CONSULTEES.md",
+    "bytes": 7187,
+    "sha256": "8db3a2de9132472c5ea6b115e0164741cb537aa71b2564f1bd305f5b4d14f78e",
+    "lines": 37,
+    "declared_urls": [
+      "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+      "https://cs50.harvard.edu/python/",
+      "https://cs50.harvard.edu/python/license/",
+      "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/syllabus/",
+      "https://www.w3.org/TR/prov-dm/"
+    ]
+  },
+  {
+    "path": "docs/documentary/VERIFICATION.md",
+    "bytes": 8033,
+    "sha256": "b1d8231bdb4bca987b882b468a1989a0e6154827bdbc70977b030e8bd045dca2",
+    "lines": 78,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/EXIGENCE-PEDAGOGIQUE.md",
+    "bytes": 7632,
+    "sha256": "8c58e2dd3cf7b0cb74e2128605e8f39546f5bbc740c38de7b17e54bd1691652e",
+    "lines": 76,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/FEATURES.md",
+    "bytes": 6871,
+    "sha256": "cb741751ad25dc99614bcd147c8d9e3a830b6d554e0add23d2e46eae660c487f",
+    "lines": 62,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/LIVRAISON-0.4.md",
+    "bytes": 2189,
+    "sha256": "5979ea508953d2275abf8b5ba2bd0b80d8068eb26db3f96ffee94b8352e08c0a",
+    "lines": 28,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/LIVRAISON-0.6.md",
+    "bytes": 5575,
+    "sha256": "931222c2bff578ca6a0f404407decb4cf01a84830cad6b7014ddf60d701cb549",
+    "lines": 59,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/OBSERVATIONS.md",
+    "bytes": 1823,
+    "sha256": "359772ab234a62461a32c861b4c57cfa9cb7f55792a3cdc33e848390998aa6e5",
+    "lines": 36,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/PARCOURS-PRATIQUE.md",
+    "bytes": 5873,
+    "sha256": "fe7893a2b8376d2a1628bb2f9bb7ff241c47c310b220e3d069facc71428d83ac",
+    "lines": 54,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/PLAN.md",
+    "bytes": 4191,
+    "sha256": "dd75cbd95207bf3be3215e235c3cccf9dd2bc2653b851bf7cbe837c526ea866b",
+    "lines": 54,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/PROGRAMMES.md",
+    "bytes": 66927,
+    "sha256": "e46b15e9e515a572e2ab7f72e5cbebc0caff87b01badd61435bd5c0dedf06648",
+    "lines": 1616,
+    "declared_urls": [
+      "https://angular.dev/overview",
+      "https://cran.r-project.org/manuals.html",
+      "https://create.roblox.com/docs",
+      "https://dart.dev/language",
+      "https://dev.java/learn/",
+      "https://developer.apple.com/documentation/swiftui",
+      "https://developer.mozilla.org/fr/docs/Web/CSS",
+      "https://developer.mozilla.org/fr/docs/Web/HTML",
+      "https://developer.mozilla.org/fr/docs/Web/JavaScript",
+      "https://doc.rust-lang.org/book/",
+      "https://docs.arduino.cc/learn/",
+      "https://docs.djangoproject.com/",
+      "https://docs.docker.com/",
+      "https://docs.flutter.dev/",
+      "https://docs.godotengine.org/fr/stable/",
+      "https://docs.godotengine.org/fr/stable/tutorials/scripting/gdscript/",
+      "https://docs.python.org/3/",
+      "https://docs.soliditylang.org/",
+      "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/",
+      "https://docs.unity3d.com/Manual/",
+      "https://en.cppreference.com/w/c",
+      "https://en.cppreference.com/w/cpp",
+      "https://fr.vuejs.org/guide/introduction.html",
+      "https://git-scm.com/docs",
+      "https://gnucobol.sourceforge.io/doc/gnucobol.html",
+      "https://go.dev/doc/",
+      "https://kotlinlang.org/docs/home.html",
+      "https://kubernetes.io/docs/home/",
+      "https://learn.microsoft.com/aspnet/core/",
+      "https://learn.microsoft.com/dotnet/csharp/",
+      "https://learn.microsoft.com/power-bi/",
+      "https://learn.microsoft.com/powershell/",
+      "https://luau.org/",
+      "https://nextjs.org/docs/app",
+      "https://nodejs.org/docs/latest/api/",
+      "https://openstax.org/details/books/chemistry-2e",
+      "https://openstax.org/subjects/science",
+      "https://owasp.org/www-project-top-ten/",
+      "https://platform.openai.com/docs/guides/prompt-engineering",
+      "https://platform.openai.com/docs/overview",
+      "https://react.dev/learn",
+      "https://scikit-learn.org/stable/user_guide.html",
+      "https://spark.apache.org/docs/latest/api/python/",
+      "https://steveicarus.github.io/iverilog/",
+      "https://support.microsoft.com/excel",
+      "https://tailwindcss.com/docs",
+      "https://www.gnu.org/software/bash/manual/",
+      "https://www.lua.org/manual/5.4/",
+      "https://www.nasm.us/doc/",
+      "https://www.php.net/manual/fr/",
+      "https://www.plcopen.org/iec-61131-3",
+      "https://www.postgresql.org/docs/",
+      "https://www.pygame.org/docs/",
+      "https://www.ruby-lang.org/fr/documentation/",
+      "https://www.sqlite.org/docs.html",
+      "https://www.typescriptlang.org/docs/"
+    ]
+  },
+  {
+    "path": "docs/SESSION-2026-12-04.md",
+    "bytes": 2428,
+    "sha256": "aa216f675fd93b1d6ff9dccb88f2cf6d99c3c61232f4e19b28a714b9f9e8061e",
+    "lines": 38,
+    "declared_urls": []
+  },
+  {
+    "path": "docs/SESSION-2026-12-05.md",
+    "bytes": 4017,
+    "sha256": "66dbb9e6907e3fade115939afdb34ecd4266396d1f68ebdd6cbf2f0f627010ed",
+    "lines": 36,
+    "declared_urls": []
+  },
+  {
+    "path": "README.md",
+    "bytes": 6853,
+    "sha256": "c796f4debcdacd1d1cec3848893e0e81baedfbf2ec5446e498aa44c5afecff50",
+    "lines": 73,
+    "declared_urls": []
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 389,
+    "sha256": "860ba55e97827127dbb8c8df7a765e5199cca896be273eebef38337bdb6db45b",
+    "lines": null,
+    "declared_urls": []
+  },
+  {
+    "path": "app/pubspec.yaml",
+    "bytes": 3962,
+    "sha256": "a0e9ffda4514cfb53b3181e1f0707fabca23b0709b57a964bf5e68c73bfe700f",
+    "lines": 89,
+    "declared_urls": [
+      "https://dart.dev/tools/pub/pubspec",
+      "https://developer.android.com/studio/publish/versioning",
+      "https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html",
+      "https://flutter.dev/to/asset-from-package",
+      "https://flutter.dev/to/font-from-package",
+      "https://flutter.dev/to/resolution-aware-images"
+    ]
+  },
+  {
+    "path": "app/pubspec.lock",
+    "bytes": 6281,
+    "sha256": "f78b4cfc38509b941e64f1e95414b4b63cabb6b28ae7bf0a2370adf9b0e43496",
+    "lines": 221,
+    "declared_urls": [
+      "https://dart.dev/tools/pub/glossary#lockfile",
+      "https://pub.dev"
+    ]
+  },
+  {
+    "path": "app/analysis_options.yaml",
+    "bytes": 1448,
+    "sha256": "b63207cf529949ec4727b68c23dbb38ce255b6f6f4ae1effcb5c1dcf2852d238",
+    "lines": 28,
+    "declared_urls": [
+      "https://dart.dev/guides/language/analysis-options",
+      "https://dart.dev/lints.",
+      "https://dart.dev/tools#ides-and-editors"
+    ]
+  },
+  {
+    "path": "app/README.md",
+    "bytes": 3728,
+    "sha256": "28bbbcaaf6144ddb48f3bd8b7be5b9b985a0077395a878617ae2ab68f48fa17e",
+    "lines": 50,
+    "declared_urls": []
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "policy": "Raccordement des quatre compléments du lot remaining. Le corpus tailwind-flowbite recoupe la sélection Flowbite déjà publiée ; il reste hors de cette intégration pour ne pas dupliquer ses pages. Les sources d'acquisition complètes restent dans remaining_sources.json.",
+  "sources": [
+    {
+      "id": "excel-open-guide",
+      "documentId": "excel-open-guide",
+      "title": "Excel : bases, formules, modèles et VBA — sélection Wikibooks",
+      "url": "https://en.wikibooks.org/wiki/Microsoft_Office/Excel_Terminology",
+      "courseIds": ["excel"]
+    },
+    {
+      "id": "unity-tutorial-open",
+      "documentId": "unity-tutorial-open",
+      "title": "Unity : transformations et shaders classiques — sélection Wikibooks",
+      "url": "https://en.wikibooks.org/wiki/Unity/Transforms_and_hierarchies",
+      "courseIds": ["unity"]
+    },
+    {
+      "id": "pygame-tutorial-open",
+      "documentId": "pygame-tutorial-open",
+      "title": "ThePythonGameBook : tutoriels Pygame 001–023 — Horst Jens",
+      "url": "https://github.com/horstjens/ThePythonGameBook",
+      "courseIds": ["pygame"]
+    },
+    {
+      "id": "unity-official-original-ncnd",
+      "documentId": "unity-official-original-ncnd",
+      "title": "Unity 6.6 : pages originales du manuel — CC BY-NC-ND 4.0",
+      "url": "https://docs.unity.com/en-us/engine/6000.6/manual",
+      "courseIds": ["unity"]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "release": "0.10",
+  "consultedOn": "2026-12-06",
+  "language": "fr",
+  "scope": "Compléments ciblés pour pygame, unity, excel et tailwindcss; contrôle supplémentaire de la portée documentaire Solidity et Icarus. Recherche et preuves seulement, sans import ni changement du registre ou des assets.",
+  "inputs": [
+    "docs/RECHERCHE-RESSOURCES-0.10.md",
+    "docs/manuals/research-0.10.json",
+    "docs/IMPORT-OUTILS-0.10.md",
+    "docs/IMPORT-LANGAGES-0.10.md"
+  ],
+  "method": {
+    "transport": "tools.documentary.network.fetch, require_proxy=True, HTTPS, destinations publiques autorisées explicitement, vérification TLS maintenue; aucune valeur de proxy ou d'authentification publiée.",
+    "evidenceDirectory": "evidence/parallel-0.10/research-complements/",
+    "receipts": "evidence/parallel-0.10/research-complements/consultations.json",
+    "verification": "evidence/parallel-0.10/research-complements/verification.json",
+    "receiptDefinition": "Un reçu par URL demandée: URL finale si disponible, date UTC, statut HTTP, taille, SHA-256, type de contenu et corps reçu. Les trois erreurs de transport n'ont pas de corps ni d'empreinte. Deux corps de refus de l'API GitHub sont omis car ils peuvent contenir une adresse réseau; leur empreinte avant omission reste consignée.",
+    "limits": [
+      "Le moteur de recherche intégré a répondu HTTP 402. Les recherches de découverte Bing ont été consultées, mais leurs résultats ne fondent aucune décision de licence.",
+      "L'API GitHub anonyme a répondu HTTP 403. Les pages publiques d'historique GitHub et les fichiers bruts ont fourni les commits sans contournement de la limitation de l'API.",
+      "Les droits sont établis au niveau des textes retenus, avec les exceptions et les obligations de chaque source. Une licence de bibliothèque ou de moteur n'est pas appliquée automatiquement à sa prose.",
+      "Les corps originaux et les textes de licence sont des preuves d'acquisition. Aucun contenu n'est publié dans app/assets/manuals par cette mission.",
+      "Ni les exemples de code, ni les logiciels, ni les classeurs d'exercice n'ont été exécutés. La compatibilité avec les versions récentes doit être validée pendant l'import pédagogique."
+    ]
+  },
+  "courses": [
+    {
+      "courseId": "pygame",
+      "decision": "usable_partial_with_invariant_sections",
+      "recommendation": "Choisir le chapitre 17 PyGame de Learning with Python 3 (RLE) comme tutoriel historique explicitement licencié. Redistribuer avec les sections invariantes et la licence; ne pas le présenter comme la référence Pygame 2.6.1.",
+      "sources": [
+        {
+          "id": "openbook-thinkcs-pygame",
+          "title": "How to Think Like a Computer Scientist: Learning with Python 3 (RLE), chapter 17 PyGame",
+          "authority": "Peter Wentworth, Jeffrey Elkner, Allen B. Downey, Chris Meyers; Open Book Project",
+          "url": "https://openbookproject.net/thinkcs/python/english3e/pygame.html",
+          "pin": {
+            "kind": "received_source_snapshot",
+            "commit": null,
+            "edition": "Copyright 2012; source Last-Modified 2012-10-06; PyGame 1.9.1 explicitement annoncé",
+            "sha256": "9cc8053ba07622091ec49bedbfc5e2ade16010a4ed23b795fb042c90927b69aa"
+          },
+          "textRights": {
+            "status": "confirmed_primary_file_notice",
+            "license": "GFDL-1.3-or-later, avec sections invariantes",
+            "grant": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation; with Invariant Sections being Foreword, Preface, and Contributor List, no Front-Cover Texts, and no Back-Cover Texts.",
+            "basis": "Cette notice se trouve dans les sept premières lignes du fichier source pygame.txt lui-même et dans la page Copyright Notice.",
+            "invariantSections": ["Foreword", "Preface", "Contributor List"],
+            "obligations": "Conserver copyrights, notice, licence GFDL intégrale et sections invariantes sans modification; préserver les attributions, signaler les adaptations et conserver une copie transparente RST. Vérifier les obligations GFDL de version modifiée et d'extrait; ne pas rebaptiser ce régime CC BY ni GFDL sans invariants.",
+            "licenseTextUrl": "https://openbookproject.net/thinkcs/python/english3e/_sources/fdl-1.3.txt",
+            "licenseTextSha256": "d27eccffc15cbd15e9c567e0b830403e87aa306be632a7a237942c19ba12a7ac"
+          },
+          "coverage": "Texte substantiel de 50 680 octets RST: boucle de jeu, surfaces, événements, mouvement, animation, cadence, sprites et son; exemples expliqués et exercices.",
+          "limits": [
+            "PyGame 1.9.1 et chemins Python 3.1 de l'époque; compatibilité Pygame 2 non exécutée ni garantie.",
+            "Un chapitre spécialisé; ne couvre pas toute l'API et ne remplace pas les RST officiels dont les droits documentaires restent à clarifier.",
+            "Illustrations, sons et images référencés ne sont pas acquis ici; contrôler leurs attributions séparément."
+          ],
+          "acquisition": {
+            "format": "reStructuredText/Sphinx, ou HTML statique",
+            "route": "https://openbookproject.net/thinkcs/python/english3e/_sources/pygame.txt",
+            "requiredCompanions": [
+              "https://openbookproject.net/thinkcs/python/english3e/_sources/copyright.txt",
+              "https://openbookproject.net/thinkcs/python/english3e/_sources/foreword.txt",
+              "https://openbookproject.net/thinkcs/python/english3e/_sources/preface.txt",
+              "https://openbookproject.net/thinkcs/python/english3e/_sources/preface3-rle.txt",
+              "https://openbookproject.net/thinkcs/python/english3e/_sources/contrib.txt",
+              "https://openbookproject.net/thinkcs/python/english3e/_sources/fdl-1.3.txt"
+            ],
+            "instructions": "Les six compagnons ont répondu 200 et sont conservés. Inclure aussi Preface-3 pour garder le contexte de cette édition. Résoudre les directives RST en conservant l'indentation du code; ne pas exécuter de directive ni supprimer les sections invariantes."
+          },
+          "checks": [
+            {"url": "https://openbookproject.net/thinkcs/python/english3e/_sources/pygame.txt", "httpStatus": 200, "accessedAt": "2026-12-06T22:08:25.344506+00:00", "bytes": 50680, "sha256": "9cc8053ba07622091ec49bedbfc5e2ade16010a4ed23b795fb042c90927b69aa"},
+            {"url": "https://openbookproject.net/thinkcs/python/english3e/_sources/copyright.txt", "httpStatus": 200, "accessedAt": "2026-12-06T22:12:58.438590+00:00", "bytes": 550, "sha256": "c38e31f1b81352af19c6d8cf20f5b11c0b80f519ff270f763351cfdb341ef2fe"},
+            {"url": "https://openbookproject.net/thinkcs/python/english3e/_sources/fdl-1.3.txt", "httpStatus": 200, "accessedAt": "2026-12-06T22:12:58.494881+00:00", "bytes": 23294, "sha256": "d27eccffc15cbd15e9c567e0b830403e87aa306be632a7a237942c19ba12a7ac"}
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "unity",
+      "decision": "usable_partial_historical_with_review",
+      "recommendation": "Deux petites voies de réutilisation existent: explications historiques Stack Overflow Documentation via RIP Tutorial, et deux pages Wikibooks révisionnées. Aucune n'est un manuel Unity 6 complet ni un tutoriel de projet validé.",
+      "sources": [
+        {
+          "id": "unity-stackoverflow-rip",
+          "title": "Unity3D — Stack Overflow Documentation, republication RIP Tutorial",
+          "authority": "Contributeurs Stack Overflow Documentation identifiés par RIP Tutorial; éditeur de la copie: RIP Tutorial",
+          "url": "https://riptutorial.com/unity3d",
+          "pin": {"kind": "received_html_snapshot", "commit": null, "edition": "Corpus historique, tableau des versions jusqu'à Unity 2017.1.0; pas de version Unity 6 revendiquée"},
+          "textRights": {
+            "status": "explicit_text_license_on_republication",
+            "license": "CC-BY-SA-3.0",
+            "grant": "This modified text is an extract of the original Stack Overflow Documentation created by following contributors and released under CC BY-SA 3.0",
+            "basis": "Le pied de page nomme expressément le texte modifié et sa provenance. La page officielle Stack Overflow /help/licensing confirme BY-SA 3.0 pour les contributions entre le 8 avril 2011 et le 2 mai 2018. La provenance des exemplaires retenus reste celle de la republication, sans prétendre avoir récupéré le dump primaire.",
+            "obligations": "Attribuer les contributeurs de chaque exemple et Stack Overflow Documentation, nommer la republication et ses modifications, conserver liens de source et licence BY-SA 3.0, signaler les corrections et placer les adaptations sous le régime compatible exigé. Ne pas inclure publicités, listes promotionnelles et contenu ChatGPT du site.",
+            "licenseTextUrl": "https://creativecommons.org/licenses/by-sa/3.0/legalcode.txt",
+            "licenseTextSha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+            "attributionPages": [
+              "https://riptutorial.com/contributor?exampleId=7158",
+              "https://riptutorial.com/contributor?exampleId=7478",
+              "https://riptutorial.com/contributor?exampleId=9565"
+            ]
+          },
+          "coverage": "Exemples réellement lus: transform.Translate/Rotate/LookAt et précaution Rigidbody; parentage, recherche d'enfants et ordre des frères; explication des messages Awake/Start/Update. La page principale donne des informations historiques d'installation.",
+          "limits": [
+            "Les pages /topic/ sont souvent des sommaires. Les vrais textes sont sous /example/; les liens seuls ne doivent pas devenir des chapitres fictifs.",
+            "Corrections nécessaires avant enseignement actuel: l'exemple 7158 écrit vector3 au lieu de Vector3 et son commentaire de RotateAround présente à tort une rotation autour de l'origine comme rotation sur place; 7478 emploie transform.FindChild, API historique.",
+            "Les seuils de licences Unity et les instructions d'installation de la page principale datent du corpus; ne pas les reprendre comme conditions actuelles.",
+            "PDF proposé mais refus HTTP 406; acquisition HTML seulement. Aucun commit immuable de ce miroir n'est confirmé."
+          ],
+          "acquisition": {
+            "format": "HTML, extraction des blocs explicatifs et pre/code des pages example",
+            "selection": [
+              "https://riptutorial.com/unity3d/example/7158/overview",
+              "https://riptutorial.com/unity3d/example/7478/parenting-and-children",
+              "https://riptutorial.com/unity3d/example/9565/no-overridden-methods"
+            ],
+            "instructions": "Conserver les attributions par exampleId. Réviser les exemples sous la licence BY-SA et versionner ces corrections; étiqueter la sélection comme complément historique. Ne pas importer tout le menu de sujets comme contenu acquis."
+          },
+          "checks": [
+            {"url": "https://riptutorial.com/unity3d/example/7158/overview", "httpStatus": 200, "accessedAt": "2026-12-06T22:11:42.612832+00:00", "bytes": 40508, "sha256": "e6cf11d932fd07f1d4276e4943d1ae0fa3548b4282ebfe8f61ac09b06f50f54f"},
+            {"url": "https://riptutorial.com/unity3d/example/7478/parenting-and-children", "httpStatus": 200, "accessedAt": "2026-12-06T22:11:42.358504+00:00", "bytes": 42095, "sha256": "f8bb392578d3904ece21c5e2cddf6fe34d0b6172e633f0888aba6b8778934353"},
+            {"url": "https://riptutorial.com/unity3d/example/9565/no-overridden-methods", "httpStatus": 200, "accessedAt": "2026-12-06T22:11:41.926795+00:00", "bytes": 40340, "sha256": "bfd1de826230cb1b83e9b5bb9cab8efd3c2d9c298a2e5b0569db07cefeb5a969"},
+            {"url": "https://stackoverflow.com/help/licensing", "httpStatus": 200, "accessedAt": "2026-12-06T22:11:44.033849+00:00", "bytes": 88577, "sha256": "c687e03bebebdecc964a915a722b8977adb3f69d7bbc400c98d74421422c3a69"}
+          ]
+        },
+        {
+          "id": "unity-wikibooks-two-pages",
+          "title": "Unity — Transforms and hierarchies; Sprites and Sprite Sheets",
+          "authority": "Contributeurs Wikibooks, historique de chaque page",
+          "url": "https://en.wikibooks.org/wiki/Unity",
+          "pin": {"kind": "page_revisions", "commit": null, "transformsOldid": 4473266, "spritesOldid": 4473167, "revisionDates": ["2025-02-06", "2025-02-05"]},
+          "textRights": {
+            "status": "confirmed_primary_page_notice",
+            "license": "CC-BY-SA-4.0",
+            "grant": "Text is available under the Creative Commons Attribution-ShareAlike License; additional terms may apply.",
+            "basis": "Le lien rel=license et le pied de page renvoient à BY-SA 4.0 pour le texte des deux révisions effectivement reçues.",
+            "obligations": "Attribuer les contributeurs via les historiques des deux pages, lier chaque révision et la licence, indiquer les changements, respecter le partage à l'identique; traiter les médias séparément."
+          },
+          "coverage": "Deux introductions courtes: coordonnées locales/mondiales, parentage et mouvement C#; import et découpage de sprites, Sprite Renderer.",
+          "limits": [
+            "Pas de version Unity précise ni de projet complet. Deux pages ne constituent pas un cours complet.",
+            "Le sommaire contient des liens rouges pour la programmation et le cycle MonoBehaviour. Components Overview, consultée mais non retenue, assimile trop vite les GameObjects à ECS/DOTS; ne pas reprendre cette affirmation comme validation technique."
+          ],
+          "acquisition": {
+            "format": "HTML MediaWiki aux oldid individuels",
+            "selection": [
+              "https://en.wikibooks.org/w/index.php?title=Unity/Transforms_and_hierarchies&oldid=4473266",
+              "https://en.wikibooks.org/w/index.php?title=Unity/Sprites_and_Sprite_Sheets&oldid=4473167"
+            ]
+          },
+          "checks": [
+            {"url": "https://en.wikibooks.org/w/index.php?title=Unity/Transforms_and_hierarchies&oldid=4473266", "httpStatus": 200, "accessedAt": "2026-12-06T22:11:45.756122+00:00", "bytes": 73738, "sha256": "5744d60df39b0c5a349700a037d3f0def9e51fcef9fb0cfd5be820fba4373c00"},
+            {"url": "https://en.wikibooks.org/w/index.php?title=Unity/Sprites_and_Sprite_Sheets&oldid=4473167", "httpStatus": 200, "accessedAt": "2026-12-06T22:11:46.574647+00:00", "bytes": 62398, "sha256": "d486a53e88f0461b4b89489e311a5252e20fbb60dc412759ef21dc18a1ab2af2"}
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "excel",
+      "decision": "usable_substantial_historical_snapshot",
+      "recommendation": "Priorité d'import: les chapitres 9 à 12 de Workplace Software and Skills au commit 2024 vérifié, en excluant les quatre sections Google Sheets. La préface de cette édition autorise explicitement distribution et remix du contenu sous CC BY 4.0.",
+      "sources": [
+        {
+          "id": "openstax-workplace-excel-2024",
+          "title": "Workplace Software and Skills — Excel, chapters 9–12",
+          "authority": "OpenStax, Rice University; Tammie Bolling, Angela Mitchell, Tanya Scott, Nyrobi Wheeler et contributeurs nommés dans la préface",
+          "url": "https://github.com/openstax/osbooks-workplace-software-skills/tree/0e37690f4d4f38e1aea6dd133bdb5b13aa1b09bb",
+          "pin": {"kind": "git_commit", "repository": "openstax/osbooks-workplace-software-skills", "commit": "0e37690f4d4f38e1aea6dd133bdb5b13aa1b09bb", "commitDate": "2024-04-15T18:35:28Z", "resolvedVia": "Historique public GitHub main avec until=2024-12-31T23:59:59Z; fichiers bruts de ce commit relus"},
+          "textRights": {
+            "status": "confirmed_primary_preface_and_collection",
+            "license": "CC-BY-4.0",
+            "grant": "Workplace Software and Skills is licensed under a Creative Commons Attribution 4.0 International (CC BY) license, which means that you can distribute, remix, and build upon the content, as long as you provide attribution to OpenStax and its content contributors.",
+            "basis": "Préface m00105 au même commit, collection XML md:license BY 4.0, LICENSE contenant CC-BY 4.0. Le README historique demandé est 404: la preuve n'en dépend pas.",
+            "obligations": "Attribuer OpenStax/Rice et auteurs/contributeurs, citer le livre, l'édition et le commit, lier CC BY 4.0 et signaler les modifications. Garder les crédits des figures; les captures Microsoft/Google et autres tiers doivent conserver leurs mentions et leurs limites propres.",
+            "licenseTextUrl": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+            "licenseTextSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+          },
+          "coverage": "26 modules CNXML acquis, parsés et hachés: 4 introductions de chapitre et 22 sections, dont 4 Google Sheets à exclure de la sélection Excel. Les 22 modules restants couvrent bases, formats, formules, fonctions arithmétiques/statistiques/logiques, tableaux croisés dynamiques, audit, validation, analyse de scénarios, graphiques, comptabilité et fonctions financières. Objectifs, mises en situation, questions et exercices sont présents.",
+          "limits": [
+            "La préface vise Microsoft 365 mais ne fige pas un numéro de build; l'édition est celle de 2024, pas une garantie sur l'interface de décembre 2026.",
+            "La branche actuelle 4ec59c186873eccfd21234586c6bfd9682532ead est sous CC BY-NC-SA 4.0; l'historique LICENSE signale le changement du 24 mars 2026. Ne pas mélanger ce contenu actuel avec l'instantané CC BY.",
+            "Les quatre modules Google Sheets m00006 à m00009 ne doivent pas être étiquetés Excel.",
+            "Les classeurs, vidéos, ressources enseignant et solutions réservées ne sont pas acquis. Power Query, Power Pivot, VBA et les fonctions Microsoft 365 les plus récentes ne sont pas déclarés couverts.",
+            "Les crédits des captures Microsoft doivent être conservés; la licence textuelle du livre ne vaut pas une licence générale sur tous les produits ou médias Microsoft."
+          ],
+          "acquisition": {
+            "format": "Collection XML ordonnée et CNXML, médias relatifs séparés",
+            "collection": "https://raw.githubusercontent.com/openstax/osbooks-workplace-software-skills/0e37690f4d4f38e1aea6dd133bdb5b13aa1b09bb/collections/workplace-software-skills.collection.xml",
+            "moduleUrlTemplate": "https://raw.githubusercontent.com/openstax/osbooks-workplace-software-skills/0e37690f4d4f38e1aea6dd133bdb5b13aa1b09bb/modules/{module}/index.cnxml",
+            "prefaceModule": "m00105",
+            "selectedModules": ["m00001", "m00002", "m00003", "m00004", "m00005", "m00010", "m00011", "m00012", "m00013", "m00014", "m00015", "m00016", "m00017", "m00018", "m00019", "m00020", "m00021", "m00022", "m00023", "m00024", "m00025", "m00026"],
+            "excludedGoogleSheets": ["m00006", "m00007", "m00008", "m00009"],
+            "inventory": "evidence/parallel-0.10/research-complements/excel-inventory.json",
+            "instructions": "Suivre les sous-collections 9 à 12 dans l'ordre, en excluant Sheets. Conserver paragraphes, formules, tableaux, learning-objectives, exercices, figures et renvois entre modules. Toutes les sources textuelles des 26 modules sont en preuve; aucun import produit par cette mission."
+          },
+          "checks": [
+            {"url": "https://raw.githubusercontent.com/openstax/osbooks-workplace-software-skills/0e37690f4d4f38e1aea6dd133bdb5b13aa1b09bb/LICENSE", "httpStatus": 200, "accessedAt": "2026-12-06T22:09:21.740675+00:00", "bytes": 10, "sha256": "d607c8114196804015f831d3081fea3a5935b8bb3827de16d844ee06a2877438"},
+            {"url": "https://raw.githubusercontent.com/openstax/osbooks-workplace-software-skills/0e37690f4d4f38e1aea6dd133bdb5b13aa1b09bb/collections/workplace-software-skills.collection.xml", "httpStatus": 200, "accessedAt": "2026-12-06T22:09:21.678383+00:00", "bytes": 6982, "sha256": "0846dc62186d519e0d45af91f19ef77ec7d9dbf8cf115803570e61c13cae2299"},
+            {"url": "https://raw.githubusercontent.com/openstax/osbooks-workplace-software-skills/0e37690f4d4f38e1aea6dd133bdb5b13aa1b09bb/modules/m00105/index.cnxml", "httpStatus": 200, "accessedAt": "2026-12-06T22:10:03.482905+00:00", "bytes": 23686, "sha256": "a2cde6b6e2be08d682fff0a9b8bf8bca2477efabff9e80192858dc4b41539c32"},
+            {"url": "https://raw.githubusercontent.com/openstax/osbooks-workplace-software-skills/0e37690f4d4f38e1aea6dd133bdb5b13aa1b09bb/modules/m00002/index.cnxml", "httpStatus": 200, "accessedAt": "2026-12-06T22:10:01.569939+00:00", "bytes": 31481, "sha256": "8dc6b1cc9f16f8f225f4ab7caafd51cba7ef5f9a578d38b05d0b2362f4653761"}
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "tailwindcss",
+      "decision": "usable_partial_version_confirmed",
+      "recommendation": "Flowbite au commit demandé fournit un complément pédagogique réutilisable pour Tailwind v4. Conserver l'intitulé Flowbite: ce n'est pas le manuel officiel Tailwind.",
+      "sources": [
+        {
+          "id": "flowbite-tailwind-v4-docs",
+          "title": "Flowbite 5.0.0 — démarrage et composants pour Tailwind CSS v4",
+          "authority": "Themesberg / Bergside Inc.; documentation initialement dérivée de Bootstrap/Twitter",
+          "url": "https://flowbite.com/docs/getting-started/introduction/",
+          "pin": {"kind": "git_commit", "repository": "themesberg/flowbite", "commit": "86ac513fc4a7d11926692f13cad82dc68d4b90b9", "packageVersion": "5.0.0", "tailwindPackageConstraint": "^4.1.12", "tailwindGeneration": "v4 explicitement annoncée par introduction et quickstart"},
+          "textRights": {
+            "status": "confirmed_primary_documentation_notice",
+            "license": "CC-BY-3.0 pour la documentation; MIT pour le code publié; Pro sous EULA",
+            "grant": "The docs code is licensed under the CC BY 3.0.",
+            "basis": "content/getting-started/license.md, section Documentation; le site rendu confirme Code licensed MIT, docs CC BY 3.0. La même page source contient le texte intégral MIT du code publié.",
+            "obligations": "Attribuer Themesberg/Bergside et conserver l'attribution d'origine Bootstrap authors/Twitter Inc. et l'indication d'adaptation à Tailwind/Flowbite. Lier CC BY 3.0, indiquer les adaptations et conserver la notice MIT du code. La disponibilité de liens Pro, Figma et médias externes ne leur donne pas cette licence documentaire.",
+            "licenseTextUrl": "https://creativecommons.org/licenses/by/3.0/legalcode.txt",
+            "licenseTextSha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+          },
+          "coverage": "Six pages sources pédagogiques vérifiées: introduction, quickstart, dark mode, boutons, champs de formulaire et modales. Elles comprennent explications, classes utilitaires, code HTML/CSS/JS et initialisation des composants interactifs.",
+          "limits": [
+            "Dépendance Tailwind ^4.1.12, pas un lock exact de toute l'installation. Flowbite est versionné 5.0.0 dans package.json de ce commit.",
+            "Les mêmes pages contiennent encore des parcours Tailwind v2/v3 et du vocabulaire historique; garder le parcours v4 cohérent plutôt que mélanger les installations.",
+            "Le code v5 emploie des tokens de thème Flowbite tels que bg-neutral-primary et rounded-base: ce ne sont pas tous des utilitaires Tailwind disponibles sans le plugin/thème Flowbite.",
+            "Les iframes vidéo, liens Pro, Google Fonts, Figma, images externes et produits liés ne sont pas acquis ni implicitement couverts par la licence de ces textes.",
+            "Ce corpus de composants ne remplace pas une référence complète Tailwind sur flexbox, grid, responsive, variantes et configuration."
+          ],
+          "acquisition": {
+            "format": "Markdown/Hugo avec blocs HTML et shortcodes",
+            "base": "https://raw.githubusercontent.com/themesberg/flowbite/86ac513fc4a7d11926692f13cad82dc68d4b90b9/",
+            "selection": ["content/getting-started/introduction.md", "content/getting-started/quickstart.md", "content/customize/dark-mode.md", "content/components/buttons.md", "content/forms/input-field.md", "content/components/modal.md"],
+            "licenseSource": "content/getting-started/license.md",
+            "instructions": "Conserver les blocs code/example et leur indentation; résoudre ref, param et current_version au même commit, sans exécuter le HTML/JS dans le lecteur. Ne pas exposer les shortcodes bruts comme explications ni suivre les liens commerciaux comme des pages du manuel."
+          },
+          "checks": [
+            {"url": "https://raw.githubusercontent.com/themesberg/flowbite/86ac513fc4a7d11926692f13cad82dc68d4b90b9/content/getting-started/license.md", "httpStatus": 200, "accessedAt": "2026-12-06T22:07:06.335470+00:00", "bytes": 2189, "sha256": "3b74953c8eafc71452386ad9edf65502982d859c5684bb1e02f883d7ffc37ed1"},
+            {"url": "https://raw.githubusercontent.com/themesberg/flowbite/86ac513fc4a7d11926692f13cad82dc68d4b90b9/package.json", "httpStatus": 200, "accessedAt": "2026-12-06T22:08:04.070710+00:00", "bytes": 7455, "sha256": "7303f2621e1b6fb6906d64fe7120fd0d6544f37de7daf0a0916f4205d99bb317"},
+            {"url": "https://raw.githubusercontent.com/themesberg/flowbite/86ac513fc4a7d11926692f13cad82dc68d4b90b9/content/getting-started/quickstart.md", "httpStatus": 200, "accessedAt": "2026-12-06T22:10:27.110660+00:00", "bytes": 13604, "sha256": "9995102a3d665483109f2fc1d0caaefc3c43b303c1a727e18836a939d0549646"},
+            {"url": "https://raw.githubusercontent.com/themesberg/flowbite/86ac513fc4a7d11926692f13cad82dc68d4b90b9/content/components/modal.md", "httpStatus": 200, "accessedAt": "2026-12-06T22:10:28.329279+00:00", "bytes": 104132, "sha256": "cc80cdfbe1a8fed925263876f238e939e684b0c6c78ebaa6ede95522c66e67b7"}
+          ]
+        }
+      ]
+    }
+  ],
+  "licenseClarifications": [
+    {
+      "courseId": "solidity",
+      "status": "unconfirmed_documentary_scope",
+      "repository": "argotorg/solidity",
+      "commit": "73712a01b2de56d9ad91e3b6936f85c90cb7de36",
+      "newPrimaryChecks": [
+        "https://raw.githubusercontent.com/argotorg/solidity/73712a01b2de56d9ad91e3b6936f85c90cb7de36/docs/conf.py",
+        "https://raw.githubusercontent.com/argotorg/solidity/73712a01b2de56d9ad91e3b6936f85c90cb7de36/docs/README.md",
+        "https://raw.githubusercontent.com/argotorg/solidity/73712a01b2de56d9ad91e3b6936f85c90cb7de36/docs/contributing.rst",
+        "https://github.com/argotorg/solidity/tree/73712a01b2de56d9ad91e3b6936f85c90cb7de36/docs"
+      ],
+      "finding": "conf.py attribue 2016–2025 aux Solidity Authors; README documentaire décrit la construction; contributing traite contributions et traduction. Aucun de ces textes ne formule une permission distincte pour toute la prose. Le listing docs ne montre pas de licence documentaire séparée.",
+      "decision": "Aucune nouvelle preuve primaire suffisante pour lever la réserve de research-0.10. GPL-3.0 du projet reste un indice; ne pas annoncer CC BY ni GFDL pour le manuel. L'import déjà décrit dans IMPORT-LANGAGES repose sur l'interprétation de la licence racine; la présente recherche n'en certifie pas davantage la portée documentaire."
+    },
+    {
+      "courseId": "verilog",
+      "sourceId": "iverilog-manual",
+      "status": "unconfirmed_documentary_scope",
+      "repository": "steveicarus/iverilog",
+      "commit": "4fd5291632232fbe1ba49b2c26bb6b2bf1c6c9cf",
+      "newPrimaryChecks": [
+        "https://raw.githubusercontent.com/steveicarus/iverilog/4fd5291632232fbe1ba49b2c26bb6b2bf1c6c9cf/Documentation/conf.py",
+        "https://raw.githubusercontent.com/steveicarus/iverilog/4fd5291632232fbe1ba49b2c26bb6b2bf1c6c9cf/Documentation/index.rst",
+        "https://github.com/steveicarus/iverilog/tree/4fd5291632232fbe1ba49b2c26bb6b2bf1c6c9cf/Documentation"
+      ],
+      "finding": "conf.py donne copyright 2022 Stephen Williams; index.rst donne le sommaire Sphinx. Aucun octroi documentaire distinct trouvé dans ces nouvelles pièces; listing sans LICENSE documentaire.",
+      "decision": "Aucune nouvelle déclaration primaire ne lève la réserve pour tous les RST. Le COPYING GPL-2.0 du simulateur et le copyright de Sphinx ne doivent pas devenir une prétendue citation explicite de licence de la prose. Ce constat ne prouve pas une interdiction et ne modifie aucun asset déjà produit."
+    }
+  ],
+  "handoff": {
+    "priority": ["openstax-workplace-excel-2024", "flowbite-tailwind-v4-docs", "openbook-thinkcs-pygame", "unity-wikibooks-two-pages", "unity-stackoverflow-rip"],
+    "sharedFilesModified": false,
+    "assetImportsPerformed": false,
+    "note": "Le parent décide et réalise les imports séparément, avec ces noms et limites. Le rapport initial des vingt cours reste intact."
+  }
+}

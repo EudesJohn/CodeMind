@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "policy": "Sélection explicite des textes et exemples originaux au commit vérifié ; aucune licence du Cookbook n'est attribuée au site API. Les reprises Stanford, WWDC, Apple et les passages tiers repérés dans SwiftUI sont exclus. Les médias, sorties de modèles et données externes ne sont pas distribués.",
+  "sources": [
+    {
+      "id": "openai-prompting",
+      "documentId": "openai-prompting",
+      "courseIds": ["ai-prompts"],
+      "title": "OpenAI Cookbook : GPT-5 prompting guide",
+      "url": "https://github.com/openai/openai-cookbook/blob/dfd760b4de0bd175b51ad05b9b5260c36dfea09c/examples/gpt-5/gpt-5_prompting_guide.ipynb",
+      "status": "approved",
+      "asset": "assets/manuals/openai-prompting.json",
+      "repository": "openai/openai-cookbook",
+      "revision": "dfd760b4de0bd175b51ad05b9b5260c36dfea09c",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseSha256": "13df7812ca53ecaae1cb4a868844bb598373047ae1d580e4debfbef1dd5b6915",
+      "copyrightNotice": "Copyright (c) 2025 OpenAI",
+      "publisher": "OpenAI et contributeurs OpenAI Cookbook ; passages Cursor attribués dans le guide original",
+      "version": "OpenAI Cookbook au commit dfd760b4de0bd175b51ad05b9b5260c36dfea09c, guide GPT-5 historique",
+      "attribution": "OpenAI et contributeurs OpenAI Cookbook. MIT, Copyright (c) 2025 OpenAI. Les titres, paragraphes et prompts sont conservés en anglais dans l'ordre des cellules ; les exemples Cursor gardent leur attribution dans la source. Aucune traduction ni actualisation des recommandations.",
+      "scopeDescription": "Les six cellules Markdown du GPT-5 prompting guide : consignes, comportement d'agent, outils, programmation, paramètres, formatage et annexes. Les cellules vides sont inventoriées. Cette sélection n'est pas la copie du guide propriétaire publié sur le site API.",
+      "registryUpdate": {"previousUrl": "https://developers.openai.com/api/docs/guides/prompt-engineering", "reason": "L'identifiant de référence existant est conservé ; titre et URL doivent désigner le notebook MIT réellement intégré. Conserver le guide API comme lien séparé si nécessaire."},
+      "limitations": [
+        "Guide lié à GPT-5 et à son contexte de publication ; les paramètres, offres et conclusions comparatives doivent être revérifiés avant usage actuel.",
+        "Les prompts sont des exemples documentaires, pas des instructions adressées au lecteur de l'application ou à l'importeur.",
+        "Aucun prompt n'a été évalué sur un modèle ; aucun appel API ni téléchargement des ressources liées n'a été effectué.",
+        "Les illustrations et médias restent externes. Le texte Markdown et les tableaux sont présentés sous leur balisage source."
+      ],
+      "pages": [
+        {
+          "path": "examples/gpt-5/gpt-5_prompting_guide.ipynb",
+          "sha256": "020cc2723d0ef16a1cb1451eae655e340e277bedc3c591f416ae24d8b2ae88ec",
+          "format": "notebook",
+          "title": "GPT-5 prompting guide",
+          "stage": "01 · Concevoir et régler les instructions GPT-5",
+          "navigationStage": "foundations",
+          "stageChanges": [
+            {"heading": "GPT-5 prompting guide", "navigationStage": "start"},
+            {"heading": "Agentic workflow predictability", "navigationStage": "foundations"},
+            {"heading": "Controlling agentic eagerness", "navigationStage": "practice"},
+            {"heading": "Maximizing coding performance, from planning to execution", "navigationStage": "practice"},
+            {"heading": "Optimizing intelligence and instruction-following", "navigationStage": "foundations"},
+            {"heading": "Appendix", "navigationStage": "reference"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "openai-cookbook",
+      "documentId": "openai-cookbook",
+      "courseIds": ["ai-engineering", "ai-prompts"],
+      "title": "OpenAI Cookbook : recherche augmentée, sorties structurées et contrôles",
+      "url": "https://github.com/openai/openai-cookbook/tree/dfd760b4de0bd175b51ad05b9b5260c36dfea09c/examples",
+      "status": "approved",
+      "asset": "assets/manuals/openai-cookbook.json",
+      "repository": "openai/openai-cookbook",
+      "revision": "dfd760b4de0bd175b51ad05b9b5260c36dfea09c",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseSha256": "13df7812ca53ecaae1cb4a868844bb598373047ae1d580e4debfbef1dd5b6915",
+      "copyrightNotice": "Copyright (c) 2025 OpenAI",
+      "publisher": "OpenAI et contributeurs OpenAI Cookbook",
+      "version": "OpenAI Cookbook au commit dfd760b4de0bd175b51ad05b9b5260c36dfea09c ; exemples GPT-4 historiques",
+      "attribution": "OpenAI et contributeurs OpenAI Cookbook. MIT, Copyright (c) 2025 OpenAI. Prose et cellules de code originales conservées dans leur ordre. Les sorties sauvegardées, jeux de données et la démonstration contenant une copie de Wikipedia sont exclus et identifiés dans l'inventaire.",
+      "scopeDescription": "Trois notebooks : procédure Search-Ask par embeddings avec préparation, recherche, budget et diagnostic ; JSON Schema et Pydantic avec tuteur de mathématiques et extraction ; contrôles d'entrée et de sortie avec leurs limites. Toutes les cellules du RAG sont inventoriées ; la démonstration manuelle contenant Wikipedia n'est pas publiée.",
+      "registryUpdate": {"previousUrl": "https://developers.openai.com/cookbook", "reason": "Renseigner le titre de cette sélection de trois notebooks et l'URL de leur révision ; ne pas annoncer la totalité du Cookbook."},
+      "limitations": [
+        "Exemples historiques, avec modèles GPT-4 et prix datés dans le texte ; les dépendances, API et modèles actuels ne sont pas vérifiés.",
+        "Aucun appel de modèle ni code de notebook exécuté. Les exemples demandent Python, des bibliothèques externes, une clé et un budget API.",
+        "Le CSV Wikipedia d'environ 200 Mo, les articles de démonstration et les sorties sauvegardées ne sont pas embarqués. Leurs droits ne sont pas remplacés par MIT.",
+        "Les cellules 7 à 14 du notebook RAG sont exclues : démonstration introductive liée à une copie de Wikipedia sans révision propre documentée. La procédure automatisée conserve ses imports, ses explications et tous ses exemples de recherche et de questionnement.",
+        "Le notebook Guardrails utilise des appels SDK synchrones dans des fonctions async : sa présentation ne prouve pas un parallélisme réseau effectif. Le code original est conservé, sans correction silencieuse.",
+        "Cette sélection ne couvre pas une formation complète à la sécurité, l'évaluation, l'observabilité, l'exploitation ou au déploiement."
+      ],
+      "pages": [
+        {
+          "path": "examples/Question_answering_using_embeddings.ipynb",
+          "sha256": "3f0d2292123352829a99406edbbad34a074eee13e00d9e817bdd04ba7d343fb7",
+          "format": "notebook",
+          "title": "Question answering using embeddings-based search",
+          "stage": "01 · Préparer, rechercher et utiliser un corpus",
+          "navigationStage": "foundations",
+          "excludedCells": [{"first": 7, "last": 14, "reason": "Démonstration manuelle contenant une longue copie de Wikipedia ; ses octets et les cellules dépendantes restent uniquement dans les preuves."}],
+          "stageChanges": [
+            {"heading": "Preamble", "navigationStage": "start"},
+            {"heading": "1. Prepare search data", "navigationStage": "practice"}
+          ]
+        },
+        {
+          "path": "examples/Structured_Outputs_Intro.ipynb",
+          "sha256": "05731b657039904eec7d55c5a69532a6227fe8b9747a54a19934d993e6d50dde",
+          "format": "notebook",
+          "title": "Introduction to Structured Outputs",
+          "stage": "02 · Structurer les réponses et les appels d'outils",
+          "navigationStage": "foundations",
+          "stageChanges": [
+            {"heading": "Setup", "navigationStage": "start"},
+            {"heading": "Example 1: Math tutor", "navigationStage": "projects"},
+            {"heading": "Example 2: Text summarization", "navigationStage": "practice"}
+          ]
+        },
+        {
+          "path": "examples/How_to_use_guardrails.ipynb",
+          "sha256": "feb61a4e97da2493759c89b6cc9860f91b03b7a63d145cfa459592214559322b",
+          "format": "notebook",
+          "title": "How to use guardrails",
+          "stage": "03 · Contrôler les entrées et les sorties, mesurer les limites",
+          "navigationStage": "foundations",
+          "stageChanges": [
+            {"heading": "1. Input guardrails", "navigationStage": "projects"},
+            {"heading": "2. Output guardrails", "navigationStage": "practice"},
+            {"heading": "Conclusion", "navigationStage": "reference"}
+          ]
+        }
+      ],
+      "projectScopes": [
+        {"courseId": "ai-prompts", "projectId": "topical-prompt-guardrail", "path": "examples/How_to_use_guardrails.ipynb", "publishedScope": "https://developers.openai.com/cookbook/examples/how_to_use_guardrails#1-input-guardrails", "publishedUntil": "https://developers.openai.com/cookbook/examples/how_to_use_guardrails#2-output-guardrails", "fromAnchor": "1-input-guardrails", "untilAnchor": "2-output-guardrails", "setupCells": [0, 1]},
+        {"courseId": "ai-engineering", "projectId": "structured-math-tutor", "path": "examples/Structured_Outputs_Intro.ipynb", "publishedScope": "https://developers.openai.com/cookbook/examples/structured_outputs_intro#example-1-math-tutor", "publishedUntil": "https://developers.openai.com/cookbook/examples/structured_outputs_intro#example-2-text-summarization", "fromAnchor": "example-1-math-tutor", "untilAnchor": "example-2-text-summarization", "setupCells": [1, 2, 3, 4]}
+      ]
+    },
+    {
+      "id": "swiftui-manual",
+      "documentId": "swiftui-manual",
+      "courseIds": ["swiftui"],
+      "title": "SwiftUI : exemples originaux de Jonathan Rasmusson, sélection vérifiée",
+      "url": "https://github.com/jrasmusson/swiftui/tree/aefd7fea8d73d2c12ffc4f9e45197f81f7f60307",
+      "status": "approved",
+      "asset": "assets/manuals/swiftui-manual.json",
+      "repository": "jrasmusson/swiftui",
+      "revision": "aefd7fea8d73d2c12ffc4f9e45197f81f7f60307",
+      "license": "MIT",
+      "licensePath": "LICENSE",
+      "licenseSha256": "97814b32f2ea81c705fc2dccceadfe68560b67da754b9842f8f8f9c2269da2a7",
+      "copyrightNotice": "Copyright (c) 2021 Jonathan Rasmusson",
+      "publisher": "Jonathan Rasmusson",
+      "version": "jrasmusson/swiftui au commit aefd7fea8d73d2c12ffc4f9e45197f81f7f60307 ; exemples historiques notamment de 2021 et 2022",
+      "attribution": "Jonathan Rasmusson. MIT, Copyright (c) 2021 Jonathan Rasmusson. Sélection de passages et exemples personnels du dépôt à révision fixe. Titres, prose et code anglais conservés ; exemples tiers repérés, interfaces Apple recopiées et médias exclus. Les intervalles exacts et motifs d'omission sont conservés par page.",
+      "scopeDescription": "Sélection relue de douze pages : composition de vues, saisie et actions, état/binding et modèles Book, Picker/Pool, listes et navigation d'applications, présentation et barres d'outils, chargement et erreurs réseau Company, puis pont SwiftUI vers UIKit avec GameView. Il ne s'agit pas de la copie de tout le dépôt ni du manuel officiel Apple.",
+      "limitations": [
+        "Exemples anglais historiques, notamment de 2021–2022. Observation moderne, SwiftData, Swift 6 et l'ensemble des API récentes ne sont pas couverts.",
+        "Aucune compilation ni exécution SwiftUI sur Xcode, macOS ou appareil Apple. Les types d'application cités dans les fragments ne sont pas tous définis dans le passage.",
+        "Le dépôt mélange des exemples personnels et des reprises tierces. Les pages sont sélectionnées par plages de lignes après lecture, sans assimiler sa MIT à une permission sur Stanford, WWDC, Apple, Hacking with Swift ou Swift by Sundell.",
+        "Les images, vidéos, captures, symboles, projets Xcode et ressources réseau ne sont pas embarqués. Les exemples d'images peuvent donc demander des assets absents.",
+        "Des erreurs et affirmations historiques sont conservées comme dans la source : restriction des vues dans body, description d'ObservedObject, exemples réseau non autonomes et force-unwrap d'URL. Cette acquisition ne vaut pas validation technique ou pédagogique.",
+        "Les contrôles de droit ont permis d'exclure les reprises identifiées ; ils ne constituent pas une recherche exhaustive d'antériorité de chaque petit exemple."
+      ],
+      "excludedScopes": [
+        {"path": "Stanford/", "reason": "Cours, exercices et notes Stanford ; droits propres non établis."},
+        {"path": "WWDC/", "reason": "Reprises des sessions Apple ; non couvertes par la seule MIT du dépôt."},
+        {"path": "SampleApps/", "reason": "Nombreuses adaptations Apple/Hacking with Swift ; aucun import global."},
+        {"path": "Layout/HowItWorks/README.md", "reason": "Guide dérivé de Swift by Sundell ; exclu intégralement."},
+        {"path": "Layout/ViewBuilder/README.md", "reason": "Section explicitement Stanford ; exclue intégralement."},
+        {"path": "HowTo/LoadData/README.md", "reason": "Helper load<T> et structure proches de l'exemple Apple Landmarks ; exclus."},
+        {"path": "Controls/Image/README.md", "reason": "Exemples Apple Landmarks et Hacking with Swift repérés ; exclus."},
+        {"path": "Controls/GeometryReader/README.md", "reason": "Stanford et exemples Hacking with Swift mêlés ; exclus."},
+        {"path": "Controls/ForEach/README.md", "reason": "Prose et exemples apparentés aux tutoriels Hacking with Swift ; exclus."},
+        {"path": "Controls/Modifiers/README.md", "reason": "Multiples exemples Hacking with Swift ; provenance non isolée, exclus."},
+        {"path": "Controls/Form/README.md", "reason": "Tutoriels Hacking with Swift identifiables ; exclus."},
+        {"path": "Controls/Group/README.md", "reason": "Exemple Paul/Luna/Arya/Toby de Hacking with Swift ; exclu."},
+        {"path": "Controls/Section/README.md", "reason": "Reprise de WeSplit ; exclue."},
+        {"path": "Controls/ScrollView/README.md", "reason": "Prose apparentée au tutoriel Hacking with Swift ; exclue."},
+        {"path": "Controls/TabView/README.md", "reason": "Exemple Apple Landmarks et adaptations tierces mêlées ; exclus."},
+        {"path": "Controls/Stepper/README.md", "reason": "Exemple sleepAmount de BetterRest/Hacking with Swift ; exclu."},
+        {"path": "Controls/Slider/README.md", "reason": "Exemple speed/isEditing apparenté à la documentation Apple ; exclu."},
+        {"path": "Controls/Toggle/README.md", "reason": "Exemple vibrateOnRing apparenté à la documentation Apple ; exclu."},
+        {"path": "Controls/TextField/README.md", "reason": "Exemples WeSplit et focus apparentés à des tutoriels tiers ; exclus."},
+        {"path": "Controls/Color/README.md", "reason": "Exemples apparentés au tutoriel Colors and frames de Hacking with Swift ; exclus."},
+        {"path": "UIKitIntegration/Representables/README.md", "reason": "Interfaces Apple et notes Stanford mêlées ; sélection laissée de côté."},
+        {"path": "Dataflow/zExamples.md", "reason": "Exemples répétant la page principale ; exclus pour éviter un double comptage."}
+      ],
+      "pages": [
+        {"path": "Controls/Stacks/README.md", "sha256": "a6b24cbdcb1cd82a0206b0e3b2620103d3c8614a941de1ca6b6770b4087f8106", "format": "markdown", "title": "Stacks", "stage": "01 · Composer des vues simples", "navigationStage": "foundations", "lineRanges": [[1,79]], "omissionReason": "Après la ligne 79 : notes explicitement Stanford et exemples/styles tiers non isolés."},
+        {"path": "Controls/Text/README.md", "sha256": "f4257fa370164d242e3cd231add599a7360548bd28062fb45e81f8c3887f35fa", "format": "markdown", "title": "Text", "stage": "01 · Composer des vues simples", "navigationStage": "foundations", "lineRanges": [[1,1],[43,60]], "omissionReason": "Exemples Hamlet et extraits liés aux docs Apple écartés ; seul le fragment submitLabel est retenu."},
+        {"path": "Dataflow/HowItWorks/README.md", "sha256": "e0e2676ba4b08487ad479f0f64acb92ae5a3f3bca776ee063cf98a8c6aac3201", "format": "markdown", "title": "Data Flow in SwiftUI", "stage": "02 · État local, bindings et objets partagés", "navigationStage": "foundations", "lineRanges": [[1,163],[175,247],[266,418],[488,559]], "omissionReason": "Interface Toggle et ObservableObject Apple, comparaison StateObject avec exemple externe, comparaison Environment et schéma de choix omis."},
+        {"path": "Controls/Button/README.md", "sha256": "37101a674a69fcc13875a95f7d40c71a7f1ad602fe00c1ba882532eae8e7003e", "format": "markdown", "title": "Button", "stage": "03 · Actions, collections et sélection", "navigationStage": "practice", "lineRanges": [[1,84]], "omissionReason": "Astuce de recoloration et liens finaux tiers omis."},
+        {"path": "Controls/Picker/README.md", "sha256": "450e29bf0abf299e17e08cd876faf7cc3d0b26c110b2a1f73a0d5ec4da56b4a4", "format": "markdown", "title": "Picker", "stage": "03 · Actions, collections et sélection", "navigationStage": "practice", "lineRanges": [[1,1],[107,157]], "omissionReason": "Seul le modèle personnel Pool/Player/équipes est retenu ; exemples WeSplit et sélection segmentée tiers omis."},
+        {"path": "Controls/Lists/README.md", "sha256": "d33724ef96899d6a1277f87ac85c69466196966dbfdbe7bdd48f678be43ddae9", "format": "markdown", "title": "Lists", "stage": "03 · Actions, collections et sélection", "navigationStage": "practice", "lineRanges": [[1,88]], "omissionReason": "Seuls les fragments TripDetails/Account et leur section header sont retenus ; exemples et prose tiers suivants omis."},
+        {"path": "Controls/NavigationStack/README.md", "sha256": "9bb446b45aa82942eceea567817e07d97c4f12fab3df9d05be183dd3beea5f3b", "format": "markdown", "title": "NavigationStack", "stage": "04 · Naviguer et présenter des écrans", "navigationStage": "practice", "lineRanges": [[1,1],[30,60]], "omissionReason": "Seul le fragment personnel Company/ModelData est retenu ; démonstrations apparentées à des tutoriels tiers omises."},
+        {"path": "Controls/Sheet/README.md", "sha256": "370f3a4973a85257d6ed8fbe46983ba5f4a5b68c81efe7daba020dc7de5aa802", "format": "markdown", "title": "Sheet", "stage": "04 · Naviguer et présenter des écrans", "navigationStage": "practice", "lineRanges": [[1,41],[128,136]], "omissionReason": "Exemples intermédiaires de modalité et Terms & Conditions apparentés à des tutoriels tiers omis."},
+        {"path": "Controls/Toolbar/README.md", "sha256": "33fb37b78f8d389f39737d54ba3fe43685ed891e59948fcf5fa279ac708cda53", "format": "markdown", "title": "Toolbar", "stage": "04 · Naviguer et présenter des écrans", "navigationStage": "practice", "lineRanges": [[1,42],[72,158]], "omissionReason": "Exemple Single Placement et liens tiers finaux omis ; exemples personnels Itinerary retenus."},
+        {"path": "Controls/ProgressView/README.md", "sha256": "0e9c4414440e2ebda96fc5a1c60d9c70f315f03d1f3a8a713d1ccfe12d9997f5", "format": "markdown", "title": "ProgressView", "stage": "05 · Représenter les chargements", "navigationStage": "practice", "lineRanges": [[1,97]], "omissionReason": "Exemple Linear apparenté aux docs Apple omis ; fragments Posts/Save/LoadingView retenus."},
+        {"path": "Networking/Simple/README.md", "sha256": "188c462ef45fca0a09c1afb902a7ff1bd60d775e1d361bc10070f6875f039241", "format": "markdown", "title": "Task / Result", "stage": "06 · Charger les données et exposer les erreurs", "navigationStage": "practice", "lineRanges": [[1,299]], "omissionReason": "Liens de ressources externes finaux omis ; exemples Company/Employee de l'auteur conservés, sans appeler leur serveur."},
+        {"path": "UIKitIntegration/UIHostingController/README.md", "sha256": "81402914b13859a82305b34940e6ef2d2e46e9089e03559013ab0ac4ebd54c6b", "format": "markdown", "title": "UIHostingController", "stage": "07 · Intégrer SwiftUI dans UIKit", "navigationStage": "libraries", "lineRanges": [[1,255]], "omissionReason": "Liens de ressources externes finaux omis ; exemple GameView/GameViewDelegate portant la signature jrasmusson retenu."}
+      ]
+    }
+  ]
+}

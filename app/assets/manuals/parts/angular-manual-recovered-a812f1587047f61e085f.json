@@ -1,0 +1,1 @@
+{"schemaVersion":1,"manualId":"angular-manual","sections":[{"id":"angular-manual-3ea70c5dbaa29747e095","blocks":[{"kind":"heading","text":"API","anchor":"api","depth":2},{"kind":"code","text":"    \n      const COMPILER_OPTIONS: InjectionToken<CompilerOptions[]>;\n    \n    ","anchor":""}]}]}

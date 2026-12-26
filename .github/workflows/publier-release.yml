@@ -19,5 +19,5 @@ jobs:
       - name: Publier la release v1.0.0
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create v1.0.0 CodeMind.apk --repo EudesJohn/CodeMind --title "CodeMind 1.0.0" --notes "Première version publique de CodeMind, application gratuite pour apprendre les langages de programmation comme un jeu. 56 cours, connexion Google, maîtrise obligatoire, aide Codix. Site officiel : https://codemind-eosin.vercel.app/"
-
+        run: |
+          gh release create v1.0.0 CodeMind.apk --repo EudesJohn/CodeMind --title "CodeMind 1.0.0" --notes "Première version publique de CodeMind, application gratuite pour apprendre les langages de programmation comme un jeu. 56 cours, connexion Google, maîtrise obligatoire, aide Codix. Site officiel : https://codemind-eosin.vercel.app/"

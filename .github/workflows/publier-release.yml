@@ -1,0 +1,23 @@
+name: Publier la release CodeMind
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Telecharger l APK CodeMind 1.0.0
+        run: |
+          python3 -m pip install --quiet gdown
+          python3 -m gdown 1AOpGLjtH8wvXtiQtK0s52JKaVG5uRNhw -O CodeMind.apk
+      - name: Verifier le fichier
+        run: |
+          ls -l CodeMind.apk
+          file CodeMind.apk
+          test $(stat -c%s CodeMind.apk) -gt 200000000
+      - name: Publier la release v1.0.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create v1.0.0 CodeMind.apk --repo EudesJohn/CodeMind --title "CodeMind 1.0.0" --notes "Première version publique de CodeMind, application gratuite pour apprendre les langages de programmation comme un jeu. 56 cours, connexion Google, maîtrise obligatoire, aide Codix. Site officiel : https://codemind-eosin.vercel.app/"
+
